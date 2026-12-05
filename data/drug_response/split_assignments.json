@@ -1,0 +1,834 @@
+{
+  "chemical_groups_permuted": [
+    "parent_sha256:c135415625dda25ca3a2ca0553d2dd2a3bb21f3a0a70ed9ee6964bea59aa0bf6",
+    "parent_sha256:bd7fbce48359bcdc85469e5a02872bab9f975bce824916639dc30196c8683b35",
+    "parent_sha256:d173107033b604f8763c4b3e81c8d0ad88b1c1274c7c5aa74b194cde93c3404b",
+    "parent_sha256:d37be8791e7583a7aa15fb5600b9454ba887499f1caec880e0eefbfc1edeef76",
+    "parent_sha256:68a684c2a344e27c73ab0da1ad89cb645013cc6d90b99514f08c1ad1d875cc02",
+    "parent_sha256:4cdb83680f9f3dfaa62a699157235d70c1a0894947ca02bad2e71434c2f5dfc9",
+    "parent_sha256:cd3d5f9a84ef65b88d8c08775537d0f5425aedf8a2ba03968d5db00ca8099550",
+    "parent_sha256:fc16bbb781f3ef2979df3f728f9466f28e71bed6b3cd1e35cbe177a4a5a61202",
+    "parent_sha256:48d865b5a18a0a808a050f9b92910f7a73e2c120d36161cb53756743a6339b6d",
+    "parent_sha256:798017a9e404dd47235c8d883ad10d6948ab1dfdb167de86e5840662fb9d5b49",
+    "parent_sha256:19abbfe29be8087844b2a87ac6ca80e4210975a608a92e4076d2f9c44d88daf1",
+    "parent_sha256:03ee89f11ca4a4c168cde13bf750339a6c5e9b384e080296a329fe70ca2b454f",
+    "parent_sha256:dd11c6fb4a11d32ef52767a0430858d6a856026fb8ea2e4183c0991e694dc9b2",
+    "parent_sha256:9d576fff2779f29b8e462662d119ad576ae047ec3e5bb2b4116c48d59b521d35",
+    "parent_sha256:47e59459eb3fe06849524525b6285899d564c73e7ee0403ab81bddd244171658",
+    "parent_sha256:952d4eb68fe7ff02293e74ed3f9195c7418f114a1675809b7b02fe4c59a301bf",
+    "parent_sha256:b82f416a4940940b437913a3396ad9d9588b35a465f78c7e87d7e4a0d2e82fed",
+    "parent_sha256:f8898921d3ea0b385a2ef133b0e308ad656a9cc55753e10048ccd859002237ee",
+    "parent_sha256:14c7df7d1e83fa4e24ed85b157e397fc9daa4e002bd04182844735877f6f19a6",
+    "parent_sha256:288dca2c0779b0dca4d3ddd0fa49905f70aec43d045ee6caa7cca330ff8d1524",
+    "parent_sha256:f401d6242488c5ccb186b1b6c3098762bc2d8f15f1c17237783ff7f61553425f",
+    "parent_sha256:07f4ab32053ef6fb3026eec448d5ae5decada8e14d822a96d2c8deb1c6920f20",
+    "parent_sha256:b5e5f50ee10450907f30335f03ba303eb1cf2595ed2d3a873e19ccafea4d32a9",
+    "parent_sha256:64ea0c1a0edd331ccac8b074f3c1703eab63512bec5f34e27a79dcf899bf954f"
+  ],
+  "chemical_groups_sorted": [
+    "parent_sha256:03ee89f11ca4a4c168cde13bf750339a6c5e9b384e080296a329fe70ca2b454f",
+    "parent_sha256:07f4ab32053ef6fb3026eec448d5ae5decada8e14d822a96d2c8deb1c6920f20",
+    "parent_sha256:14c7df7d1e83fa4e24ed85b157e397fc9daa4e002bd04182844735877f6f19a6",
+    "parent_sha256:19abbfe29be8087844b2a87ac6ca80e4210975a608a92e4076d2f9c44d88daf1",
+    "parent_sha256:288dca2c0779b0dca4d3ddd0fa49905f70aec43d045ee6caa7cca330ff8d1524",
+    "parent_sha256:47e59459eb3fe06849524525b6285899d564c73e7ee0403ab81bddd244171658",
+    "parent_sha256:48d865b5a18a0a808a050f9b92910f7a73e2c120d36161cb53756743a6339b6d",
+    "parent_sha256:4cdb83680f9f3dfaa62a699157235d70c1a0894947ca02bad2e71434c2f5dfc9",
+    "parent_sha256:64ea0c1a0edd331ccac8b074f3c1703eab63512bec5f34e27a79dcf899bf954f",
+    "parent_sha256:68a684c2a344e27c73ab0da1ad89cb645013cc6d90b99514f08c1ad1d875cc02",
+    "parent_sha256:798017a9e404dd47235c8d883ad10d6948ab1dfdb167de86e5840662fb9d5b49",
+    "parent_sha256:952d4eb68fe7ff02293e74ed3f9195c7418f114a1675809b7b02fe4c59a301bf",
+    "parent_sha256:9d576fff2779f29b8e462662d119ad576ae047ec3e5bb2b4116c48d59b521d35",
+    "parent_sha256:b5e5f50ee10450907f30335f03ba303eb1cf2595ed2d3a873e19ccafea4d32a9",
+    "parent_sha256:b82f416a4940940b437913a3396ad9d9588b35a465f78c7e87d7e4a0d2e82fed",
+    "parent_sha256:bd7fbce48359bcdc85469e5a02872bab9f975bce824916639dc30196c8683b35",
+    "parent_sha256:c135415625dda25ca3a2ca0553d2dd2a3bb21f3a0a70ed9ee6964bea59aa0bf6",
+    "parent_sha256:cd3d5f9a84ef65b88d8c08775537d0f5425aedf8a2ba03968d5db00ca8099550",
+    "parent_sha256:d173107033b604f8763c4b3e81c8d0ad88b1c1274c7c5aa74b194cde93c3404b",
+    "parent_sha256:d37be8791e7583a7aa15fb5600b9454ba887499f1caec880e0eefbfc1edeef76",
+    "parent_sha256:dd11c6fb4a11d32ef52767a0430858d6a856026fb8ea2e4183c0991e694dc9b2",
+    "parent_sha256:f401d6242488c5ccb186b1b6c3098762bc2d8f15f1c17237783ff7f61553425f",
+    "parent_sha256:f8898921d3ea0b385a2ef133b0e308ad656a9cc55753e10048ccd859002237ee",
+    "parent_sha256:fc16bbb781f3ef2979df3f728f9466f28e71bed6b3cd1e35cbe177a4a5a61202"
+  ],
+  "compound_memberships": [
+    {
+      "canonical_parent_smiles": "Oc1cccc2cccnc12",
+      "chemical_parent_id": "parent_sha256:64ea0c1a0edd331ccac8b074f3c1703eab63512bec5f34e27a79dcf899bf954f",
+      "drug": "8-Hydroxyquinoline",
+      "murcko_scaffold": "c1ccc2ncccc2c1",
+      "split": "fitting",
+      "target_annotation_present": false,
+      "targets": []
+    },
+    {
+      "canonical_parent_smiles": "NC(=O)NC1NC(=O)NC1=O",
+      "chemical_parent_id": "parent_sha256:fc16bbb781f3ef2979df3f728f9466f28e71bed6b3cd1e35cbe177a4a5a61202",
+      "drug": "Allantoin",
+      "murcko_scaffold": "O=C1CNC(=O)N1",
+      "split": "validation",
+      "target_annotation_present": false,
+      "targets": []
+    },
+    {
+      "canonical_parent_smiles": "C=CC(=O)Nc1cc(Nc2nccc(-c3cn(C4CC4)c4ccccc34)n2)c(OC)cc1N(C)CCN(C)C",
+      "chemical_parent_id": "parent_sha256:f8898921d3ea0b385a2ef133b0e308ad656a9cc55753e10048ccd859002237ee",
+      "drug": "Almonertinib (hydrochloride)",
+      "murcko_scaffold": "c1ccc(Nc2nccc(-c3cn(C4CC4)c4ccccc34)n2)cc1",
+      "split": "fitting",
+      "target_annotation_present": true,
+      "targets": [
+        "EGFR"
+      ]
+    },
+    {
+      "canonical_parent_smiles": "COc1cc(NS(C)(=O)=O)ccc1Nc1c2ccccc2nc2ccccc12",
+      "chemical_parent_id": "parent_sha256:f401d6242488c5ccb186b1b6c3098762bc2d8f15f1c17237783ff7f61553425f",
+      "drug": "Amsacrine",
+      "murcko_scaffold": "c1ccc(Nc2c3ccccc3nc3ccccc23)cc1",
+      "split": "fitting",
+      "target_annotation_present": true,
+      "targets": [
+        "TOP2A"
+      ]
+    },
+    {
+      "canonical_parent_smiles": "O=C(O)CCNC(=O)c1ccc(N=Nc2ccc(O)c(C(=O)O)c2)cc1",
+      "chemical_parent_id": "parent_sha256:4cdb83680f9f3dfaa62a699157235d70c1a0894947ca02bad2e71434c2f5dfc9",
+      "drug": "Balsalazide (sodium hydrate)",
+      "murcko_scaffold": "c1ccc(N=Nc2ccccc2)cc1",
+      "split": "validation",
+      "target_annotation_present": true,
+      "targets": [
+        "IL6",
+        "STAT3"
+      ]
+    },
+    {
+      "canonical_parent_smiles": "CS(=O)(=O)OCCCCOS(C)(=O)=O",
+      "chemical_parent_id": "parent_sha256:b5e5f50ee10450907f30335f03ba303eb1cf2595ed2d3a873e19ccafea4d32a9",
+      "drug": "Busulfan",
+      "murcko_scaffold": "acyclic",
+      "split": "fitting",
+      "target_annotation_present": false,
+      "targets": []
+    },
+    {
+      "canonical_parent_smiles": "Clc1cccc(Cl)c1NC1=NCCN1",
+      "chemical_parent_id": "parent_sha256:9d576fff2779f29b8e462662d119ad576ae047ec3e5bb2b4116c48d59b521d35",
+      "drug": "Clonidine (hydrochloride)",
+      "murcko_scaffold": "c1ccc(NC2=NCCN2)cc1",
+      "split": "fitting",
+      "target_annotation_present": true,
+      "targets": [
+        "ADRA2A",
+        "ADRA2B",
+        "ADRA2C"
+      ]
+    },
+    {
+      "canonical_parent_smiles": "CC(=O)OC12COC1CC(O)C1(C)C(=O)C(O)C3=C(C)C(OC(=O)C(O)C(NC(=O)OC(C)(C)C)c4ccccc4)CC(O)(C(OC(=O)c4ccccc4)C21)C3(C)C",
+      "chemical_parent_id": "parent_sha256:dd11c6fb4a11d32ef52767a0430858d6a856026fb8ea2e4183c0991e694dc9b2",
+      "drug": "Docetaxel",
+      "murcko_scaffold": "O=C(CCc1ccccc1)OC1C=C2CC(=O)C3CCC4OCC4C3C(OC(=O)c3ccccc3)C(C2)C1",
+      "split": "fitting",
+      "target_annotation_present": false,
+      "targets": []
+    },
+    {
+      "canonical_parent_smiles": "CC(=O)OC1CC2(C)C(CC(O)C3C4(C)CCC(O)C(C)C4CCC32C)C1=C(CCC=C(C)C)C(=O)O",
+      "chemical_parent_id": "parent_sha256:03ee89f11ca4a4c168cde13bf750339a6c5e9b384e080296a329fe70ca2b454f",
+      "drug": "Fusidic acid",
+      "murcko_scaffold": "C=C1CCC2C1CCC1C3CCCCC3CCC21",
+      "split": "fitting",
+      "target_annotation_present": false,
+      "targets": []
+    },
+    {
+      "canonical_parent_smiles": "CCCCCCc1ccc(O)cc1O",
+      "chemical_parent_id": "parent_sha256:19abbfe29be8087844b2a87ac6ca80e4210975a608a92e4076d2f9c44d88daf1",
+      "drug": "Hexylresorcinol",
+      "murcko_scaffold": "c1ccccc1",
+      "split": "fitting",
+      "target_annotation_present": false,
+      "targets": []
+    },
+    {
+      "canonical_parent_smiles": "CC(=O)C1(O)Cc2c(O)c3c(c(O)c2C(OC2CC(N)C(O)C(C)O2)C1)C(=O)c1ccccc1C3=O",
+      "chemical_parent_id": "parent_sha256:288dca2c0779b0dca4d3ddd0fa49905f70aec43d045ee6caa7cca330ff8d1524",
+      "drug": "Idarubicin (hydrochloride)",
+      "murcko_scaffold": "O=C1c2ccccc2C(=O)c2cc3c(cc21)CCCC3OC1CCCCO1",
+      "split": "fitting",
+      "target_annotation_present": true,
+      "targets": [
+        "TOP2A"
+      ]
+    },
+    {
+      "canonical_parent_smiles": "O=C1c2c(O)ccc(O)c2C(=O)c2c(NCCNCCO)ccc(NCCNCCO)c21",
+      "chemical_parent_id": "parent_sha256:48d865b5a18a0a808a050f9b92910f7a73e2c120d36161cb53756743a6339b6d",
+      "drug": "Mitoxantrone (dihydrochloride)",
+      "murcko_scaffold": "O=C1c2ccccc2C(=O)c2ccccc21",
+      "split": "validation",
+      "target_annotation_present": true,
+      "targets": [
+        "PRKCA",
+        "TOP2A",
+        "TOP2B"
+      ]
+    },
+    {
+      "canonical_parent_smiles": "CCOc1cc2ncc(C#N)c(Nc3ccc(OCc4ccccn4)c(Cl)c3)c2cc1NC(=O)C=CCN(C)C",
+      "chemical_parent_id": "parent_sha256:b82f416a4940940b437913a3396ad9d9588b35a465f78c7e87d7e4a0d2e82fed",
+      "drug": "Neratinib (maleate)",
+      "murcko_scaffold": "c1ccc(COc2ccc(Nc3ccnc4ccccc34)cc2)nc1",
+      "split": "fitting",
+      "target_annotation_present": true,
+      "targets": [
+        "EGFR",
+        "ERBB2"
+      ]
+    },
+    {
+      "canonical_parent_smiles": "Cc1nc2ccc(CN(C)c3ccc(C(=O)NC(CCC(=O)O)C(=O)O)s3)cc2c(=O)[nH]1",
+      "chemical_parent_id": "parent_sha256:14c7df7d1e83fa4e24ed85b157e397fc9daa4e002bd04182844735877f6f19a6",
+      "drug": "Raltitrexed",
+      "murcko_scaffold": "O=c1[nH]cnc2ccc(CNc3cccs3)cc12",
+      "split": "fitting",
+      "target_annotation_present": true,
+      "targets": [
+        "TYMS"
+      ]
+    },
+    {
+      "canonical_parent_smiles": "COC1CC2CCC(C)C(O)(O2)C(=O)C(=O)N2CCCCC2C(=O)OC(C(C)CC2CCC(O)C(OC)C2)CC(=O)C(C)C=C(C)C(O)C(OC)C(=O)C(C)CC(C)C=CC=CC=C1C",
+      "chemical_parent_id": "parent_sha256:07f4ab32053ef6fb3026eec448d5ae5decada8e14d822a96d2c8deb1c6920f20",
+      "drug": "Rapamycin",
+      "murcko_scaffold": "O=C1CCC=CCC(=O)CC(CCC2CCCCC2)OC(=O)C2CCCCN2C(=O)C(=O)C2CCCC(CCC=CC=CC=CCCC1)O2",
+      "split": "fitting",
+      "target_annotation_present": true,
+      "targets": [
+        "FKBP1A",
+        "MTOR"
+      ]
+    },
+    {
+      "canonical_parent_smiles": "CC(C=CC1=C(C)CCCC1(C)C)=CC=CC(C)=CC(=O)O",
+      "chemical_parent_id": "parent_sha256:cd3d5f9a84ef65b88d8c08775537d0f5425aedf8a2ba03968d5db00ca8099550",
+      "drug": "Retinoic acid",
+      "murcko_scaffold": "C1=CCCCC1",
+      "split": "validation",
+      "target_annotation_present": true,
+      "targets": [
+        "PPARD",
+        "RARA",
+        "RARB",
+        "RARG"
+      ]
+    },
+    {
+      "canonical_parent_smiles": "CC(C)c1nc(CN(C)C(=O)NC(C(=O)NC(Cc2ccccc2)CC(O)C(Cc2ccccc2)NC(=O)OCc2cncs2)C(C)C)cs1",
+      "chemical_parent_id": "parent_sha256:47e59459eb3fe06849524525b6285899d564c73e7ee0403ab81bddd244171658",
+      "drug": "Ritonavir",
+      "murcko_scaffold": "O=C(CNC(=O)NCc1cscn1)NC(CCC(Cc1ccccc1)NC(=O)OCc1cncs1)Cc1ccccc1",
+      "split": "fitting",
+      "target_annotation_present": false,
+      "targets": []
+    },
+    {
+      "canonical_parent_smiles": "COC1CC2CCC(C)C(O)(O2)C(=O)C(=O)N2CCCCC2C(=O)OC(C(C)CC2CCC(OC(=O)C(C)(CO)CO)C(OC)C2)CC(=O)C(C)C=C(C)C(O)C(OC)C(=O)C(C)CC(C)C=CC=CC=C1C",
+      "chemical_parent_id": "parent_sha256:68a684c2a344e27c73ab0da1ad89cb645013cc6d90b99514f08c1ad1d875cc02",
+      "drug": "Temsirolimus",
+      "murcko_scaffold": "O=C1CCC=CCC(=O)CC(CCC2CCCCC2)OC(=O)C2CCCCN2C(=O)C(=O)C2CCCC(CCC=CC=CC=CCCC1)O2",
+      "split": "outer",
+      "target_annotation_present": true,
+      "targets": [
+        "MTOR"
+      ]
+    },
+    {
+      "canonical_parent_smiles": "CC1CCN(C(=O)CC#N)CC1N(C)c1ncnc2[nH]ccc12",
+      "chemical_parent_id": "parent_sha256:d173107033b604f8763c4b3e81c8d0ad88b1c1274c7c5aa74b194cde93c3404b",
+      "drug": "Tofacitinib",
+      "murcko_scaffold": "c1nc(NC2CCCNC2)c2cc[nH]c2n1",
+      "split": "outer",
+      "target_annotation_present": true,
+      "targets": [
+        "JAK1",
+        "JAK2",
+        "JAK3"
+      ]
+    },
+    {
+      "canonical_parent_smiles": "CC12C=CC(=O)C=C1CCC1C3CC(O)C(O)(C(=O)CO)C3(C)CC(O)C12F",
+      "chemical_parent_id": "parent_sha256:c135415625dda25ca3a2ca0553d2dd2a3bb21f3a0a70ed9ee6964bea59aa0bf6",
+      "drug": "Triamcinolone",
+      "murcko_scaffold": "O=C1C=CC2C(=C1)CCC1C3CCCC3CCC21",
+      "split": "outer",
+      "target_annotation_present": true,
+      "targets": [
+        "NR3C1"
+      ]
+    },
+    {
+      "canonical_parent_smiles": "COc1cc(NCc2ccc3nc(N)nc(N)c3c2C)cc(OC)c1OC",
+      "chemical_parent_id": "parent_sha256:798017a9e404dd47235c8d883ad10d6948ab1dfdb167de86e5840662fb9d5b49",
+      "drug": "Trimetrexate",
+      "murcko_scaffold": "c1ccc(NCc2ccc3ncncc3c2)cc1",
+      "split": "fitting",
+      "target_annotation_present": true,
+      "targets": [
+        "DHFR"
+      ]
+    },
+    {
+      "canonical_parent_smiles": "Nc1cc(F)ccc1NC(=O)c1ccc(CNC(=O)C=Cc2cccnc2)cc1",
+      "chemical_parent_id": "parent_sha256:952d4eb68fe7ff02293e74ed3f9195c7418f114a1675809b7b02fe4c59a301bf",
+      "drug": "Tucidinostat",
+      "murcko_scaffold": "O=C(C=Cc1cccnc1)NCc1ccc(C(=O)Nc2ccccc2)cc1",
+      "split": "fitting",
+      "target_annotation_present": true,
+      "targets": [
+        "HDAC1",
+        "HDAC10",
+        "HDAC11",
+        "HDAC2",
+        "HDAC3",
+        "HDAC8"
+      ]
+    },
+    {
+      "canonical_parent_smiles": "OCc1cc(C(O)CNCCCCCCOCCOCc2c(Cl)cccc2Cl)ccc1O",
+      "chemical_parent_id": "parent_sha256:bd7fbce48359bcdc85469e5a02872bab9f975bce824916639dc30196c8683b35",
+      "drug": "Vilanterol",
+      "murcko_scaffold": "c1ccc(CCNCCCCCCOCCOCc2ccccc2)cc1",
+      "split": "outer",
+      "target_annotation_present": true,
+      "targets": [
+        "ADRB2"
+      ]
+    },
+    {
+      "canonical_parent_smiles": "CCC1(O)CC2CN(CCc3c([nH]c4ccccc34)C(C(=O)OC)(c3cc4c(cc3OC)N(C)C3C(O)(C(=O)OC)C(OC(C)=O)C5(CC)C=CCN6CCC43C65)C2)C1",
+      "chemical_parent_id": "parent_sha256:d37be8791e7583a7aa15fb5600b9454ba887499f1caec880e0eefbfc1edeef76",
+      "drug": "Vinblastine (sulfate)",
+      "murcko_scaffold": "C1=CC2CCC3Nc4ccc(C5CC6CCCN(CCc7c5[nH]c5ccccc75)C6)cc4C34CCN(C1)C24",
+      "split": "outer",
+      "target_annotation_present": false,
+      "targets": []
+    }
+  ],
+  "excluded_historical_assignments": [
+    {
+      "cancer": true,
+      "cell_line": "CVCL_0023",
+      "histology": "NCIt; C3512; Lung adenocarcinoma",
+      "lineage": "lung",
+      "related_group": "CVCL_0023",
+      "responses_previously_inspected": true,
+      "role": "held_development",
+      "tissue": "Lung"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_0069",
+      "histology": "NCIt; C3224; Melanoma",
+      "lineage": "skin",
+      "related_group": "CVCL_0069",
+      "responses_previously_inspected": true,
+      "role": "outer_excluded",
+      "tissue": "Skin"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_0131",
+      "histology": "NCIt; C3058; Glioblastoma; ORDO; Orphanet_360; Glioblastoma",
+      "lineage": "cns",
+      "related_group": "CVCL_0131",
+      "responses_previously_inspected": true,
+      "role": "outer_excluded",
+      "tissue": "CNS/Brain"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_0179",
+      "histology": "NCIt; C4194; Invasive breast carcinoma of no special type",
+      "lineage": "breast",
+      "related_group": "CVCL_0179",
+      "responses_previously_inspected": true,
+      "role": "outer_excluded",
+      "tissue": "Breast"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_0218",
+      "histology": "NCIt; C4349; Colon adenocarcinoma",
+      "lineage": "colorectal",
+      "related_group": "CVCL_0218",
+      "responses_previously_inspected": true,
+      "role": "outer_excluded",
+      "tissue": "Bowel"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_0292",
+      "histology": "NCIt; C4349; Colon adenocarcinoma",
+      "lineage": "colorectal",
+      "related_group": "CVCL_0248",
+      "responses_previously_inspected": true,
+      "role": "outer_excluded",
+      "tissue": "Bowel"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_0320",
+      "histology": "NCIt; C4349; Colon adenocarcinoma",
+      "lineage": "colorectal",
+      "related_group": "CVCL_0144",
+      "responses_previously_inspected": true,
+      "role": "outer_excluded",
+      "tissue": "Bowel"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_0332",
+      "histology": "NCIt; C4194; Invasive breast carcinoma of no special type",
+      "lineage": "breast",
+      "related_group": "CVCL_0332",
+      "responses_previously_inspected": true,
+      "role": "outer_excluded",
+      "tissue": "Breast"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_0397",
+      "histology": "NCIt; C4349; Colon adenocarcinoma",
+      "lineage": "colorectal",
+      "related_group": "CVCL_0306",
+      "responses_previously_inspected": true,
+      "role": "outer_excluded",
+      "tissue": "Bowel"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_0399",
+      "histology": "NCIt; C4349; Colon adenocarcinoma",
+      "lineage": "colorectal",
+      "related_group": "CVCL_0399",
+      "responses_previously_inspected": true,
+      "role": "outer_excluded",
+      "tissue": "Bowel"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_0504",
+      "histology": "NCIt; C4910; Colon carcinoma",
+      "lineage": "colorectal",
+      "related_group": "CVCL_0504",
+      "responses_previously_inspected": true,
+      "role": "outer_excluded",
+      "tissue": "Bowel"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_0546",
+      "histology": "NCIt; C4349; Colon adenocarcinoma",
+      "lineage": "colorectal",
+      "related_group": "CVCL_0546",
+      "responses_previously_inspected": true,
+      "role": "outer_excluded",
+      "tissue": "Bowel"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_1097",
+      "histology": "NCIt; C3802; Amelanotic melanoma",
+      "lineage": "skin",
+      "related_group": "CVCL_1097",
+      "responses_previously_inspected": true,
+      "role": "outer_excluded",
+      "tissue": "Skin"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_1239",
+      "histology": "NCIt; C60781; Astrocytoma; ORDO; Orphanet_94; Astrocytoma",
+      "lineage": "cns",
+      "related_group": "CVCL_1239",
+      "responses_previously_inspected": true,
+      "role": "outer_excluded",
+      "tissue": "CNS/Brain"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_1381",
+      "histology": "NCIt; C3802; Amelanotic melanoma",
+      "lineage": "skin",
+      "related_group": "CVCL_1381",
+      "responses_previously_inspected": true,
+      "role": "outer_excluded",
+      "tissue": "Skin"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_1666",
+      "histology": "NCIt; C3224; Melanoma",
+      "lineage": "skin",
+      "related_group": "CVCL_1666",
+      "responses_previously_inspected": true,
+      "role": "outer_excluded",
+      "tissue": "Skin"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_1717",
+      "histology": "NCIt; C4349; Colon adenocarcinoma",
+      "lineage": "colorectal",
+      "related_group": "CVCL_1717",
+      "responses_previously_inspected": true,
+      "role": "outer_excluded",
+      "tissue": "Bowel"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_1724",
+      "histology": "NCIt; C4349; Colon adenocarcinoma",
+      "lineage": "colorectal",
+      "related_group": "CVCL_1724",
+      "responses_previously_inspected": true,
+      "role": "outer_excluded",
+      "tissue": "Bowel"
+    }
+  ],
+  "origin_groups_permuted": [
+    "CVCL_1517",
+    "CVCL_0480",
+    "CVCL_1495",
+    "CVCL_1731",
+    "CVCL_1056",
+    "CVCL_1478",
+    "CVCL_0371",
+    "CVCL_0366",
+    "CVCL_0459",
+    "CVCL_0293",
+    "CVCL_0006",
+    "CVCL_1547",
+    "CVCL_0359",
+    "CVCL_0486",
+    "CVCL_1285",
+    "CVCL_1693",
+    "CVCL_0152",
+    "CVCL_0334",
+    "CVCL_1550",
+    "CVCL_0028",
+    "CVCL_1094",
+    "CVCL_0428"
+  ],
+  "origin_groups_sorted": [
+    "CVCL_0006",
+    "CVCL_0028",
+    "CVCL_0152",
+    "CVCL_0293",
+    "CVCL_0334",
+    "CVCL_0359",
+    "CVCL_0366",
+    "CVCL_0371",
+    "CVCL_0428",
+    "CVCL_0459",
+    "CVCL_0480",
+    "CVCL_0486",
+    "CVCL_1056",
+    "CVCL_1094",
+    "CVCL_1285",
+    "CVCL_1478",
+    "CVCL_1495",
+    "CVCL_1517",
+    "CVCL_1547",
+    "CVCL_1550",
+    "CVCL_1693",
+    "CVCL_1731"
+  ],
+  "origin_memberships": [
+    {
+      "cancer": true,
+      "cell_line": "CVCL_0028",
+      "histology": "NCIt; C26687; Acanthosis nigricans; NCIt; C40145; Type I endometrial adenocarcinoma",
+      "historical_role": "train",
+      "lineage": "uterus",
+      "related_group": "CVCL_0028",
+      "responses_previously_inspected": true,
+      "split": "fitting",
+      "tissue": "Uterus"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_0152",
+      "histology": "NCIt; C9120; Pancreatic ductal adenocarcinoma",
+      "historical_role": "train",
+      "lineage": "pancreas",
+      "related_group": "CVCL_0152",
+      "responses_previously_inspected": true,
+      "split": "fitting",
+      "tissue": "Pancreas"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_0293",
+      "histology": "NCIt; C39749; Type II endometrial adenocarcinoma",
+      "historical_role": "train",
+      "lineage": "uterus",
+      "related_group": "CVCL_0293",
+      "responses_previously_inspected": true,
+      "split": "fitting",
+      "tissue": "Uterus"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_0334",
+      "histology": "NCIt; C8294; Pancreatic adenocarcinoma",
+      "historical_role": "train",
+      "lineage": "pancreas",
+      "related_group": "CVCL_0334",
+      "responses_previously_inspected": true,
+      "split": "fitting",
+      "tissue": "Pancreas"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_0359",
+      "histology": "NCIt; C4912; Bladder carcinoma",
+      "historical_role": "train",
+      "lineage": "urinary_tract",
+      "related_group": "CVCL_0359",
+      "responses_previously_inspected": true,
+      "split": "fitting",
+      "tissue": "Bladder/Urinary Tract"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_0366",
+      "histology": "NCIt; C7956; Adult hepatocellular carcinoma; ORDO; Orphanet_210159; Adult hepatocellular carcinoma",
+      "historical_role": "train",
+      "lineage": "liver",
+      "related_group": "CVCL_0366",
+      "responses_previously_inspected": true,
+      "split": "validation",
+      "tissue": "Liver"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_0371",
+      "histology": "NCIt; C2993; Down syndrome; NCIt; C5250; Gastric signet ring cell adenocarcinoma; ORDO; Orphanet_870; Down syndrome",
+      "historical_role": "train",
+      "lineage": "gastric",
+      "related_group": "CVCL_0371",
+      "responses_previously_inspected": true,
+      "split": "validation",
+      "tissue": "Esophagus/Stomach"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_0428",
+      "histology": "NCIt; C5722; Pancreatic undifferentiated carcinoma",
+      "historical_role": "train",
+      "lineage": "pancreas",
+      "related_group": "CVCL_0428",
+      "responses_previously_inspected": true,
+      "split": "fitting",
+      "tissue": "Pancreas"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_0459",
+      "histology": "NCIt; C4450; Lung large cell carcinoma",
+      "historical_role": "train",
+      "lineage": "lung",
+      "related_group": "CVCL_0459",
+      "responses_previously_inspected": true,
+      "split": "fitting",
+      "tissue": "Lung"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_0480",
+      "histology": "NCIt; C9120; Pancreatic ductal adenocarcinoma",
+      "historical_role": "train",
+      "lineage": "pancreas",
+      "related_group": "CVCL_0480",
+      "responses_previously_inspected": true,
+      "split": "outer",
+      "tissue": "Pancreas"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_1056",
+      "histology": "NCIt; C9385; Renal cell carcinoma; ORDO; Orphanet_217071; Renal cell carcinoma",
+      "historical_role": "train",
+      "lineage": "kidney",
+      "related_group": "CVCL_1056",
+      "responses_previously_inspected": true,
+      "split": "validation",
+      "tissue": "Kidney"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_1094",
+      "histology": "NCIt; C180841; Human papillomavirus-independent cervical squamous cell carcinoma; ORDO; Orphanet_213767; Squamous cell carcinoma of the cervix uteri",
+      "historical_role": "train",
+      "lineage": "cervix",
+      "related_group": "CVCL_1094",
+      "responses_previously_inspected": true,
+      "split": "fitting",
+      "tissue": "Cervix"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_1098",
+      "histology": "NCIt; C3728; Hepatoblastoma; ORDO; Orphanet_449; Hepatoblastoma",
+      "historical_role": "train",
+      "lineage": "liver",
+      "related_group": "CVCL_0006",
+      "responses_previously_inspected": true,
+      "split": "fitting",
+      "tissue": "Liver"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_1119",
+      "histology": "NCIt; C2975; Cystic fibrosis; NCIt; C9120; Pancreatic ductal adenocarcinoma; ORDO; Orphanet_586; Cystic fibrosis",
+      "historical_role": "train",
+      "lineage": "pancreas",
+      "related_group": "CVCL_0486",
+      "responses_previously_inspected": true,
+      "split": "fitting",
+      "tissue": "Pancreas"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_1285",
+      "histology": "NCIt; C3512; Lung adenocarcinoma",
+      "historical_role": "train",
+      "lineage": "lung",
+      "related_group": "CVCL_1285",
+      "responses_previously_inspected": true,
+      "split": "fitting",
+      "tissue": "Lung"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_1478",
+      "histology": "NCIt; C3512; Lung adenocarcinoma",
+      "historical_role": "train",
+      "lineage": "lung",
+      "related_group": "CVCL_1478",
+      "responses_previously_inspected": true,
+      "split": "validation",
+      "tissue": "Lung"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_1495",
+      "histology": "NCIt; C3512; Lung adenocarcinoma",
+      "historical_role": "train",
+      "lineage": "lung",
+      "related_group": "CVCL_1495",
+      "responses_previously_inspected": true,
+      "split": "outer",
+      "tissue": "Lung"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_1517",
+      "histology": "NCIt; C3512; Lung adenocarcinoma",
+      "historical_role": "train",
+      "lineage": "lung",
+      "related_group": "CVCL_1517",
+      "responses_previously_inspected": true,
+      "split": "outer",
+      "tissue": "Lung"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_1547",
+      "histology": "NCIt; C3512; Lung adenocarcinoma",
+      "historical_role": "train",
+      "lineage": "lung",
+      "related_group": "CVCL_1547",
+      "responses_previously_inspected": true,
+      "split": "fitting",
+      "tissue": "Lung"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_1550",
+      "histology": "NCIt; C3512; Lung adenocarcinoma",
+      "historical_role": "train",
+      "lineage": "lung",
+      "related_group": "CVCL_1550",
+      "responses_previously_inspected": true,
+      "split": "fitting",
+      "tissue": "Lung"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_1693",
+      "histology": "NCIt; C4917; Lung small cell carcinoma; ORDO; Orphanet_70573; Small cell lung cancer",
+      "historical_role": "train",
+      "lineage": "lung",
+      "related_group": "CVCL_1693",
+      "responses_previously_inspected": true,
+      "split": "fitting",
+      "tissue": "Lung"
+    },
+    {
+      "cancer": true,
+      "cell_line": "CVCL_1731",
+      "histology": "NCIt; C3493; Lung squamous cell carcinoma",
+      "historical_role": "train",
+      "lineage": "lung",
+      "related_group": "CVCL_1731",
+      "responses_previously_inspected": true,
+      "split": "outer",
+      "tissue": "Lung"
+    }
+  ],
+  "recipe": {
+    "allocation": "First explicit outer_count groups, next explicit validation_count groups, remainder fitting; no redraws or stratification",
+    "chemical_parent_algorithm": [
+      "Chem.MolFromSmiles(deposited canonical_smiles)",
+      "rdMolStandardize.FragmentParent(molecule) with library defaults",
+      "rdMolStandardize.Uncharger().uncharge(parent) with library defaults",
+      "Chem.SanitizeMol(parent)",
+      "Chem.MolToSmiles(parent, canonical=True, isomericSmiles=True)",
+      "chemical_parent_id = parent_sha256: + sha256(canonical_parent_smiles encoded UTF-8).hexdigest()"
+    ],
+    "group_counts": {
+      "unseen_compound": {
+        "fitting": 15,
+        "outer": 5,
+        "validation": 4
+      },
+      "unseen_line": {
+        "fitting": 14,
+        "outer": 4,
+        "validation": 4
+      }
+    },
+    "group_order": "Python sorted unique UTF-8 string identifiers before permutation",
+    "origin_algorithm": "Use saved related_group from verified historical assignments; only historical role=train eligible",
+    "partition_integrity": "All plates, repeated wells and cells of a group share its task split; historic held_development and outer_excluded remain excluded",
+    "query_controls": "Reuse saved query_control_cell=True identities without resampling; 128 per physical control well and exactly two wells per line/plate",
+    "response_preparation_scope": "Metadata-only split assignment, preceding task-specific gene selection and transform fitting.",
+    "rng": "numpy.random.default_rng (PCG64), fresh generator with seed 42 independently for each task",
+    "scaffold_algorithm": "MurckoScaffold.MurckoScaffoldSmiles(mol=parent, includeChirality=False); empty scaffold labeled acyclic; reporting only",
+    "split_seed": 42,
+    "status": "frozen",
+    "versions": {
+      "numpy": "2.5.3",
+      "polars": "2.0.0",
+      "python": "3.12.2",
+      "rdkit": "2026.09.1"
+    }
+  },
+  "status": "frozen"
+}

@@ -1,0 +1,46 @@
+{
+  "sources": {
+    "expression": {
+      "filename": "CCLE_expression.csv",
+      "sha256": "55b00be1cee3fd0f42ba80370586fd6c499b6dddf37a67f3b994409f0de86a90",
+      "url": "https://ndownloader.figshare.com/files/22897976"
+    },
+    "responses": {
+      "filename": "primary-screen-replicate-collapsed-logfold-change.csv",
+      "sha256": "76c66a52115ed1653cc0e609f5cd0c676f5c2076beca9e585ca3f44649a1784c",
+      "url": "https://ndownloader.figshare.com/files/36794580"
+    },
+    "treatments": {
+      "filename": "primary-screen-replicate-collapsed-treatment-info.csv",
+      "sha256": "f92e58eb04b0db5c35412b08c50446078de153a2f6a5b862cdb89f532ed29bc5",
+      "url": "https://ndownloader.figshare.com/files/36794583"
+    },
+    "hgnc": {
+      "filename": "hgnc_complete_set_2026-11-10.tsv",
+      "sha256": "3944cdad7affce5bc2c7d63d7079d7e68762ed28ef414fc287cc0f57c4b0d78f",
+      "url": "https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt"
+    },
+    "interactions": {
+      "filename": "omnipath_academic_2026-11-10.tsv",
+      "sha256": "4725d93b2edce936b08a5bbde7a853173c98f6ddf7888474f7ef54b2b75a9947",
+      "url": "https://omnipathdb.org/interactions?datasets=omnipath&organisms=9606&genesymbols=1&fields=sources,references,curation_effort&license=academic"
+    },
+    "resources": {
+      "filename": "omnipath_resources_2026-11-10.json",
+      "sha256": "84f756a977accc3c05a6d026272cd55fd5f52f75fd3d347d7f3460ea1a7a86da",
+      "url": "https://omnipathdb.org/resources?format=json"
+    }
+  },
+  "unresolved_structure_ids": ["BRD-U25960968-000-01-9"],
+  "expected_array_sha256": {
+    "edge_index": "ea6fbe3d6c0a1f6dc7a47198405984708e67210cc484d865ccd981b5a508822a",
+    "edge_type": "602eb7fb9e73818077e391410de041e45e6c072bd09734a5d16361eaaa54b5a0",
+    "expression": "4f61ddb94a038f0ca26b891fe84fbdf07791d9833febe8c3656f250e777956df",
+    "graph_expression_column_indices": "8b79eb2054bcf8d12744afa306a2b29b6e95a25a118ce465f8ff9e2970de3925",
+    "common_graph_evaluation_mask": "f3ad08e5715571e9dcb8405f3960038c94ae60cb61f9972e4722ddc75cb88c2f",
+    "y": "496cba2814682f6fc138e9b94f8cdb4a809c5de57dc85c53019fe671e29a2152",
+    "fingerprints": "56e29ef77827bf3ef1b4341fad58d1baa4bc282962393860c10a6da780af96b2",
+    "target_indices": "d2ea6d7221a706c8470362bd3ea52aaa4d603c741956aaa11fd6e47ed93a90f4",
+    "target_ptr": "4f35fd267279525168cc7e2dd1607b29f5c7505fb283b70d52b383baa28a98d8"
+  }
+}

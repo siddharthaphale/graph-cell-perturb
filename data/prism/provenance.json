@@ -1,0 +1,27 @@
+{
+  "dataset_id": "prism20q2_graph_v1_1_2026-11-11",
+  "schema_version": 1,
+  "frozen_prism_release": "10.6084/m9.figshare.20564034.v1",
+  "frozen_depmap_release": "10.6084/m9.figshare.12280541.v4",
+  "frozen_panel_sha256": "c7328512aa2d5772a8d8c88b77ddfc487b56d95a306534f3e2cdadbd5f7bba7e",
+  "frozen_split_sha256": "0541a10d6b717d7e67642a8581d8d27b01a5bb89365b9e544a06b84030bee442",
+  "graph_policy_sha256": "11eb573c9627d8d6db180c31333408da80249ba08dd8b43e1a9674b74d8600ad",
+  "graph_licenses": "All contributing resources on every retained aggregate row are CC0 or CC BY. Retained attribution and resource metadata are in reports/resource_licenses.json; raw OmniPath snapshot has broader source licenses and is not part of the shareable derivative.",
+  "annotation_license": "PRISM and DepMap attribution: see original Figshare releases and frozen provenance. HGNC CC0. Derived graph uses attributable CC licenses; code license is separate.",
+  "bundle_manifest_sha256": "9c0262af87c5026233ac5db5637ebdbd6e681e10ba26fa7094e107bb963016c1",
+  "prepared_input_sha256": {
+    "data/cell_features.npz": "cb36433080a0203bd1f2eb27ddbb7d87666860efd6c47036c0e797ab9fa7c0af",
+    "data/cells.csv": "4e7d9c87a13ec5fe41e8e59a2a12df61da9cb6d1a47cd7f959a9cd6916f2d149",
+    "data/drug_features.npz": "3eb0373e8dca28b61aaf3f63e1f822d21f0601772bc92f226fcfa3259ca0b24c",
+    "data/drugs.csv": "8c6c6416b79fd9cb665dc228c2ff6e8fe31bee330a9acf571207a266901b085f",
+    "data/graph.npz": "1346d8a915fb14ea722a6de9aa9b12f14da3ff510800abfa3a3c910d1383064a",
+    "data/nodes.csv": "c79c83c422bb12ed5296605118dc8fe9f110b8c8c8d34c26fa0fbd22e58bd16b",
+    "data/responses.npz": "cd580e6aa7b3a920f04c233fef28db482203b135f4d07c3bfbc21088b0d02a4c",
+    "data/split_references.json": "9ccbed07a7843f388b0d00fda7bbf005365a872feb8b35db012759e15c34991f"
+  },
+  "cohort_files": {
+    "cells.csv": "Frozen cell axis projected onto identifiers and primary tissue.",
+    "drugs.csv": "Full frozen treatment axis with corrected graph eligibility.",
+    "split_references.json": "Original fitting, validation, and reserved glioma indices with a public description. The prepared_input_sha256 digest applies to the file in the full bundle."
+  }
+}

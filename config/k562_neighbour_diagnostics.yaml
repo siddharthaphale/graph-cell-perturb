@@ -1,0 +1,4 @@
+seed: 42
+bootstrap_draws: 5000
+interval_level: 0.95
+count_bin_starts: [0, 1, 2, 5]

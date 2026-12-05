@@ -1,0 +1,9 @@
+seed: 42
+genes: 2000
+alphas: [0.03, 0.1, 0.3, 1.0]
+l1_ratios: [0.2, 0.8]
+iteration_caps: [500, 2000, 8000, 32000, 128000]
+tol: 0.0001
+include_inner_drug_mean_candidate: true
+workers: 4
+threads_per_worker: 1

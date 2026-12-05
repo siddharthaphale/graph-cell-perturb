@@ -1,0 +1,5593 @@
+{
+  "schema_version": "tahoe_harmonized_mean_response_metrics_v1",
+  "settings": {
+    "top_genes": 50,
+    "confidence_level": 0.95,
+    "expected_repetitions": 10,
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 2291636500
+  },
+  "definitions": {
+    "discrimination": "(candidate_count - average_exact_tie_L1_rank)/(candidate_count-1)",
+    "candidate_panel": "Saved split, cell line and plate; observations averaged within treatment.",
+    "response_overlap": "Absolute-change top-k intersection/k; stable saved-gene-order tie breaks; not DE.",
+    "response_direction": "Sign agreement on observed absolute-change top-k; zero has sign zero.",
+    "response_spearman": "Signed-change Spearman on observed absolute-change top-k; constants undefined.",
+    "specificity": "Intact minus mean frozen-permutation discrimination; same candidate panels.",
+    "rmse": "Per-well root mean square signed-response error, then the declared hierarchy; not the square root of aggregated MSE.",
+    "mse": "Per-well mean square signed-response error, then the declared hierarchy.",
+    "pearson_delta": "Pearson across original matched-control response changes; constant predictions are undefined.",
+    "top_genes": 50,
+    "direction_of_paired_effect": "Positive favors the graph: reference minus graph for errors, graph minus reference otherwise.",
+    "mrr": "Original Euclidean-distance mean reciprocal rank, retained separately; PDS was recomputed from raw profiles, not converted from aggregate MRR."
+  },
+  "repeated": {
+    "unseen_compound": {
+      "absolute": {
+        "graph": {
+          "rmse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.11771218356256075,
+            "sd": 0.01417214237291064,
+            "ci_lower": 0.10757404364369963,
+            "ci_upper": 0.12785032348142186
+          },
+          "mse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.016498345931517257,
+            "sd": 0.005987865894495988,
+            "ci_lower": 0.012214884711863341,
+            "ci_upper": 0.020781807151171172
+          },
+          "pearson_delta": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.6050544566682955,
+            "sd": 0.027907415238148117,
+            "ci_lower": 0.5850906944498953,
+            "ci_upper": 0.6250182188866957
+          },
+          "discrimination": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.47863636363636364,
+            "sd": 0.02838534361011147,
+            "ci_lower": 0.4583307120565201,
+            "ci_upper": 0.4989420152162072
+          },
+          "response_overlap": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.31358181818181824,
+            "sd": 0.025592060006055316,
+            "ci_lower": 0.2952743613184709,
+            "ci_upper": 0.3318892750451656
+          },
+          "response_direction": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.8934,
+            "sd": 0.012697671203590442,
+            "ci_lower": 0.8843166332147667,
+            "ci_upper": 0.9024833667852332
+          },
+          "response_spearman": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.6290508348794063,
+            "sd": 0.037656993535111594,
+            "ci_lower": 0.6021126444959716,
+            "ci_upper": 0.655989025262841
+          },
+          "euclidean_mrr_original": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.4354772727272727,
+            "sd": 0.024857774450205383,
+            "ci_lower": 0.41769509210725714,
+            "ci_upper": 0.4532594533472883
+          }
+        },
+        "mlp": {
+          "rmse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.13624565006133682,
+            "sd": 0.011556664114996272,
+            "ci_lower": 0.12797851057669088,
+            "ci_upper": 0.14451278954598276
+          },
+          "mse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.021530247104277665,
+            "sd": 0.0050612769915557385,
+            "ci_lower": 0.017909627655337837,
+            "ci_upper": 0.025150866553217494
+          },
+          "pearson_delta": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.4706931702718816,
+            "sd": 0.023759815109745033,
+            "ci_lower": 0.45369642244853936,
+            "ci_upper": 0.4876899180952239
+          },
+          "discrimination": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.46125,
+            "sd": 0.03168012074637738,
+            "ci_lower": 0.4385874068420944,
+            "ci_upper": 0.4839125931579056
+          },
+          "response_overlap": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.25220909090909094,
+            "sd": 0.020683501984958923,
+            "ci_lower": 0.23741300492449263,
+            "ci_upper": 0.26700517689368924
+          },
+          "response_direction": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.8341000000000001,
+            "sd": 0.02464567828684266,
+            "ci_lower": 0.8164695438351759,
+            "ci_upper": 0.8517304561648242
+          },
+          "response_spearman": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.5491930590417985,
+            "sd": 0.030668128323842088,
+            "ci_lower": 0.5272544016521435,
+            "ci_upper": 0.5711317164314534
+          },
+          "euclidean_mrr_original": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.42943181818181825,
+            "sd": 0.02487026971675426,
+            "ci_lower": 0.411640698986585,
+            "ci_upper": 0.4472229373770515
+          }
+        },
+        "mlp_annotations": {
+          "rmse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.13652668363899348,
+            "sd": 0.011563326820035857,
+            "ci_lower": 0.12825477794228501,
+            "ci_upper": 0.14479858933570194
+          },
+          "mse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.021620472440528143,
+            "sd": 0.005046465807515276,
+            "ci_lower": 0.018010448274377262,
+            "ci_upper": 0.025230496606679025
+          },
+          "pearson_delta": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.47008037274898395,
+            "sd": 0.021358256011354902,
+            "ci_lower": 0.45480159681177174,
+            "ci_upper": 0.4853591486861962
+          },
+          "discrimination": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.4617045454545455,
+            "sd": 0.030194169995956498,
+            "ci_lower": 0.44010493742788576,
+            "ci_upper": 0.4833041534812052
+          },
+          "response_overlap": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.2542545454545455,
+            "sd": 0.020908599028030734,
+            "ci_lower": 0.2392974347456722,
+            "ci_upper": 0.2692116561634188
+          },
+          "response_direction": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.8310090909090908,
+            "sd": 0.026564765703079404,
+            "ci_lower": 0.8120058023079003,
+            "ci_upper": 0.8500123795102813
+          },
+          "response_spearman": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.551303110335043,
+            "sd": 0.031279348574749226,
+            "ci_lower": 0.5289272123178325,
+            "ci_upper": 0.5736790083522535
+          },
+          "euclidean_mrr_original": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.42550757575757575,
+            "sd": 0.030282380379906056,
+            "ci_lower": 0.40384486582357937,
+            "ci_upper": 0.44717028569157213
+          }
+        },
+        "no_change": {
+          "rmse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.134271994593726,
+            "sd": 0.016504404389021784,
+            "ci_lower": 0.12246545493510672,
+            "ci_upper": 0.14607853425234527
+          },
+          "mse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.02073828419073974,
+            "sd": 0.0072861950483559665,
+            "ci_lower": 0.015526054244649038,
+            "ci_upper": 0.02595051413683044
+          },
+          "pearson_delta": {
+            "n": 0,
+            "expected_n": 10,
+            "mean": null,
+            "sd": null,
+            "ci_lower": null,
+            "ci_upper": null
+          },
+          "discrimination": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.5,
+            "sd": 0.0,
+            "ci_lower": 0.5,
+            "ci_upper": 0.5
+          },
+          "response_overlap": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.1286,
+            "sd": 0.011327757500530158,
+            "ci_lower": 0.12049661044283475,
+            "ci_upper": 0.13670338955716524
+          },
+          "response_direction": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci_lower": 0.0,
+            "ci_upper": 0.0
+          },
+          "response_spearman": {
+            "n": 0,
+            "expected_n": 10,
+            "mean": null,
+            "sd": null,
+            "ci_lower": null,
+            "ci_upper": null
+          },
+          "euclidean_mrr_original": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.4566666666666667,
+            "sd": 5.851389114294502e-17,
+            "ci_lower": 0.45666666666666667,
+            "ci_upper": 0.4566666666666668
+          }
+        },
+        "nodewise": {
+          "rmse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.11796106763724849,
+            "sd": 0.014270083102744524,
+            "ci_lower": 0.10775286514092491,
+            "ci_upper": 0.12816927013357207
+          },
+          "mse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.016585894947868267,
+            "sd": 0.0060557454107704484,
+            "ci_lower": 0.012253875647473468,
+            "ci_upper": 0.020917914248263066
+          },
+          "pearson_delta": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.6033412099150295,
+            "sd": 0.025483205464965197,
+            "ci_lower": 0.5851116228993972,
+            "ci_upper": 0.6215707969306618
+          },
+          "discrimination": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.47852272727272727,
+            "sd": 0.028047957175964162,
+            "ci_lower": 0.4584584274085318,
+            "ci_upper": 0.4985870271369227
+          },
+          "response_overlap": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.3119,
+            "sd": 0.023131891175345472,
+            "ci_lower": 0.29535244189955473,
+            "ci_upper": 0.3284475581004453
+          },
+          "response_direction": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.8924999999999998,
+            "sd": 0.011107889799341157,
+            "ci_lower": 0.8845538943212801,
+            "ci_upper": 0.9004461056787196
+          },
+          "response_spearman": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.6287182363854632,
+            "sd": 0.03497506562839747,
+            "ci_lower": 0.6036985816514119,
+            "ci_upper": 0.6537378911195145
+          },
+          "euclidean_mrr_original": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.438310606060606,
+            "sd": 0.02292181189978902,
+            "ci_lower": 0.42191332962073136,
+            "ci_upper": 0.45470788250048066
+          }
+        },
+        "rewired": {
+          "rmse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.11804293917551341,
+            "sd": 0.014024241382125947,
+            "ci_lower": 0.10801060125181003,
+            "ci_upper": 0.1280752770992168
+          },
+          "mse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.016574671289151393,
+            "sd": 0.005947267495570648,
+            "ci_lower": 0.012320252414540071,
+            "ci_upper": 0.020829090163762713
+          },
+          "pearson_delta": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.6043071732782268,
+            "sd": 0.026395329259038952,
+            "ci_lower": 0.5854250922074038,
+            "ci_upper": 0.6231892543490498
+          },
+          "discrimination": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.4747727272727273,
+            "sd": 0.02551579931517683,
+            "ci_lower": 0.456519824021254,
+            "ci_upper": 0.49302563052420056
+          },
+          "response_overlap": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.3123454545454546,
+            "sd": 0.024025766700872184,
+            "ci_lower": 0.29515845641474564,
+            "ci_upper": 0.32953245267616355
+          },
+          "response_direction": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.8931636363636363,
+            "sd": 0.010904696084449798,
+            "ci_lower": 0.8853628867121138,
+            "ci_upper": 0.9009643860151587
+          },
+          "response_spearman": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.6292405107497544,
+            "sd": 0.036497429017001086,
+            "ci_lower": 0.6031318228522685,
+            "ci_upper": 0.6553491986472403
+          },
+          "euclidean_mrr_original": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.43631060606060607,
+            "sd": 0.02182858577468461,
+            "ci_lower": 0.4206953764791124,
+            "ci_upper": 0.4519258356420997
+          }
+        },
+        "ridge": {
+          "rmse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.11005288133753169,
+            "sd": 0.01542005777803793,
+            "ci_lower": 0.09902203651554559,
+            "ci_upper": 0.12108372615951779
+          },
+          "mse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.014921814017111235,
+            "sd": 0.006338620864389535,
+            "ci_lower": 0.010387437807440437,
+            "ci_upper": 0.019456190226782032
+          },
+          "pearson_delta": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.6390456515486371,
+            "sd": 0.026181923821837476,
+            "ci_lower": 0.6203162315310878,
+            "ci_upper": 0.6577750715661864
+          },
+          "discrimination": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.47204545454545455,
+            "sd": 0.03359145924290804,
+            "ci_lower": 0.4480155721944082,
+            "ci_upper": 0.4960753368965009
+          },
+          "response_overlap": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.3424272727272727,
+            "sd": 0.01944741916114795,
+            "ci_lower": 0.3285154271270393,
+            "ci_upper": 0.3563391183275061
+          },
+          "response_direction": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.9142636363636363,
+            "sd": 0.014765659536948042,
+            "ci_lower": 0.9037009198426689,
+            "ci_upper": 0.9248263528846037
+          },
+          "response_spearman": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.6504935938011569,
+            "sd": 0.03237876475848456,
+            "ci_lower": 0.6273312208243754,
+            "ci_upper": 0.6736559667779384
+          },
+          "euclidean_mrr_original": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.4395681818181818,
+            "sd": 0.02062669328738467,
+            "ci_lower": 0.42481273432771244,
+            "ci_upper": 0.45432362930865117
+          }
+        },
+        "ridge_annotations": {
+          "rmse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.10986892852367665,
+            "sd": 0.015432172346895739,
+            "ci_lower": 0.09882941746119527,
+            "ci_upper": 0.12090843958615803
+          },
+          "mse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.01487011319983823,
+            "sd": 0.0063429484982635165,
+            "ci_lower": 0.010332641187389167,
+            "ci_upper": 0.019407585212287293
+          },
+          "pearson_delta": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.6406205809591368,
+            "sd": 0.026130531109836874,
+            "ci_lower": 0.6219279250730336,
+            "ci_upper": 0.6593132368452399
+          },
+          "discrimination": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.4726136363636364,
+            "sd": 0.03366505908116715,
+            "ci_lower": 0.44853110386001305,
+            "ci_upper": 0.49669616886725976
+          },
+          "response_overlap": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.3432363636363636,
+            "sd": 0.019124511073051974,
+            "ci_lower": 0.32955551256694343,
+            "ci_upper": 0.3569172147057838
+          },
+          "response_direction": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.915,
+            "sd": 0.014073596402571725,
+            "ci_lower": 0.9049323556215765,
+            "ci_upper": 0.9250676443784236
+          },
+          "response_spearman": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.6512294663319873,
+            "sd": 0.03185424769972766,
+            "ci_lower": 0.6284423102554869,
+            "ci_upper": 0.6740166224084877
+          },
+          "euclidean_mrr_original": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.4394015151515151,
+            "sd": 0.020221059525702557,
+            "ci_lower": 0.4249362405737599,
+            "ci_upper": 0.4538667897292703
+          }
+        },
+        "shared_shift": {
+          "rmse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.1069589740548065,
+            "sd": 0.01681363725161079,
+            "ci_lower": 0.0949312225323811,
+            "ci_upper": 0.11898672557723192
+          },
+          "mse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.0143941128307701,
+            "sd": 0.0065607617741620695,
+            "ci_lower": 0.009700826587194913,
+            "ci_upper": 0.01908739907434529
+          },
+          "pearson_delta": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.6593880394755022,
+            "sd": 0.03160025045336175,
+            "ci_lower": 0.6367825820832872,
+            "ci_upper": 0.6819934968677172
+          },
+          "discrimination": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.5,
+            "sd": 0.0,
+            "ci_lower": 0.5,
+            "ci_upper": 0.5
+          },
+          "response_overlap": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.3590909090909091,
+            "sd": 0.027237384507037492,
+            "ci_lower": 0.3396064579832215,
+            "ci_upper": 0.3785753601985968
+          },
+          "response_direction": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.9222818181818182,
+            "sd": 0.017211078180091214,
+            "ci_lower": 0.909969754546489,
+            "ci_upper": 0.9345938818171474
+          },
+          "response_spearman": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.6597566735785223,
+            "sd": 0.037529488318228506,
+            "ci_lower": 0.6329096949325321,
+            "ci_upper": 0.6866036522245125
+          },
+          "euclidean_mrr_original": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.4566666666666667,
+            "sd": 5.851389114294502e-17,
+            "ci_lower": 0.45666666666666667,
+            "ci_upper": 0.4566666666666668
+          }
+        }
+      },
+      "paired": {
+        "graph_vs_ridge": {
+          "rmse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": -0.00765930222502906,
+            "sd": 0.002746219832282528,
+            "ci_lower": -0.009623829547365967,
+            "ci_upper": -0.005694774902692153,
+            "paired_defined_populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ],
+            "populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ]
+          },
+          "mse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": -0.00157653191440602,
+            "sd": 0.0006716448383717452,
+            "ci_lower": -0.002056997687894799,
+            "ci_upper": -0.0010960661409172411,
+            "paired_defined_populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ],
+            "populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ]
+          },
+          "pearson_delta": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": -0.03399119488034159,
+            "sd": 0.0141071531021665,
+            "ci_lower": -0.044082844275561875,
+            "ci_upper": -0.023899545485121295,
+            "paired_defined_populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ],
+            "populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ]
+          },
+          "discrimination": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.006590909090909092,
+            "sd": 0.02749697370442327,
+            "ci_lower": -0.013079240941843862,
+            "ci_upper": 0.026261059123662046,
+            "paired_defined_populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ],
+            "populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ]
+          },
+          "response_overlap": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": -0.028845454545454542,
+            "sd": 0.010760183209394,
+            "ci_lower": -0.03654282591380413,
+            "ci_upper": -0.021148083177104954,
+            "paired_defined_populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ],
+            "populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ]
+          },
+          "response_direction": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": -0.020863636363636362,
+            "sd": 0.011227201161183595,
+            "ci_lower": -0.028895092249010913,
+            "ci_upper": -0.012832180478261812,
+            "paired_defined_populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ],
+            "populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ]
+          },
+          "response_spearman": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": -0.021442758921750522,
+            "sd": 0.015317515572308996,
+            "ci_lower": -0.03240024946871496,
+            "ci_upper": -0.010485268374786085,
+            "paired_defined_populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ],
+            "populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ]
+          }
+        },
+        "graph_vs_ridge_annotations": {
+          "rmse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": -0.007843255038884084,
+            "sd": 0.0027945131745860125,
+            "ci_lower": -0.009842329337150194,
+            "ci_upper": -0.005844180740617974,
+            "paired_defined_populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ],
+            "populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ]
+          },
+          "mse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": -0.0016282327316790271,
+            "sd": 0.000684158667460339,
+            "ci_lower": -0.002117650359226468,
+            "ci_upper": -0.0011388151041315862,
+            "paired_defined_populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ],
+            "populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ]
+          },
+          "pearson_delta": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": -0.035566124290841314,
+            "sd": 0.01481105159483058,
+            "ci_lower": -0.046161312333891195,
+            "ci_upper": -0.024970936247791432,
+            "paired_defined_populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ],
+            "populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ]
+          },
+          "discrimination": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.006022727272727273,
+            "sd": 0.029011541432192277,
+            "ci_lower": -0.01473087924364554,
+            "ci_upper": 0.026776333789100087,
+            "paired_defined_populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ],
+            "populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ]
+          },
+          "response_overlap": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": -0.029654545454545454,
+            "sd": 0.011464065308102086,
+            "ci_lower": -0.037855443743194994,
+            "ci_upper": -0.02145364716589591,
+            "paired_defined_populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ],
+            "populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ]
+          },
+          "response_direction": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": -0.0216,
+            "sd": 0.01104113687070369,
+            "ci_lower": -0.02949835351022522,
+            "ci_upper": -0.013701646489774783,
+            "paired_defined_populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ],
+            "populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ]
+          },
+          "response_spearman": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": -0.022178631452581032,
+            "sd": 0.015439190015277791,
+            "ci_lower": -0.03322316265260333,
+            "ci_upper": -0.011134100252558734,
+            "paired_defined_populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ],
+            "populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ]
+          }
+        },
+        "graph_vs_nodewise": {
+          "rmse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.0002488840746877554,
+            "sd": 0.0010209148037463528,
+            "ci_lower": -0.00048143438057988384,
+            "ci_upper": 0.0009792025299553947,
+            "paired_defined_populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ],
+            "populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ]
+          },
+          "mse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 8.754901635100877e-05,
+            "sd": 0.0002127073869480659,
+            "ci_lower": -6.461268185326459e-05,
+            "ci_upper": 0.00023971071455528215,
+            "paired_defined_populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ],
+            "populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ]
+          },
+          "pearson_delta": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.0017132467532660282,
+            "sd": 0.005806054485939722,
+            "ci_lower": -0.002440154419692909,
+            "ci_upper": 0.005866647926224966,
+            "paired_defined_populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ],
+            "populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ]
+          },
+          "discrimination": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.00011363636363636402,
+            "sd": 0.014840075695504426,
+            "ci_lower": -0.010502314270270142,
+            "ci_upper": 0.01072958699754287,
+            "paired_defined_populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ],
+            "populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ]
+          },
+          "response_overlap": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.001681818181818182,
+            "sd": 0.004389496186087507,
+            "ci_lower": -0.0014582382286314104,
+            "ci_upper": 0.004821874592267774,
+            "paired_defined_populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ],
+            "populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ]
+          },
+          "response_direction": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.0009000000000000008,
+            "sd": 0.004042576436188218,
+            "ci_lower": -0.0019918849715415193,
+            "ci_upper": 0.0037918849715415206,
+            "paired_defined_populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ],
+            "populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ]
+          },
+          "response_spearman": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.00033259849394303163,
+            "sd": 0.0043019652083351,
+            "ci_lower": -0.002744842027085011,
+            "ci_upper": 0.0034100390149710744,
+            "paired_defined_populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ],
+            "populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ]
+          }
+        },
+        "graph_vs_rewired": {
+          "rmse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.00033075561295267143,
+            "sd": 0.000750376124424393,
+            "ci_lower": -0.00020603112972982082,
+            "ci_upper": 0.0008675423556351637,
+            "paired_defined_populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ],
+            "populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ]
+          },
+          "mse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 7.63253576341392e-05,
+            "sd": 0.00014375278019789335,
+            "ci_lower": -2.650918643290682e-05,
+            "ci_upper": 0.0001791599017011852,
+            "paired_defined_populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ],
+            "populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ]
+          },
+          "pearson_delta": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.0007472833900687949,
+            "sd": 0.0052739096095509135,
+            "ci_lower": -0.0030254442705885025,
+            "ci_upper": 0.004520011050726093,
+            "paired_defined_populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ],
+            "populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ]
+          },
+          "discrimination": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.0038636363636363642,
+            "sd": 0.00769228561839031,
+            "ci_lower": -0.0016390932761779688,
+            "ci_upper": 0.009366366003450697,
+            "paired_defined_populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ],
+            "populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ]
+          },
+          "response_overlap": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.0012363636363636366,
+            "sd": 0.003113464936665536,
+            "ci_lower": -0.0009908750075775727,
+            "ci_upper": 0.003463602280304846,
+            "paired_defined_populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ],
+            "populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ]
+          },
+          "response_direction": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.00023636363636363725,
+            "sd": 0.002820364094790049,
+            "ci_lower": -0.0017812032961961267,
+            "ci_upper": 0.0022539305689234014,
+            "paired_defined_populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ],
+            "populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ]
+          },
+          "response_spearman": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": -0.00018967587034813817,
+            "sd": 0.004376521528819524,
+            "ci_lower": -0.0033204507701184755,
+            "ci_upper": 0.0029410990294221995,
+            "paired_defined_populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ],
+            "populations": [
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220,
+              220
+            ]
+          }
+        }
+      },
+      "specificity": {
+        "graph": {
+          "n": 10,
+          "expected_n": 10,
+          "mean": -0.021793750000000008,
+          "sd": 0.028506670070983876,
+          "ci_lower": -0.04218619330150558,
+          "ci_upper": -0.0014013066984944374
+        },
+        "mlp": {
+          "n": 10,
+          "expected_n": 10,
+          "mean": -0.03894238636363635,
+          "sd": 0.03164610285011012,
+          "ci_lower": -0.06158064458452056,
+          "ci_upper": -0.016304128142752148
+        },
+        "mlp_annotations": {
+          "n": 10,
+          "expected_n": 10,
+          "mean": -0.038555795454545454,
+          "sd": 0.030287258809852547,
+          "ci_lower": -0.06022199520709433,
+          "ci_upper": -0.01688959570199658
+        },
+        "no_change": {
+          "n": 10,
+          "expected_n": 10,
+          "mean": 0.0,
+          "sd": 0.0,
+          "ci_lower": 0.0,
+          "ci_upper": 0.0
+        },
+        "nodewise": {
+          "n": 10,
+          "expected_n": 10,
+          "mean": -0.021873977272727274,
+          "sd": 0.028056784069154198,
+          "ci_lower": -0.04194459151592445,
+          "ci_upper": -0.001803363029530096
+        },
+        "rewired": {
+          "n": 10,
+          "expected_n": 10,
+          "mean": -0.025618863636363638,
+          "sd": 0.02551922636026864,
+          "ci_lower": -0.043874218448210434,
+          "ci_upper": -0.007363508824516838
+        },
+        "ridge": {
+          "n": 10,
+          "expected_n": 10,
+          "mean": -0.027712727272727278,
+          "sd": 0.033240363184877116,
+          "ci_lower": -0.05149145063400216,
+          "ci_upper": -0.003934003911452398
+        },
+        "ridge_annotations": {
+          "n": 10,
+          "expected_n": 10,
+          "mean": -0.027166931818181826,
+          "sd": 0.03335445593860239,
+          "ci_lower": -0.05102727221875529,
+          "ci_upper": -0.003306591417608362
+        },
+        "shared_shift": {
+          "n": 10,
+          "expected_n": 10,
+          "mean": 0.0,
+          "sd": 0.0,
+          "ci_lower": 0.0,
+          "ci_upper": 0.0
+        }
+      },
+      "candidate_count": 5
+    },
+    "unseen_line": {
+      "absolute": {
+        "graph": {
+          "rmse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.12898982427199315,
+            "sd": 0.017682230825268114,
+            "ci_lower": 0.11634071833817024,
+            "ci_upper": 0.14163893020581605
+          },
+          "mse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.019032593223314097,
+            "sd": 0.006233906640578319,
+            "ci_lower": 0.01457312505680001,
+            "ci_upper": 0.023492061389828185
+          },
+          "pearson_delta": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.42547338963545445,
+            "sd": 0.0570688151334067,
+            "ci_lower": 0.3846488186142088,
+            "ci_upper": 0.4662979606567001
+          },
+          "discrimination": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.869723731884058,
+            "sd": 0.0542908746572337,
+            "ci_lower": 0.8308863797668182,
+            "ci_upper": 0.9085610840012979
+          },
+          "response_overlap": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.25365625,
+            "sd": 0.03540149627437385,
+            "ci_lower": 0.22833154515843193,
+            "ci_upper": 0.2789809548415681
+          },
+          "response_direction": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.8606979166666667,
+            "sd": 0.03923568245832712,
+            "ci_lower": 0.8326304002596303,
+            "ci_upper": 0.8887654330737031
+          },
+          "response_spearman": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.5908308323329331,
+            "sd": 0.053482306061527145,
+            "ci_lower": 0.552571895344583,
+            "ci_upper": 0.6290897693212832
+          },
+          "euclidean_mrr_original": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.6078707810360267,
+            "sd": 0.12234061136624237,
+            "ci_lower": 0.520353579814512,
+            "ci_upper": 0.6953879822575413
+          }
+        },
+        "known_drug": {
+          "rmse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.1007835664154774,
+            "sd": 0.0019657754730897296,
+            "ci_lower": 0.09937733535521491,
+            "ci_upper": 0.10218979747573988
+          },
+          "mse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.011375565862378593,
+            "sd": 0.00039592668210943946,
+            "ci_lower": 0.011092336976073553,
+            "ci_upper": 0.011658794748683633
+          },
+          "pearson_delta": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.5804678534161025,
+            "sd": 0.025906967360258482,
+            "ci_lower": 0.561935125402185,
+            "ci_upper": 0.59900058143002
+          },
+          "discrimination": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.9646286231884058,
+            "sd": 0.009326851609363123,
+            "ci_lower": 0.9579565954786843,
+            "ci_upper": 0.9713006508981273
+          },
+          "response_overlap": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.35881250000000003,
+            "sd": 0.017961507195687686,
+            "ci_lower": 0.34596361178592305,
+            "ci_upper": 0.371661388214077
+          },
+          "response_direction": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.9467395833333333,
+            "sd": 0.010020721441971763,
+            "ci_lower": 0.9395711910470105,
+            "ci_upper": 0.9539079756196561
+          },
+          "response_spearman": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.6908946578631452,
+            "sd": 0.011457555742172795,
+            "ci_lower": 0.682698416237438,
+            "ci_upper": 0.6990908994888524
+          },
+          "euclidean_mrr_original": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.8899798331287864,
+            "sd": 0.01928845497709582,
+            "ci_lower": 0.8761817036554166,
+            "ci_upper": 0.9037779626021561
+          }
+        },
+        "mlp": {
+          "rmse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.1452464886403126,
+            "sd": 0.05791460789611396,
+            "ci_lower": 0.10381687392524427,
+            "ci_upper": 0.1866761033553809
+          },
+          "mse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.03823671183742535,
+            "sd": 0.05447416742939019,
+            "ci_lower": -0.000731760030191167,
+            "ci_upper": 0.07720518370504187
+          },
+          "pearson_delta": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.39980752382904483,
+            "sd": 0.05797320580641203,
+            "ci_lower": 0.3583359906941693,
+            "ci_upper": 0.44127905696392034
+          },
+          "discrimination": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.7781476449275362,
+            "sd": 0.04906424772331689,
+            "ci_lower": 0.743049196482406,
+            "ci_upper": 0.8132460933726664
+          },
+          "response_overlap": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.24920833333333334,
+            "sd": 0.029793293467627036,
+            "ci_lower": 0.22789549509965565,
+            "ci_upper": 0.27052117156701105
+          },
+          "response_direction": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.8383333333333333,
+            "sd": 0.04433914935917313,
+            "ci_lower": 0.806615016634384,
+            "ci_upper": 0.8700516500322826
+          },
+          "response_spearman": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.561354099466599,
+            "sd": 0.07031075005025551,
+            "ci_lower": 0.5110568188541714,
+            "ci_upper": 0.6116513800790265
+          },
+          "euclidean_mrr_original": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.46090340176867894,
+            "sd": 0.08611592412469042,
+            "ci_lower": 0.39929978073203587,
+            "ci_upper": 0.522507022805322
+          }
+        },
+        "mlp_annotations": {
+          "rmse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.15204502796813932,
+            "sd": 0.059826251135377234,
+            "ci_lower": 0.1092479060601119,
+            "ci_upper": 0.19484214987616674
+          },
+          "mse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.04411015579582174,
+            "sd": 0.057922594964582054,
+            "ci_lower": 0.0026748274761663193,
+            "ci_upper": 0.08554548411547716
+          },
+          "pearson_delta": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.3886754205913596,
+            "sd": 0.06569599867289957,
+            "ci_lower": 0.3416793342460613,
+            "ci_upper": 0.43567150693665796
+          },
+          "discrimination": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.7628170289855072,
+            "sd": 0.07828984598058399,
+            "ci_lower": 0.7068118469959167,
+            "ci_upper": 0.8188222109750977
+          },
+          "response_overlap": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.241875,
+            "sd": 0.03538509622315902,
+            "ci_lower": 0.21656202704832672,
+            "ci_upper": 0.2671879729516733
+          },
+          "response_direction": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.8361979166666667,
+            "sd": 0.05011727301245795,
+            "ci_lower": 0.8003461793087876,
+            "ci_upper": 0.8720496540245457
+          },
+          "response_spearman": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.5545853341336535,
+            "sd": 0.07871092659420147,
+            "ci_lower": 0.49827892921914146,
+            "ci_upper": 0.6108917390481656
+          },
+          "euclidean_mrr_original": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.4320709422482274,
+            "sd": 0.11543469285269785,
+            "ci_lower": 0.34949393752744745,
+            "ci_upper": 0.5146479469690073
+          }
+        },
+        "no_change": {
+          "rmse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.12846093732128827,
+            "sd": 0.004395762497691658,
+            "ci_lower": 0.1253163982615577,
+            "ci_upper": 0.13160547638101885
+          },
+          "mse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.018857583188910516,
+            "sd": 0.001410985699226143,
+            "ci_lower": 0.01784822482474325,
+            "ci_upper": 0.019866941553077784
+          },
+          "pearson_delta": {
+            "n": 0,
+            "expected_n": 10,
+            "mean": null,
+            "sd": null,
+            "ci_lower": null,
+            "ci_upper": null
+          },
+          "discrimination": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.5,
+            "sd": 0.0,
+            "ci_lower": 0.5,
+            "ci_upper": 0.5
+          },
+          "response_overlap": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.11925000000000001,
+            "sd": 0.009251996572979244,
+            "ci_lower": 0.11263152035750239,
+            "ci_upper": 0.12586847964249764
+          },
+          "response_direction": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.0,
+            "sd": 0.0,
+            "ci_lower": 0.0,
+            "ci_upper": 0.0
+          },
+          "response_spearman": {
+            "n": 0,
+            "expected_n": 10,
+            "mean": null,
+            "sd": null,
+            "ci_lower": null,
+            "ci_upper": null
+          },
+          "euclidean_mrr_original": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.15733159073972944,
+            "sd": 0.0,
+            "ci_lower": 0.15733159073972944,
+            "ci_upper": 0.15733159073972944
+          }
+        },
+        "nodewise": {
+          "rmse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.12883172949110183,
+            "sd": 0.017696181224022688,
+            "ci_lower": 0.11617264404318879,
+            "ci_upper": 0.1414908149390149
+          },
+          "mse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.018982639462451233,
+            "sd": 0.0062171047193976215,
+            "ci_lower": 0.014535190666287334,
+            "ci_upper": 0.02343008825861513
+          },
+          "pearson_delta": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.4258475799132461,
+            "sd": 0.05798658534545278,
+            "ci_lower": 0.38436647563271914,
+            "ci_upper": 0.4673286841937731
+          },
+          "discrimination": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.870901268115942,
+            "sd": 0.055949058517873566,
+            "ci_lower": 0.8308777227226244,
+            "ci_upper": 0.9109248135092597
+          },
+          "response_overlap": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.2542916666666667,
+            "sd": 0.03623332683822219,
+            "ci_lower": 0.22837190608665223,
+            "ci_upper": 0.2802114272466812
+          },
+          "response_direction": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.8598229166666667,
+            "sd": 0.04016840544156056,
+            "ci_lower": 0.8310881704322167,
+            "ci_upper": 0.8885576629011166
+          },
+          "response_spearman": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.59068962585034,
+            "sd": 0.05407876361020585,
+            "ci_lower": 0.5520040088354242,
+            "ci_upper": 0.6293752428652558
+          },
+          "euclidean_mrr_original": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.6132380077486643,
+            "sd": 0.12751533975935844,
+            "ci_lower": 0.5220190288346116,
+            "ci_upper": 0.704456986662717
+          }
+        },
+        "rewired": {
+          "rmse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.12892249661099964,
+            "sd": 0.01760466282867568,
+            "ci_lower": 0.11632887947922144,
+            "ci_upper": 0.14151611374277784
+          },
+          "mse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.019002289090800116,
+            "sd": 0.006178485628740349,
+            "ci_lower": 0.014582466727840204,
+            "ci_upper": 0.02342211145376003
+          },
+          "pearson_delta": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.42570870057557136,
+            "sd": 0.05739448797951181,
+            "ci_lower": 0.3846511572347773,
+            "ci_upper": 0.46676624391636545
+          },
+          "discrimination": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.8699048913043479,
+            "sd": 0.055621282344763455,
+            "ci_lower": 0.8301158228600771,
+            "ci_upper": 0.9096939597486187
+          },
+          "response_overlap": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.2537916666666667,
+            "sd": 0.03553463468710041,
+            "ci_lower": 0.22837172034210468,
+            "ci_upper": 0.2792116129912287
+          },
+          "response_direction": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.860125,
+            "sd": 0.0391792791453831,
+            "ci_lower": 0.8320978320923977,
+            "ci_upper": 0.8881521679076023
+          },
+          "response_spearman": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.5908035214085634,
+            "sd": 0.053742712187683596,
+            "ci_lower": 0.5523583010995101,
+            "ci_upper": 0.6292487417176167
+          },
+          "euclidean_mrr_original": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.6103208523458479,
+            "sd": 0.12502863364465933,
+            "ci_lower": 0.5208807558240647,
+            "ci_upper": 0.6997609488676311
+          }
+        },
+        "ridge": {
+          "rmse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.11058085082538804,
+            "sd": 0.004025234286444825,
+            "ci_lower": 0.10770137168042984,
+            "ci_upper": 0.11346032997034625
+          },
+          "mse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.013443944749101858,
+            "sd": 0.0010089760270333198,
+            "ci_lower": 0.012722166780204729,
+            "ci_upper": 0.014165722717998987
+          },
+          "pearson_delta": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.4966380187389155,
+            "sd": 0.02857123195710823,
+            "ci_lower": 0.4761993906463084,
+            "ci_upper": 0.5170766468315227
+          },
+          "discrimination": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.8529438405797102,
+            "sd": 0.0421837986135606,
+            "ci_lower": 0.8227673689214239,
+            "ci_upper": 0.8831203122379965
+          },
+          "response_overlap": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.3046979166666667,
+            "sd": 0.016755078722630427,
+            "ci_lower": 0.29271205539235085,
+            "ci_upper": 0.3166837779409825
+          },
+          "response_direction": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.9055104166666667,
+            "sd": 0.017859745525168193,
+            "ci_lower": 0.8927343243663589,
+            "ci_upper": 0.9182865089669744
+          },
+          "response_spearman": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.65859343737495,
+            "sd": 0.020111703549618172,
+            "ci_lower": 0.6442063913498959,
+            "ci_upper": 0.6729804834000042
+          },
+          "euclidean_mrr_original": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.6225725039286416,
+            "sd": 0.09224689959635173,
+            "ci_lower": 0.5565830472480089,
+            "ci_upper": 0.6885619606092743
+          }
+        },
+        "ridge_annotations": {
+          "rmse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.11043374454562993,
+            "sd": 0.003984131780936408,
+            "ci_lower": 0.10758366836183987,
+            "ci_upper": 0.11328382072941999
+          },
+          "mse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.013400605299166594,
+            "sd": 0.0009941111432618891,
+            "ci_lower": 0.01268946102753181,
+            "ci_upper": 0.014111749570801378
+          },
+          "pearson_delta": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.4984777003376184,
+            "sd": 0.028709640181398148,
+            "ci_lower": 0.47794006096592234,
+            "ci_upper": 0.5190153397093145
+          },
+          "discrimination": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.8577445652173912,
+            "sd": 0.04040676953470097,
+            "ci_lower": 0.8288393035827778,
+            "ci_upper": 0.8866498268520046
+          },
+          "response_overlap": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.30594791666666665,
+            "sd": 0.016433147777340576,
+            "ci_lower": 0.2941923509173096,
+            "ci_upper": 0.3177034824160237
+          },
+          "response_direction": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.9063229166666666,
+            "sd": 0.01777398302055909,
+            "ci_lower": 0.8936081751663044,
+            "ci_upper": 0.9190376581670289
+          },
+          "response_spearman": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.6592019307723088,
+            "sd": 0.01989821082490185,
+            "ci_lower": 0.6449676082422551,
+            "ci_upper": 0.6734362533023626
+          },
+          "euclidean_mrr_original": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.6301993688309799,
+            "sd": 0.08830417924121385,
+            "ci_lower": 0.5670303643847062,
+            "ci_upper": 0.6933683732772536
+          }
+        },
+        "shared_shift": {
+          "rmse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.12191729888681908,
+            "sd": 0.003210374146541025,
+            "ci_lower": 0.11962073557034128,
+            "ci_upper": 0.12421386220329689
+          },
+          "mse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.017110799641662455,
+            "sd": 0.0010708446823235402,
+            "ci_lower": 0.016344763502940347,
+            "ci_upper": 0.017876835780384563
+          },
+          "pearson_delta": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.34859498204363887,
+            "sd": 0.020306842861419552,
+            "ci_lower": 0.3340683417642613,
+            "ci_upper": 0.3631216223230164
+          },
+          "discrimination": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.5,
+            "sd": 0.0,
+            "ci_lower": 0.5,
+            "ci_upper": 0.5
+          },
+          "response_overlap": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.21209375000000003,
+            "sd": 0.012910826972932454,
+            "ci_lower": 0.20285790076312046,
+            "ci_upper": 0.2213295992368796
+          },
+          "response_direction": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.7999687499999999,
+            "sd": 0.01361465816168617,
+            "ci_lower": 0.7902294102616079,
+            "ci_upper": 0.8097080897383919
+          },
+          "response_spearman": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.5274010104041618,
+            "sd": 0.01730406784077833,
+            "ci_lower": 0.5150224259728761,
+            "ci_upper": 0.5397795948354475
+          },
+          "euclidean_mrr_original": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.15733159073972944,
+            "sd": 0.0,
+            "ci_lower": 0.15733159073972944,
+            "ci_upper": 0.15733159073972944
+          }
+        }
+      },
+      "paired": {
+        "graph_vs_ridge": {
+          "rmse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": -0.01840897344660509,
+            "sd": 0.014491176303634865,
+            "ci_lower": -0.02877533649104874,
+            "ci_upper": -0.008042610402161438,
+            "paired_defined_populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ],
+            "populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ]
+          },
+          "mse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": -0.005588648474212239,
+            "sd": 0.005432574325769431,
+            "ci_lower": -0.00947487803535033,
+            "ci_upper": -0.001702418913074149,
+            "paired_defined_populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ],
+            "populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ]
+          },
+          "pearson_delta": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": -0.07116462910346108,
+            "sd": 0.03678106537553787,
+            "ci_lower": -0.0974762182288106,
+            "ci_upper": -0.04485303997811156,
+            "paired_defined_populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ],
+            "populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ]
+          },
+          "discrimination": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.016779891304347823,
+            "sd": 0.06385391755431033,
+            "ci_lower": -0.028898449591409518,
+            "ci_upper": 0.062458232200105164,
+            "paired_defined_populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ],
+            "populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ]
+          },
+          "response_overlap": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": -0.05104166666666667,
+            "sd": 0.025614600042544216,
+            "ci_lower": -0.06936524770077716,
+            "ci_upper": -0.03271808563255618,
+            "paired_defined_populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ],
+            "populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ]
+          },
+          "response_direction": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": -0.04481249999999999,
+            "sd": 0.023307784044561193,
+            "ci_lower": -0.06148588427914971,
+            "ci_upper": -0.02813911572085027,
+            "paired_defined_populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ],
+            "populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ]
+          },
+          "response_spearman": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": -0.0677626050420168,
+            "sd": 0.039073122796025206,
+            "ci_lower": -0.09571383327199323,
+            "ci_upper": -0.03981137681204036,
+            "paired_defined_populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ],
+            "populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ]
+          }
+        },
+        "graph_vs_ridge_annotations": {
+          "rmse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": -0.01855607972636319,
+            "sd": 0.014522906843028052,
+            "ci_lower": -0.028945141431291933,
+            "ci_upper": -0.008167018021434451,
+            "paired_defined_populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ],
+            "populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ]
+          },
+          "mse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": -0.005631987924147503,
+            "sd": 0.005443020255648538,
+            "ci_lower": -0.009525690053363896,
+            "ci_upper": -0.0017382857949311088,
+            "paired_defined_populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ],
+            "populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ]
+          },
+          "pearson_delta": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": -0.07300431070216404,
+            "sd": 0.036930668540323154,
+            "ci_lower": -0.09942291948459778,
+            "ci_upper": -0.0465857019197303,
+            "paired_defined_populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ],
+            "populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ]
+          },
+          "discrimination": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.011979166666666666,
+            "sd": 0.0630919858641786,
+            "ci_lower": -0.03315412113267705,
+            "ci_upper": 0.05711245446601038,
+            "paired_defined_populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ],
+            "populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ]
+          },
+          "response_overlap": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": -0.05229166666666667,
+            "sd": 0.02565800719723442,
+            "ci_lower": -0.07064629930865332,
+            "ci_upper": -0.03393703402468001,
+            "paired_defined_populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ],
+            "populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ]
+          },
+          "response_direction": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": -0.04562499999999999,
+            "sd": 0.023486343139007607,
+            "ci_lower": -0.06242611776048582,
+            "ci_upper": -0.02882388223951416,
+            "paired_defined_populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ],
+            "populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ]
+          },
+          "response_spearman": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": -0.06837109843937575,
+            "sd": 0.039197510094799874,
+            "ci_lower": -0.09641130798254569,
+            "ci_upper": -0.04033088889620582,
+            "paired_defined_populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ],
+            "populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ]
+          }
+        },
+        "graph_vs_nodewise": {
+          "rmse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": -0.00015809478089128749,
+            "sd": 0.0002994692422668054,
+            "ci_lower": -0.00037232217147264876,
+            "ci_upper": 5.613260969007379e-05,
+            "paired_defined_populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ],
+            "populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ]
+          },
+          "mse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": -4.995376086286601e-05,
+            "sd": 0.00011717981571097465,
+            "ci_lower": -0.0001337791512720815,
+            "ci_upper": 3.387162954634949e-05,
+            "paired_defined_populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ],
+            "populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ]
+          },
+          "pearson_delta": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": -0.0003741902777917868,
+            "sd": 0.0013209219066368772,
+            "ci_lower": -0.0013191208859524143,
+            "ci_upper": 0.0005707403303688408,
+            "paired_defined_populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ],
+            "populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ]
+          },
+          "discrimination": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": -0.0011775362318840583,
+            "sd": 0.0033243425491330295,
+            "ci_lower": -0.0035556276322184946,
+            "ci_upper": 0.001200555168450378,
+            "paired_defined_populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ],
+            "populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ]
+          },
+          "response_overlap": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": -0.0006354166666666666,
+            "sd": 0.0018791427997991628,
+            "ci_lower": -0.001979674445808048,
+            "ci_upper": 0.0007088411124747147,
+            "paired_defined_populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ],
+            "populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ]
+          },
+          "response_direction": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.000875000000000001,
+            "sd": 0.0017082486428871895,
+            "ci_lower": -0.00034700746380436566,
+            "ci_upper": 0.002097007463804368,
+            "paired_defined_populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ],
+            "populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ]
+          },
+          "response_spearman": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.00014120648259303612,
+            "sd": 0.0011589793339658616,
+            "ci_lower": -0.0006878773878367243,
+            "ci_upper": 0.0009702903530227965,
+            "paired_defined_populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ],
+            "populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ]
+          }
+        },
+        "graph_vs_rewired": {
+          "rmse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": -6.732766099349043e-05,
+            "sd": 0.0003484478736820192,
+            "ci_lower": -0.00031659225380271667,
+            "ci_upper": 0.00018193693181573585,
+            "paired_defined_populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ],
+            "populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ]
+          },
+          "mse": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": -3.0304132513982223e-05,
+            "sd": 0.00015847154631966497,
+            "ci_lower": -0.00014366784757360464,
+            "ci_upper": 8.305958254564019e-05,
+            "paired_defined_populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ],
+            "populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ]
+          },
+          "pearson_delta": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": -0.00023531094011695536,
+            "sd": 0.0012030297765265236,
+            "ci_lower": -0.0010959065988435494,
+            "ci_upper": 0.0006252847186096386,
+            "paired_defined_populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ],
+            "populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ]
+          },
+          "discrimination": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": -0.00018115942028985513,
+            "sd": 0.0034537948324166712,
+            "ci_lower": -0.002651855405464915,
+            "ci_upper": 0.0022895365648852046,
+            "paired_defined_populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ],
+            "populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ]
+          },
+          "response_overlap": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": -0.00013541666666666666,
+            "sd": 0.0018543422201536704,
+            "ci_lower": -0.0014619331798865695,
+            "ci_upper": 0.001191099846553236,
+            "paired_defined_populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ],
+            "populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ]
+          },
+          "response_direction": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 0.0005729166666666667,
+            "sd": 0.0008042524181875329,
+            "ci_lower": -2.410854827391922e-06,
+            "ci_upper": 0.0011482441881607254,
+            "paired_defined_populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ],
+            "populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ]
+          },
+          "response_spearman": {
+            "n": 10,
+            "expected_n": 10,
+            "mean": 2.7310924369746208e-05,
+            "sd": 0.0015245406290584958,
+            "ci_lower": -0.0010632797430601103,
+            "ci_upper": 0.0011179015917996025,
+            "paired_defined_populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ],
+            "populations": [
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192,
+              192
+            ]
+          }
+        }
+      },
+      "specificity": {
+        "graph": {
+          "n": 10,
+          "expected_n": 10,
+          "mean": 0.36932386775362314,
+          "sd": 0.053700507912806804,
+          "ci_lower": 0.33090883856406444,
+          "ci_upper": 0.4077388969431818
+        },
+        "known_drug": {
+          "n": 10,
+          "expected_n": 10,
+          "mean": 0.4642470335144927,
+          "sd": 0.0092488131899165,
+          "ci_lower": 0.4576308311270534,
+          "ci_upper": 0.470863235901932
+        },
+        "mlp": {
+          "n": 10,
+          "expected_n": 10,
+          "mean": 0.2779180480072464,
+          "sd": 0.04890164623315534,
+          "ci_lower": 0.2429359176610244,
+          "ci_upper": 0.3129001783534684
+        },
+        "mlp_annotations": {
+          "n": 10,
+          "expected_n": 10,
+          "mean": 0.2624267889492754,
+          "sd": 0.07825342753874086,
+          "ci_lower": 0.20644765914356214,
+          "ci_upper": 0.3184059187549887
+        },
+        "no_change": {
+          "n": 10,
+          "expected_n": 10,
+          "mean": 0.0,
+          "sd": 0.0,
+          "ci_lower": 0.0,
+          "ci_upper": 0.0
+        },
+        "nodewise": {
+          "n": 10,
+          "expected_n": 10,
+          "mean": 0.37049207427536235,
+          "sd": 0.05535286160598699,
+          "ci_lower": 0.3308950224602811,
+          "ci_upper": 0.4100891260904436
+        },
+        "rewired": {
+          "n": 10,
+          "expected_n": 10,
+          "mean": 0.36947411684782605,
+          "sd": 0.05500641910890673,
+          "ci_lower": 0.33012489506555287,
+          "ci_upper": 0.40882333863009923
+        },
+        "ridge": {
+          "n": 10,
+          "expected_n": 10,
+          "mean": 0.3525122056159421,
+          "sd": 0.04242440743723474,
+          "ci_lower": 0.322163612774003,
+          "ci_upper": 0.3828607984578812
+        },
+        "ridge_annotations": {
+          "n": 10,
+          "expected_n": 10,
+          "mean": 0.35730905797101453,
+          "sd": 0.040647357076168955,
+          "ci_lower": 0.3282316903771215,
+          "ci_upper": 0.38638642556490754
+        },
+        "shared_shift": {
+          "n": 10,
+          "expected_n": 10,
+          "mean": 0.0,
+          "sd": 0.0,
+          "ci_lower": 0.0,
+          "ci_upper": 0.0
+        }
+      },
+      "candidate_count": 24
+    }
+  },
+  "repeated_design": {
+    "repetitions": 10,
+    "weighting": "Equal wells within compound and cell line; equal compounds within cell line; equal cell lines; equal repetitions.",
+    "interval": "Pointwise 95% Student-t Monte Carlo interval over randomized grouped partitions and training seeds, conditional on this cohort.",
+    "specificity": "Original 1,000 frozen permutations per source, intact minus mean shuffled PDS.",
+    "support": "Paired secondary metrics use common finite well support before hierarchical aggregation."
+  },
+  "fresh": {
+    "absolute": {
+      "graph/correct": {
+        "rmse": {
+          "n": 17,
+          "mean": 0.1686813831737266,
+          "ci_lower": 0.1514526204222882,
+          "ci_upper": 0.18657436475321007
+        },
+        "mse": {
+          "n": 17,
+          "mean": 0.030339520643280094,
+          "ci_lower": 0.02425889635065473,
+          "ci_upper": 0.03676843600660773
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": 0.5751509072319417,
+          "ci_lower": 0.5319113621575874,
+          "ci_upper": 0.6129903311262344
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": 0.49938725490196084,
+          "ci_lower": 0.36831495098039224,
+          "ci_upper": 0.6336098345588236
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": 0.30613602410661234,
+          "ci_lower": 0.2795509050589933,
+          "ci_upper": 0.3302508244206774
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": 0.9078380867498513,
+          "ci_lower": 0.8829208481877597,
+          "ci_upper": 0.931304077540107
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": 0.6730110077135004,
+          "ci_lower": 0.6408266441284942,
+          "ci_upper": 0.7024459706826452
+        },
+        "euclidean_mrr_original": {
+          "mean": 0.1948966321868571,
+          "n": 17,
+          "interval": null,
+          "scope": "Descriptive original Euclidean-rank MRR; same fixed parent, origin, seed and orientation weighting."
+        }
+      },
+      "graph/nodewise": {
+        "rmse": {
+          "n": 17,
+          "mean": 0.16849661151771356,
+          "ci_lower": 0.15118723670606068,
+          "ci_upper": 0.18632371724166735
+        },
+        "mse": {
+          "n": 17,
+          "mean": 0.030282300334640664,
+          "ci_lower": 0.02420688412421887,
+          "ci_upper": 0.0367058410960411
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": 0.575400594524107,
+          "ci_lower": 0.5324181632836991,
+          "ci_upper": 0.6134634566351769
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": 0.49947916666666664,
+          "ci_lower": 0.36838005514705885,
+          "ci_upper": 0.6334321384803921
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": 0.30602936932348695,
+          "ci_lower": 0.2798090527119939,
+          "ci_upper": 0.33023215134538664
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": 0.9083278159748748,
+          "ci_lower": 0.8838512329174094,
+          "ci_upper": 0.9316134135472373
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": 0.673732012794932,
+          "ci_lower": 0.6415108001438415,
+          "ci_upper": 0.7033570774884947
+        },
+        "euclidean_mrr_original": {
+          "mean": 0.19480193349678646,
+          "n": 17,
+          "interval": null,
+          "scope": "Descriptive original Euclidean-rank MRR; same fixed parent, origin, seed and orientation weighting."
+        }
+      },
+      "graph/rewire_1": {
+        "rmse": {
+          "n": 17,
+          "mean": 0.168439975140333,
+          "ci_lower": 0.15120879321943465,
+          "ci_upper": 0.18626852977050729
+        },
+        "mse": {
+          "n": 17,
+          "mean": 0.0302532843516653,
+          "ci_lower": 0.024193869599470997,
+          "ci_upper": 0.036652206417467484
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": 0.5758335367077644,
+          "ci_lower": 0.5326366616348036,
+          "ci_upper": 0.6139235576501106
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": 0.4991115196078431,
+          "ci_lower": 0.3680346200980393,
+          "ci_upper": 0.6330882352941177
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": 0.3065171886936593,
+          "ci_lower": 0.27982884517443346,
+          "ci_upper": 0.33116435574229686
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": 0.908131355572532,
+          "ci_lower": 0.8836287655971479,
+          "ci_upper": 0.9313571524064169
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": 0.673197805255927,
+          "ci_lower": 0.6406209787572723,
+          "ci_upper": 0.7031478820242666
+        },
+        "euclidean_mrr_original": {
+          "mean": 0.19485602740684918,
+          "n": 17,
+          "interval": null,
+          "scope": "Descriptive original Euclidean-rank MRR; same fixed parent, origin, seed and orientation weighting."
+        }
+      },
+      "graph/rewire_2": {
+        "rmse": {
+          "n": 17,
+          "mean": 0.16844199580173397,
+          "ci_lower": 0.15122704179660681,
+          "ci_upper": 0.18625677141195654
+        },
+        "mse": {
+          "n": 17,
+          "mean": 0.030252564925709373,
+          "ci_lower": 0.024193564796896046,
+          "ci_upper": 0.036658685080678474
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": 0.575781273526178,
+          "ci_lower": 0.5324678793998963,
+          "ci_upper": 0.6138457723064537
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": 0.49895833333333334,
+          "ci_lower": 0.3678883272058824,
+          "ci_upper": 0.6328132659313725
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": 0.3064137594431712,
+          "ci_lower": 0.2797766774891775,
+          "ci_upper": 0.33094574951192596
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": 0.9079998726763432,
+          "ci_lower": 0.8835259071810544,
+          "ci_upper": 0.9312122517188693
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": 0.6732854331444827,
+          "ci_lower": 0.6406920870971256,
+          "ci_upper": 0.70319673163383
+        },
+        "euclidean_mrr_original": {
+          "mean": 0.19489233969445904,
+          "n": 17,
+          "interval": null,
+          "scope": "Descriptive original Euclidean-rank MRR; same fixed parent, origin, seed and orientation weighting."
+        }
+      },
+      "graph/rewire_3": {
+        "rmse": {
+          "n": 17,
+          "mean": 0.16843431886356608,
+          "ci_lower": 0.15119748734628566,
+          "ci_upper": 0.1862684671487496
+        },
+        "mse": {
+          "n": 17,
+          "mean": 0.030252257340480457,
+          "ci_lower": 0.02419360897455695,
+          "ci_upper": 0.036657849358316744
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": 0.5758653837947704,
+          "ci_lower": 0.5326438663255881,
+          "ci_upper": 0.6140012920870834
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": 0.4986825980392157,
+          "ci_lower": 0.3673054534313726,
+          "ci_upper": 0.6327856924019609
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": 0.30645475766064,
+          "ci_lower": 0.2798754244121891,
+          "ci_upper": 0.33096981368304895
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": 0.908168406756642,
+          "ci_lower": 0.8836449229691876,
+          "ci_upper": 0.9313014483065953
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": 0.673250974135516,
+          "ci_lower": 0.6405551903980334,
+          "ci_upper": 0.7031728603740961
+        },
+        "euclidean_mrr_original": {
+          "mean": 0.19492101084229113,
+          "n": 17,
+          "interval": null,
+          "scope": "Descriptive original Euclidean-rank MRR; same fixed parent, origin, seed and orientation weighting."
+        }
+      },
+      "graph/target_null": {
+        "rmse": {
+          "n": 17,
+          "mean": 0.16809898517045457,
+          "ci_lower": 0.15086616709766476,
+          "ci_upper": 0.18593853994503795
+        },
+        "mse": {
+          "n": 17,
+          "mean": 0.030137483136907325,
+          "ci_lower": 0.024062571647144832,
+          "ci_upper": 0.036508411535781146
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": 0.5774468354505227,
+          "ci_lower": 0.5346011216199326,
+          "ci_upper": 0.6152961962039645
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": 0.4991727941176471,
+          "ci_lower": 0.3671545649509804,
+          "ci_upper": 0.6333953737745098
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": 0.30735735506323747,
+          "ci_lower": 0.28095975723622785,
+          "ci_upper": 0.33148888040064517
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": 0.9098825651472711,
+          "ci_lower": 0.885997969187675,
+          "ci_upper": 0.9326586951447245
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": 0.6750741566955705,
+          "ci_lower": 0.6424478709198762,
+          "ci_upper": 0.7047806017470892
+        },
+        "euclidean_mrr_original": {
+          "mean": 0.19351151619750234,
+          "n": 17,
+          "interval": null,
+          "scope": "Descriptive original Euclidean-rank MRR; same fixed parent, origin, seed and orientation weighting."
+        }
+      },
+      "mlp/state_absent_targets_absent": {
+        "rmse": {
+          "n": 17,
+          "mean": 0.19131127072045484,
+          "ci_lower": 0.17487980853464824,
+          "ci_upper": 0.20815038258443963
+        },
+        "mse": {
+          "n": 17,
+          "mean": 0.03834618340197914,
+          "ci_lower": 0.03184221234830352,
+          "ci_upper": 0.0451207986549917
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": 0.3628877170382475,
+          "ci_lower": 0.3090564123616525,
+          "ci_upper": 0.41255130738730056
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": 0.4958026960784313,
+          "ci_lower": 0.3629273897058823,
+          "ci_upper": 0.6326286764705882
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": 0.22409035735506327,
+          "ci_lower": 0.20467391032170446,
+          "ci_upper": 0.24267185828877008
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": 0.8128129615482557,
+          "ci_lower": 0.7660605646804175,
+          "ci_upper": 0.8563649096002036
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": 0.5670681469430144,
+          "ci_lower": 0.5132635353759534,
+          "ci_upper": 0.6144087499170792
+        },
+        "euclidean_mrr_original": {
+          "mean": 0.1979379192030576,
+          "n": 17,
+          "interval": null,
+          "scope": "Descriptive original Euclidean-rank MRR; same fixed parent, origin, seed and orientation weighting."
+        }
+      },
+      "mlp/state_absent_targets_present": {
+        "rmse": {
+          "n": 17,
+          "mean": 0.1911763874457492,
+          "ci_lower": 0.17511555514260857,
+          "ci_upper": 0.20747498601057715
+        },
+        "mse": {
+          "n": 17,
+          "mean": 0.038227186190261296,
+          "ci_lower": 0.031896484695709375,
+          "ci_upper": 0.04473660158955653
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": 0.36814991958562854,
+          "ci_lower": 0.3179418429052625,
+          "ci_upper": 0.41459220991981066
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": 0.4947916666666667,
+          "ci_lower": 0.36320235906862747,
+          "ci_upper": 0.629780943627451
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": 0.22742513368983958,
+          "ci_lower": 0.2082757575757576,
+          "ci_upper": 0.2463162878787879
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": 0.8178759867583397,
+          "ci_lower": 0.7722291030048383,
+          "ci_upper": 0.8589661732874967
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": 0.5725510545445578,
+          "ci_lower": 0.5168735606032584,
+          "ci_upper": 0.6178520397463798
+        },
+        "euclidean_mrr_original": {
+          "mean": 0.19593379711567427,
+          "n": 17,
+          "interval": null,
+          "scope": "Descriptive original Euclidean-rank MRR; same fixed parent, origin, seed and orientation weighting."
+        }
+      },
+      "mlp/state_null": {
+        "rmse": {
+          "n": 17,
+          "mean": 0.1677402258811346,
+          "ci_lower": 0.15142594994131767,
+          "ci_upper": 0.18437022107309992
+        },
+        "mse": {
+          "n": 17,
+          "mean": 0.0298132536697833,
+          "ci_lower": 0.024175530346013087,
+          "ci_upper": 0.03568784358992905
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": 0.581349791296275,
+          "ci_lower": 0.5443080218881088,
+          "ci_upper": 0.6154827326215978
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": 0.4957720588235295,
+          "ci_lower": 0.3645519301470589,
+          "ci_upper": 0.6305476409313725
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": 0.30686656480774127,
+          "ci_lower": 0.28214944614209325,
+          "ci_upper": 0.3298830054749173
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": 0.9134000509294626,
+          "ci_lower": 0.8897155621339444,
+          "ci_upper": 0.9351436942959002
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": 0.6809042747223666,
+          "ci_lower": 0.6455249578975975,
+          "ci_upper": 0.7112054506294495
+        },
+        "euclidean_mrr_original": {
+          "mean": 0.19295860317594743,
+          "n": 17,
+          "interval": null,
+          "scope": "Descriptive original Euclidean-rank MRR; same fixed parent, origin, seed and orientation weighting."
+        }
+      },
+      "mlp/state_present_targets_absent": {
+        "rmse": {
+          "n": 17,
+          "mean": 0.1679419174437272,
+          "ci_lower": 0.15095345460874604,
+          "ci_upper": 0.1854969881814928
+        },
+        "mse": {
+          "n": 17,
+          "mean": 0.030006838011093866,
+          "ci_lower": 0.02406471856716679,
+          "ci_upper": 0.036327164506983464
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": 0.5794740353573333,
+          "ci_lower": 0.5360446145876868,
+          "ci_upper": 0.6170857903006702
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": 0.4968443627450981,
+          "ci_lower": 0.36234528186274506,
+          "ci_upper": 0.6340073529411764
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": 0.30661484593837535,
+          "ci_lower": 0.27882489814107464,
+          "ci_upper": 0.3326755570409982
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": 0.9133466174348528,
+          "ci_lower": 0.8892989103217044,
+          "ci_upper": 0.9359363413547237
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": 0.6792323266969125,
+          "ci_lower": 0.6446860000379065,
+          "ci_upper": 0.7100772550731522
+        },
+        "euclidean_mrr_original": {
+          "mean": 0.1928895743017715,
+          "n": 17,
+          "interval": null,
+          "scope": "Descriptive original Euclidean-rank MRR; same fixed parent, origin, seed and orientation weighting."
+        }
+      },
+      "mlp/state_present_targets_present": {
+        "rmse": {
+          "n": 17,
+          "mean": 0.1676886135086727,
+          "ci_lower": 0.1513087497636027,
+          "ci_upper": 0.18433134590594707
+        },
+        "mse": {
+          "n": 17,
+          "mean": 0.02980165475360977,
+          "ci_lower": 0.024152484964867004,
+          "ci_upper": 0.03569661251501021
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": 0.5820756516636841,
+          "ci_lower": 0.5450086696377463,
+          "ci_upper": 0.616389543709205
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": 0.49476102941176464,
+          "ci_lower": 0.3625919117647059,
+          "ci_upper": 0.6304580269607842
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": 0.3078579492403022,
+          "ci_lower": 0.2824610081911552,
+          "ci_upper": 0.3316403520499109
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": 0.9145221967574909,
+          "ci_lower": 0.8904816261353027,
+          "ci_upper": 0.9363770923520924
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": 0.6808400860726261,
+          "ci_lower": 0.645075950762276,
+          "ci_upper": 0.7112965818718625
+        },
+        "euclidean_mrr_original": {
+          "mean": 0.19208872078357375,
+          "n": 17,
+          "interval": null,
+          "scope": "Descriptive original Euclidean-rank MRR; same fixed parent, origin, seed and orientation weighting."
+        }
+      },
+      "mlp/target_null": {
+        "rmse": {
+          "n": 17,
+          "mean": 0.1668367891275359,
+          "ci_lower": 0.1504064836227416,
+          "ci_upper": 0.18343404364976465
+        },
+        "mse": {
+          "n": 17,
+          "mean": 0.029511469624106505,
+          "ci_lower": 0.02384687925776858,
+          "ci_upper": 0.03534084922829433
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": 0.5870341828504042,
+          "ci_lower": 0.5557872364182617,
+          "ci_upper": 0.6177150310939297
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": 0.4995710784313725,
+          "ci_lower": 0.36537990196078435,
+          "ci_upper": 0.6358792892156863
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": 0.3104661743485273,
+          "ci_lower": 0.28817178083354555,
+          "ci_upper": 0.33259723707664884
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": 0.9180426534250063,
+          "ci_lower": 0.8974069264069264,
+          "ci_upper": 0.9373667653425005
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": 0.6843495403763747,
+          "ci_lower": 0.6500229692386249,
+          "ci_upper": 0.713466902574628
+        },
+        "euclidean_mrr_original": {
+          "mean": 0.19489965880428683,
+          "n": 17,
+          "interval": null,
+          "scope": "Descriptive original Euclidean-rank MRR; same fixed parent, origin, seed and orientation weighting."
+        }
+      },
+      "reference/no_change": {
+        "rmse": {
+          "n": 17,
+          "mean": 0.20688058712185198,
+          "ci_lower": 0.1893331507804698,
+          "ci_upper": 0.22390675265708576
+        },
+        "mse": {
+          "n": 17,
+          "mean": 0.044746141318020745,
+          "ci_lower": 0.0374856148164306,
+          "ci_upper": 0.051924088796808474
+        },
+        "pearson_delta": {
+          "n": 0,
+          "mean": null,
+          "ci_lower": null,
+          "ci_upper": null
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": 0.5,
+          "ci_lower": 0.3715969669117647,
+          "ci_upper": 0.6355813419117646
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": 0.12774637127578306,
+          "ci_lower": 0.11698987776928953,
+          "ci_upper": 0.13804048892284185
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": 0.0,
+          "ci_lower": 0.0,
+          "ci_upper": 0.0
+        },
+        "response_spearman": {
+          "n": 0,
+          "mean": null,
+          "ci_lower": null,
+          "ci_upper": null
+        },
+        "euclidean_mrr_original": {
+          "mean": 0.20232661897886814,
+          "n": 17,
+          "interval": null,
+          "scope": "Descriptive original Euclidean-rank MRR; same fixed parent, origin, seed and orientation weighting."
+        }
+      },
+      "reference/pooled_training_mean": {
+        "rmse": {
+          "n": 17,
+          "mean": 0.18817131412453655,
+          "ci_lower": 0.17232856698474916,
+          "ci_upper": 0.20383912107757263
+        },
+        "mse": {
+          "n": 17,
+          "mean": 0.037024983534261036,
+          "ci_lower": 0.030912626029343155,
+          "ci_upper": 0.04310715643934876
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": 0.4029877353621821,
+          "ci_lower": 0.36934362474353116,
+          "ci_upper": 0.4350322148118079
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": 0.5,
+          "ci_lower": 0.37003676470588237,
+          "ci_upper": 0.6344715073529411
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": 0.2404540361599185,
+          "ci_lower": 0.224480226636109,
+          "ci_upper": 0.2568877005347594
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": 0.8424689330277566,
+          "ci_lower": 0.8076382416603005,
+          "ci_upper": 0.8744952540106952
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": 0.5988408637710242,
+          "ci_lower": 0.5568322344980773,
+          "ci_upper": 0.6344653915041952
+        },
+        "euclidean_mrr_original": {
+          "mean": 0.2023266189788681,
+          "n": 17,
+          "interval": null,
+          "scope": "Descriptive original Euclidean-rank MRR; same fixed parent, origin, seed and orientation weighting."
+        }
+      },
+      "ridge/state_absent_targets_absent": {
+        "rmse": {
+          "n": 17,
+          "mean": 0.18916983100236795,
+          "ci_lower": 0.17325212756415773,
+          "ci_upper": 0.2053943998272562
+        },
+        "mse": {
+          "n": 17,
+          "mean": 0.03743902072431808,
+          "ci_lower": 0.031201808627876183,
+          "ci_upper": 0.043832747964583293
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": 0.38429058345210204,
+          "ci_lower": 0.3394812019926845,
+          "ci_upper": 0.4270568674092577
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": 0.49944852941176476,
+          "ci_lower": 0.36865579044117647,
+          "ci_upper": 0.6330032169117646
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": 0.2301688311688312,
+          "ci_lower": 0.2087319518716578,
+          "ci_upper": 0.2518236058059587
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": 0.82652495543672,
+          "ci_lower": 0.7866762254901961,
+          "ci_upper": 0.8647874331550802
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": 0.5823082589796805,
+          "ci_lower": 0.5355566712552094,
+          "ci_upper": 0.6231702896895962
+        },
+        "euclidean_mrr_original": {
+          "mean": 0.19955259513650517,
+          "n": 17,
+          "interval": null,
+          "scope": "Descriptive original Euclidean-rank MRR; same fixed parent, origin, seed and orientation weighting."
+        }
+      },
+      "ridge/state_absent_targets_present": {
+        "rmse": {
+          "n": 17,
+          "mean": 0.18901102816824125,
+          "ci_lower": 0.17335313131137142,
+          "ci_upper": 0.20483692864881164
+        },
+        "mse": {
+          "n": 17,
+          "mean": 0.03733150894845081,
+          "ci_lower": 0.031218866425107208,
+          "ci_upper": 0.043569542888620916
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": 0.3873701209103442,
+          "ci_lower": 0.34090998711257803,
+          "ci_upper": 0.43013801780327793
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": 0.49779411764705883,
+          "ci_lower": 0.36875,
+          "ci_upper": 0.6305170036764706
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": 0.2309521263050675,
+          "ci_lower": 0.20918125159154574,
+          "ci_upper": 0.2530164915966386
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": 0.827495670995671,
+          "ci_lower": 0.7852084288260759,
+          "ci_upper": 0.8662332219251337
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": 0.5840365181978062,
+          "ci_lower": 0.5323751743783839,
+          "ci_upper": 0.6260283977762228
+        },
+        "euclidean_mrr_original": {
+          "mean": 0.1977376112929746,
+          "n": 17,
+          "interval": null,
+          "scope": "Descriptive original Euclidean-rank MRR; same fixed parent, origin, seed and orientation weighting."
+        }
+      },
+      "ridge/state_null": {
+        "rmse": {
+          "n": 17,
+          "mean": 0.16240043810204582,
+          "ci_lower": 0.1459130856954506,
+          "ci_upper": 0.1790366943282692
+        },
+        "mse": {
+          "n": 17,
+          "mean": 0.028049251869830174,
+          "ci_lower": 0.022529386295769154,
+          "ci_upper": 0.03373287888661892
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": 0.6184903244966755,
+          "ci_lower": 0.58568481424714,
+          "ci_upper": 0.6499865755336451
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": 0.49806985294117645,
+          "ci_lower": 0.36597886029411775,
+          "ci_upper": 0.6332743566176471
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": 0.3327862235803412,
+          "ci_lower": 0.30787419467787114,
+          "ci_upper": 0.35707786478227654
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": 0.9291559714795008,
+          "ci_lower": 0.9094163770053477,
+          "ci_upper": 0.9476564171122994
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": 0.6981785924453815,
+          "ci_lower": 0.6653050643328379,
+          "ci_upper": 0.7261324331107537
+        },
+        "euclidean_mrr_original": {
+          "mean": 0.19628551187374718,
+          "n": 17,
+          "interval": null,
+          "scope": "Descriptive original Euclidean-rank MRR; same fixed parent, origin, seed and orientation weighting."
+        }
+      },
+      "ridge/state_present_targets_absent": {
+        "rmse": {
+          "n": 17,
+          "mean": 0.1625603848336978,
+          "ci_lower": 0.14568972083428078,
+          "ci_upper": 0.17951225099262524
+        },
+        "mse": {
+          "n": 17,
+          "mean": 0.02815316625723465,
+          "ci_lower": 0.022489703127709575,
+          "ci_upper": 0.03401574903522058
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": 0.61688261250595,
+          "ci_lower": 0.5827363165725796,
+          "ci_upper": 0.6489762072550147
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": 0.49963235294117647,
+          "ci_lower": 0.366452205882353,
+          "ci_upper": 0.6364935661764705
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": 0.33062083015024196,
+          "ci_lower": 0.30549649859943984,
+          "ci_upper": 0.35509692513368984
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": 0.9289433409727527,
+          "ci_lower": 0.9106847784568372,
+          "ci_upper": 0.9467647058823528
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": 0.6980860169889194,
+          "ci_lower": 0.6662558897967132,
+          "ci_upper": 0.7253280857797665
+        },
+        "euclidean_mrr_original": {
+          "mean": 0.19676996902559182,
+          "n": 17,
+          "interval": null,
+          "scope": "Descriptive original Euclidean-rank MRR; same fixed parent, origin, seed and orientation weighting."
+        }
+      },
+      "ridge/state_present_targets_present": {
+        "rmse": {
+          "n": 17,
+          "mean": 0.162393773348188,
+          "ci_lower": 0.14591630121384616,
+          "ci_upper": 0.17901138870135042
+        },
+        "mse": {
+          "n": 17,
+          "mean": 0.028044670223360366,
+          "ci_lower": 0.022529624284478026,
+          "ci_upper": 0.03372626788516404
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": 0.6185152858707705,
+          "ci_lower": 0.5857375598051626,
+          "ci_upper": 0.6499302339797184
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": 0.49779411764705883,
+          "ci_lower": 0.36534696691176466,
+          "ci_upper": 0.6335500919117647
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": 0.3319521263050675,
+          "ci_lower": 0.3071178157626688,
+          "ci_upper": 0.3560352081741787
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": 0.9292149223325694,
+          "ci_lower": 0.9096165839062899,
+          "ci_upper": 0.9476581550802139
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": 0.698351047065121,
+          "ci_lower": 0.6655068985577425,
+          "ci_upper": 0.7263462706702237
+        },
+        "euclidean_mrr_original": {
+          "mean": 0.19649982370570607,
+          "n": 17,
+          "interval": null,
+          "scope": "Descriptive original Euclidean-rank MRR; same fixed parent, origin, seed and orientation weighting."
+        }
+      },
+      "ridge/target_null": {
+        "rmse": {
+          "n": 17,
+          "mean": 0.16198350920589805,
+          "ci_lower": 0.14528852445449725,
+          "ci_upper": 0.17888397498683012
+        },
+        "mse": {
+          "n": 17,
+          "mean": 0.027937816587472422,
+          "ci_lower": 0.02237387239063293,
+          "ci_upper": 0.03365680571995501
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": 0.6206918358608201,
+          "ci_lower": 0.5904812601455766,
+          "ci_upper": 0.650733237890917
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": 0.5003676470588235,
+          "ci_lower": 0.36663373161764706,
+          "ci_upper": 0.6370450367647058
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": 0.3328208556149732,
+          "ci_lower": 0.3097860962566846,
+          "ci_upper": 0.355788770053476
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": 0.930615991851286,
+          "ci_lower": 0.9125435574229692,
+          "ci_upper": 0.9480213903743316
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": 0.7001225626996406,
+          "ci_lower": 0.6683804715621924,
+          "ci_upper": 0.7271815757930368
+        },
+        "euclidean_mrr_original": {
+          "mean": 0.1970346949282935,
+          "n": 17,
+          "interval": null,
+          "scope": "Descriptive original Euclidean-rank MRR; same fixed parent, origin, seed and orientation weighting."
+        }
+      }
+    },
+    "paired": {
+      "graph/correct_vs_graph/nodewise": {
+        "rmse": {
+          "n": 17,
+          "mean": -0.00018477165601305865,
+          "ci_lower": -0.00048059034584241897,
+          "ci_upper": 0.00010031494278878636
+        },
+        "mse": {
+          "n": 17,
+          "mean": -5.722030863943283e-05,
+          "ci_lower": -0.00017763247938193215,
+          "ci_upper": 5.264034054711371e-05
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": -0.00024968729216515325,
+          "ci_lower": -0.0014969844789400576,
+          "ci_upper": 0.0010108948673033969
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": -9.191176470587876e-05,
+          "ci_lower": -0.0015624999999999862,
+          "ci_upper": 0.0015318627450980403
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": 0.00010665478312538984,
+          "ci_lower": -0.001678557635175254,
+          "ci_upper": 0.0019756833036244843
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": -0.0004897292250233734,
+          "ci_lower": -0.0015517443340972816,
+          "ci_upper": 0.00041978609625662415
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": -0.0007210050814316392,
+          "ci_lower": -0.00200729441763971,
+          "ci_upper": 0.0005453155237139055
+        }
+      },
+      "graph/correct_vs_graph/rewire_1": {
+        "rmse": {
+          "n": 17,
+          "mean": -0.0002414080333936091,
+          "ci_lower": -0.0005256398960748502,
+          "ci_upper": 2.986558603181263e-05
+        },
+        "mse": {
+          "n": 17,
+          "mean": -8.623629161479395e-05,
+          "ci_lower": -0.00019474082604010602,
+          "ci_upper": 1.1209109574327853e-05
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": -0.0006826294758226362,
+          "ci_lower": -0.0017990773981050015,
+          "ci_upper": 0.00038787026401464864
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": 0.00027573529411765426,
+          "ci_lower": -0.0012867647058823466,
+          "ci_upper": 0.0018995098039215896
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": -0.00038116458704692336,
+          "ci_lower": -0.002183600713012477,
+          "ci_upper": 0.0014519236482472035
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": -0.0002932688226806329,
+          "ci_lower": -0.0012638994991936749,
+          "ci_upper": 0.000588235294117615
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": -0.00018679754242649914,
+          "ci_lower": -0.0012686756597215265,
+          "ci_upper": 0.0009697729936924673
+        }
+      },
+      "graph/correct_vs_graph/rewire_2": {
+        "rmse": {
+          "n": 17,
+          "mean": -0.00023938737199264196,
+          "ci_lower": -0.000515086539711021,
+          "ci_upper": 2.7460008862521795e-05
+        },
+        "mse": {
+          "n": 17,
+          "mean": -8.695571757072422e-05,
+          "ci_lower": -0.00019151738437664064,
+          "ci_upper": 7.041582574624387e-06
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": -0.0006303662942362888,
+          "ci_lower": -0.0017228843767387834,
+          "ci_upper": 0.0004569390391340163
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": 0.000428921568627469,
+          "ci_lower": -0.0014093137254901748,
+          "ci_upper": 0.0022671568627451
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": -0.0002777353365588588,
+          "ci_lower": -0.0018775793650793592,
+          "ci_upper": 0.0013190900602665615
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": -0.00016178592649184655,
+          "ci_lower": -0.0010775931584755102,
+          "ci_upper": 0.0006867105933282352
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": -0.0002744254309821908,
+          "ci_lower": -0.0013386227523859045,
+          "ci_upper": 0.0008553330575927907
+        }
+      },
+      "graph/correct_vs_graph/rewire_3": {
+        "rmse": {
+          "n": 17,
+          "mean": -0.00024706431016050374,
+          "ci_lower": -0.0005251768780160804,
+          "ci_upper": 2.0425621819639404e-05
+        },
+        "mse": {
+          "n": 17,
+          "mean": -8.726330279963505e-05,
+          "ci_lower": -0.00019086926236466965,
+          "ci_upper": 9.283107629330169e-06
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": -0.0007144765628287246,
+          "ci_lower": -0.0017935023948496623,
+          "ci_upper": 0.00034337757369877665
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": 0.0007046568627450874,
+          "ci_lower": -0.0012254901960784142,
+          "ci_upper": 0.002666207107843146
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": -0.00031873355402766606,
+          "ci_lower": -0.001969696969696947,
+          "ci_upper": 0.0013636363636363629
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": -0.00033032000679062193,
+          "ci_lower": -0.00118566229522115,
+          "ci_upper": 0.0004420900178252637
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": -0.00023996642201571644,
+          "ci_lower": -0.001344118900424969,
+          "ci_upper": 0.0009558151602887152
+        }
+      },
+      "graph/correct_vs_graph/target_null": {
+        "rmse": {
+          "n": 17,
+          "mean": -0.0005823980032720252,
+          "ci_lower": -0.0010805352869817518,
+          "ci_upper": -0.00010231355628432799
+        },
+        "mse": {
+          "n": 17,
+          "mean": -0.00020203750637277245,
+          "ci_lower": -0.0003954479618055614,
+          "ci_upper": -2.6383106656679248e-05
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": -0.0022959282185808392,
+          "ci_lower": -0.004189751609671232,
+          "ci_upper": -0.0003810290837080239
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": 0.00021446078431374105,
+          "ci_lower": -0.0031862745098038907,
+          "ci_upper": 0.0036458333333333286
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": -0.001221330956625066,
+          "ci_lower": -0.003842008318478903,
+          "ci_upper": 0.0012950683303624524
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": -0.0020444783974196135,
+          "ci_lower": -0.003904489219930438,
+          "ci_upper": -0.00028072638146169504
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": -0.002063148982069979,
+          "ci_lower": -0.003815063202114842,
+          "ci_upper": -0.0003402202218873896
+        }
+      },
+      "graph/correct_vs_mlp/state_absent_targets_absent": {
+        "rmse": {
+          "n": 17,
+          "mean": 0.022629887546728202,
+          "ci_lower": 0.020530073791476408,
+          "ci_upper": 0.024498928611974512
+        },
+        "mse": {
+          "n": 17,
+          "mean": 0.008006662758699046,
+          "ci_lower": 0.00721600342381367,
+          "ci_upper": 0.008957597667808608
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": 0.2122631901936943,
+          "ci_lower": 0.18148112840265715,
+          "ci_upper": 0.24526492944557807
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": 0.003584558823529426,
+          "ci_lower": -0.007721354166666659,
+          "ci_upper": 0.016850490196078448
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": 0.08204566675154912,
+          "ci_lower": 0.06624754901960786,
+          "ci_upper": 0.09772749554367202
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": 0.09502512520159578,
+          "ci_lower": 0.07171470588235296,
+          "ci_upper": 0.11951333503098201
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": 0.10594286077048594,
+          "ci_lower": 0.0814036504441348,
+          "ci_upper": 0.1354342945581594
+        }
+      },
+      "graph/correct_vs_mlp/state_absent_targets_present": {
+        "rmse": {
+          "n": 17,
+          "mean": 0.02249500427202257,
+          "ci_lower": 0.019831000616774078,
+          "ci_upper": 0.024718352191912277
+        },
+        "mse": {
+          "n": 17,
+          "mean": 0.007887665546981207,
+          "ci_lower": 0.006957087780556248,
+          "ci_upper": 0.008883280930151243
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": 0.2070009876463132,
+          "ci_lower": 0.17423013974477994,
+          "ci_upper": 0.24370013657031905
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": 0.004595588235294124,
+          "ci_lower": -0.009773284313725473,
+          "ci_upper": 0.020221354166666667
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": 0.07871089041677277,
+          "ci_lower": 0.06330154592139889,
+          "ci_upper": 0.09456452762923351
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": 0.08996209999151172,
+          "ci_lower": 0.06802091291061876,
+          "ci_upper": 0.11458430629827682
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": 0.10045995316894263,
+          "ci_lower": 0.07542094088972484,
+          "ci_upper": 0.1342942460304723
+        }
+      },
+      "graph/correct_vs_mlp/state_null": {
+        "rmse": {
+          "n": 17,
+          "mean": -0.0009411572925920042,
+          "ci_lower": -0.0027413878489603283,
+          "ci_upper": 0.0010025002120180556
+        },
+        "mse": {
+          "n": 17,
+          "mean": -0.0005262669734967964,
+          "ci_lower": -0.0012766697171973428,
+          "ci_upper": 0.00017171764061928567
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": -0.006198884064333084,
+          "ci_lower": -0.017116126842118037,
+          "ci_upper": 0.004934193316088885
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": 0.003615196078431376,
+          "ci_lower": -0.009068627450980386,
+          "ci_upper": 0.020558363970588252
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": -0.0007305407011289312,
+          "ci_lower": -0.008233934937611395,
+          "ci_upper": 0.007828290255496142
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": -0.005561964179611242,
+          "ci_lower": -0.013132384772090649,
+          "ci_upper": 0.0010164247517188533
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": -0.007893267008866193,
+          "ci_lower": -0.018922590120845902,
+          "ci_upper": 0.0025840637248023997
+        }
+      },
+      "graph/correct_vs_mlp/state_present_targets_absent": {
+        "rmse": {
+          "n": 17,
+          "mean": -0.0007394657299994429,
+          "ci_lower": -0.0020333857740542933,
+          "ci_upper": 0.0004709868729305242
+        },
+        "mse": {
+          "n": 17,
+          "mean": -0.0003326826321862233,
+          "ci_lower": -0.0007822198753881523,
+          "ci_upper": 8.602618006478083e-05
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": -0.0043231281253915494,
+          "ci_lower": -0.011388428168382194,
+          "ci_upper": 0.0027350945160218645
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": 0.0025428921568627426,
+          "ci_lower": -0.00857843137254901,
+          "ci_upper": 0.014307598039215677
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": -0.0004788218317630018,
+          "ci_lower": -0.008256722689075603,
+          "ci_upper": 0.007810064935064941
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": -0.005508530685001299,
+          "ci_lower": -0.009785395976572452,
+          "ci_upper": -0.0013515342500637093
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": -0.006221318983412057,
+          "ci_lower": -0.012711564264106492,
+          "ci_upper": 0.0003476744708578757
+        }
+      },
+      "graph/correct_vs_mlp/state_present_targets_present": {
+        "rmse": {
+          "n": 17,
+          "mean": -0.0009927696650539062,
+          "ci_lower": -0.0028919107166207225,
+          "ci_upper": 0.0009812811119452641
+        },
+        "mse": {
+          "n": 17,
+          "mean": -0.0005378658896703312,
+          "ci_lower": -0.001326202768180592,
+          "ci_upper": 0.00017783515333699972
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": -0.006924744431742428,
+          "ci_lower": -0.018456456930495132,
+          "ci_upper": 0.004518505669898389
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": 0.004626225490196095,
+          "ci_lower": -0.007996323529411745,
+          "ci_upper": 0.02071155024509803
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": -0.0017219251336898353,
+          "ci_lower": -0.0101819964349376,
+          "ci_upper": 0.007394251336898387
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": -0.0066841100076394525,
+          "ci_lower": -0.014640040106951894,
+          "ci_upper": 0.00033111790170612873
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": -0.007829078359125686,
+          "ci_lower": -0.019263255238433558,
+          "ci_upper": 0.002881787846281852
+        }
+      },
+      "graph/correct_vs_mlp/target_null": {
+        "rmse": {
+          "n": 17,
+          "mean": -0.0018445940461907261,
+          "ci_lower": -0.004334289446248024,
+          "ci_upper": 7.433570109985231e-05
+        },
+        "mse": {
+          "n": 17,
+          "mean": -0.0008280510191735887,
+          "ci_lower": -0.001967651568640125,
+          "ci_upper": -2.9261178338764342e-05
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": -0.011883275618462467,
+          "ci_lower": -0.028376154979024616,
+          "ci_upper": 0.00055355508786848
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": -0.000183823529411751,
+          "ci_lower": -0.01090686274509803,
+          "ci_upper": 0.012040441176470578
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": -0.004330150241914932,
+          "ci_lower": -0.015099535268652894,
+          "ci_upper": 0.006090084670231741
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": -0.010204566675154935,
+          "ci_lower": -0.02126517273576094,
+          "ci_upper": -0.002245342076224446
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": -0.01133853266287418,
+          "ci_lower": -0.02590534650835125,
+          "ci_upper": -0.0002848189543196824
+        }
+      },
+      "graph/correct_vs_reference/no_change": {
+        "rmse": {
+          "n": 17,
+          "mean": 0.038199203948125364,
+          "ci_lower": 0.032300650752676206,
+          "ci_upper": 0.04383548089545757
+        },
+        "mse": {
+          "n": 17,
+          "mean": 0.014406620674740652,
+          "ci_lower": 0.011883446163890286,
+          "ci_upper": 0.01689908706314404
+        },
+        "pearson_delta": {
+          "n": 0,
+          "mean": null,
+          "ci_lower": null,
+          "ci_upper": null
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": -0.0006127450980392184,
+          "ci_lower": -0.04182061887254903,
+          "ci_upper": 0.03854319852941176
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": 0.1783896528308293,
+          "ci_lower": 0.14541205542823188,
+          "ci_upper": 0.20796053921568627
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": 0.9078380867498513,
+          "ci_lower": 0.8829208481877597,
+          "ci_upper": 0.931304077540107
+        },
+        "response_spearman": {
+          "n": 0,
+          "mean": null,
+          "ci_lower": null,
+          "ci_upper": null
+        }
+      },
+      "graph/correct_vs_reference/pooled_training_mean": {
+        "rmse": {
+          "n": 17,
+          "mean": 0.019489930950809937,
+          "ci_lower": 0.014382299531289581,
+          "ci_upper": 0.0232174560519449
+        },
+        "mse": {
+          "n": 17,
+          "mean": 0.0066854628909809345,
+          "ci_lower": 0.004665321167234288,
+          "ci_upper": 0.008219930255401072
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": 0.17216317186975963,
+          "ci_lower": 0.12678254659256574,
+          "ci_upper": 0.21078017222204595
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": -0.0006127450980391988,
+          "ci_lower": -0.02190640318627448,
+          "ci_upper": 0.01991421568627451
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": 0.06568198794669383,
+          "ci_lower": 0.04406533931754521,
+          "ci_upper": 0.08686339126559713
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": 0.06536915372209487,
+          "ci_lower": 0.03791472498090144,
+          "ci_upper": 0.090780926916221
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": 0.07417014394247638,
+          "ci_lower": 0.04660452095276617,
+          "ci_upper": 0.09900368840686258
+        }
+      },
+      "graph/correct_vs_ridge/state_absent_targets_absent": {
+        "rmse": {
+          "n": 17,
+          "mean": 0.02048844782864133,
+          "ci_lower": 0.017972723693431922,
+          "ci_upper": 0.022382125276906847
+        },
+        "mse": {
+          "n": 17,
+          "mean": 0.0070995000810379775,
+          "ci_lower": 0.006265929183360048,
+          "ci_upper": 0.007799773525245215
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": 0.1908603237798397,
+          "ci_lower": 0.16210735177072572,
+          "ci_upper": 0.22262257442462519
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": -6.127450980390993e-05,
+          "ci_lower": -0.01029411764705882,
+          "ci_upper": 0.01069240196078433
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": 0.07596719293778117,
+          "ci_lower": 0.05953374289109585,
+          "ci_upper": 0.09314330277565572
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": 0.08131313131313127,
+          "ci_lower": 0.06328862150920968,
+          "ci_upper": 0.10118865121806295
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": 0.09070274873381999,
+          "ci_lower": 0.06958804163376577,
+          "ci_upper": 0.11567645695405737
+        }
+      },
+      "graph/correct_vs_ridge/state_absent_targets_present": {
+        "rmse": {
+          "n": 17,
+          "mean": 0.020329644994514624,
+          "ci_lower": 0.017281700157161514,
+          "ci_upper": 0.022454571495957542
+        },
+        "mse": {
+          "n": 17,
+          "mean": 0.00699198830517072,
+          "ci_lower": 0.005960003529101842,
+          "ci_upper": 0.007755775446630777
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": 0.18778078632159764,
+          "ci_lower": 0.154808112157282,
+          "ci_upper": 0.22364007890972573
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": 0.001593137254901969,
+          "ci_lower": -0.00983532475490197,
+          "ci_upper": 0.012470128676470594
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": 0.07518389780154487,
+          "ci_lower": 0.05892297979797981,
+          "ci_upper": 0.09224015151515152
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": 0.08034241575418044,
+          "ci_lower": 0.0602273045581869,
+          "ci_upper": 0.10356268780239365
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": 0.0889744895156942,
+          "ci_lower": 0.06421693169246305,
+          "ci_upper": 0.12047874135139157
+        }
+      },
+      "graph/correct_vs_ridge/state_null": {
+        "rmse": {
+          "n": 17,
+          "mean": -0.006280945071680793,
+          "ci_lower": -0.008622093965482105,
+          "ci_upper": -0.004483496471778717
+        },
+        "mse": {
+          "n": 17,
+          "mean": -0.0022902687734499246,
+          "ci_lower": -0.003473200830963053,
+          "ci_upper": -0.0014761292798027394
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": -0.0433394172647338,
+          "ci_lower": -0.0590894028445989,
+          "ci_upper": -0.031563956300027264
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": 0.001317401960784309,
+          "ci_lower": -0.009222579656862734,
+          "ci_upper": 0.012378216911764677
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": -0.026650199473728882,
+          "ci_lower": -0.03472775019098547,
+          "ci_upper": -0.019179846787199747
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": -0.021317884729649447,
+          "ci_lower": -0.03173762626262624,
+          "ci_upper": -0.013791399286987518
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": -0.025167584731881024,
+          "ci_lower": -0.0401693684349217,
+          "ci_upper": -0.01436768463433244
+        }
+      },
+      "graph/correct_vs_ridge/state_present_targets_absent": {
+        "rmse": {
+          "n": 17,
+          "mean": -0.006120998340028819,
+          "ci_lower": -0.00790087487551623,
+          "ci_upper": -0.00470985619763962
+        },
+        "mse": {
+          "n": 17,
+          "mean": -0.002186354386045444,
+          "ci_lower": -0.003122401294994365,
+          "ci_upper": -0.001527968777132836
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": -0.041731705274008296,
+          "ci_lower": -0.05340117300361331,
+          "ci_upper": -0.0326889345294029
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": -0.00024509803921568703,
+          "ci_lower": -0.010202205882352941,
+          "ci_upper": 0.0101416973039216
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": -0.02448480604362956,
+          "ci_lower": -0.03041131907308376,
+          "ci_upper": -0.01854888591800355
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": -0.02110525422290132,
+          "ci_lower": -0.030346201510907413,
+          "ci_upper": -0.013814527629233605
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": -0.025075009275418864,
+          "ci_lower": -0.038714924951391325,
+          "ci_upper": -0.015023065105848827
+        }
+      },
+      "graph/correct_vs_ridge/state_present_targets_present": {
+        "rmse": {
+          "n": 17,
+          "mean": -0.006287609825538601,
+          "ci_lower": -0.008633088332902324,
+          "ci_upper": -0.0044861424575218505
+        },
+        "mse": {
+          "n": 17,
+          "mean": -0.0022948504199197285,
+          "ci_lower": -0.0034822062088594365,
+          "ci_upper": -0.0014772335505339735
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": -0.04336437863882884,
+          "ci_lower": -0.0591238547843958,
+          "ci_upper": -0.03156942815403803
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": 0.0015931372549019714,
+          "ci_lower": -0.009099264705882348,
+          "ci_upper": 0.012837009803921553
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": -0.025816102198455128,
+          "ci_lower": -0.03383266488413547,
+          "ci_upper": -0.018457939691027925
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": -0.021376835582717975,
+          "ci_lower": -0.03179514684661748,
+          "ci_upper": -0.014039140353110957
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": -0.025340039351620464,
+          "ci_lower": -0.040400348084229876,
+          "ci_upper": -0.014447099731158061
+        }
+      },
+      "graph/correct_vs_ridge/target_null": {
+        "rmse": {
+          "n": 17,
+          "mean": -0.0066978739678285725,
+          "ci_lower": -0.009394845992536175,
+          "ci_upper": -0.004766234681651605
+        },
+        "mse": {
+          "n": 17,
+          "mean": -0.0024017040558076703,
+          "ci_lower": -0.0037343461915822153,
+          "ci_upper": -0.0015371860253897262
+        },
+        "pearson_delta": {
+          "n": 17,
+          "mean": -0.04554092862887834,
+          "ci_lower": -0.06344026203457036,
+          "ci_upper": -0.033159485183344294
+        },
+        "discrimination": {
+          "n": 17,
+          "mean": -0.0009803921568627384,
+          "ci_lower": -0.010937499999999994,
+          "ci_upper": 0.009221813725490203
+        },
+        "response_overlap": {
+          "n": 17,
+          "mean": -0.02668483150836091,
+          "ci_lower": -0.035689928698752205,
+          "ci_upper": -0.01862094686359392
+        },
+        "response_direction": {
+          "n": 17,
+          "mean": -0.022777905101434553,
+          "ci_lower": -0.034706812876665875,
+          "ci_upper": -0.01395257512095748
+        },
+        "response_spearman": {
+          "n": 17,
+          "mean": -0.0271115549861401,
+          "ci_lower": -0.04323601565912841,
+          "ci_upper": -0.016077917680950637
+        }
+      }
+    },
+    "weighting": "Equal wells within condition; equal origins within parent; equal recorded seeds and control orientations; equal chemical parents.",
+    "interval": "Paired chemical-parent percentile bootstrap conditional on fixed origins, seeds and control assignments; pointwise, descriptive."
+  },
+  "fresh_design": {
+    "chemical_parents": 17,
+    "origins": 22,
+    "ranking_origins": 20,
+    "candidate_count": 17,
+    "wells_per_model": 392,
+    "graph_and_mlp_seeds": [
+      1,
+      2,
+      3
+    ],
+    "ridge_seeds": [
+      1
+    ],
+    "unfitted_reference_seeds": [
+      0
+    ],
+    "control_orientations": [
+      0,
+      1
+    ],
+    "ensembling": false,
+    "specificity": null,
+    "specificity_note": "No original frozen shuffle maps were retained for this panel; no fresh specificity estimate is claimed.",
+    "undefined": "A partially undefined eligible metric remains undefined through the fixed-factor hierarchy."
+  },
+  "across_plate": {
+    "tasks": {
+      "unseen_compound": {
+        "intact_discrimination": {
+          "n": 10,
+          "expected_n": 10,
+          "mean": 0.8646590909090909,
+          "sd": 0.061753926238555475,
+          "ci_lower": 0.8204829933035371,
+          "ci_upper": 0.9088351885146446
+        },
+        "shuffled_discrimination": {
+          "n": 10,
+          "expected_n": 10,
+          "mean": 0.4995818181818182,
+          "sd": 0.0016302063062723614,
+          "ci_lower": 0.4984156388424693,
+          "ci_upper": 0.500747997521167
+        },
+        "specificity": {
+          "n": 10,
+          "expected_n": 10,
+          "mean": 0.3650772727272727,
+          "sd": 0.06163302985205466,
+          "ci_lower": 0.32098765918670924,
+          "ci_upper": 0.40916688626783615
+        }
+      },
+      "unseen_line": {
+        "intact_discrimination": {
+          "n": 10,
+          "expected_n": 10,
+          "mean": 0.8659193840579711,
+          "sd": 0.011431863787821085,
+          "ci_lower": 0.8577415213492373,
+          "ci_upper": 0.8740972467667049
+        },
+        "shuffled_discrimination": {
+          "n": 10,
+          "expected_n": 10,
+          "mean": 0.5004651721014493,
+          "sd": 0.001118840355232636,
+          "ci_lower": 0.4996648019266549,
+          "ci_upper": 0.5012655422762435
+        },
+        "specificity": {
+          "n": 10,
+          "expected_n": 10,
+          "mean": 0.3654542119565218,
+          "sd": 0.011015782453443892,
+          "ci_lower": 0.3575739959037802,
+          "ci_upper": 0.37333442800926336
+        }
+      }
+    },
+    "directions": [
+      {
+        "task": "unseen_compound",
+        "repetition": "repetition_001",
+        "source_plate": "plate6",
+        "target_plate": "plate14",
+        "populations": 110,
+        "discrimination": 0.884090909090909
+      },
+      {
+        "task": "unseen_compound",
+        "repetition": "repetition_001",
+        "source_plate": "plate14",
+        "target_plate": "plate6",
+        "populations": 110,
+        "discrimination": 0.7159090909090909
+      },
+      {
+        "task": "unseen_line",
+        "repetition": "repetition_001",
+        "source_plate": "plate6",
+        "target_plate": "plate14",
+        "populations": 96,
+        "discrimination": 0.8903985507246377
+      },
+      {
+        "task": "unseen_line",
+        "repetition": "repetition_001",
+        "source_plate": "plate14",
+        "target_plate": "plate6",
+        "populations": 96,
+        "discrimination": 0.8206521739130435
+      },
+      {
+        "task": "unseen_compound",
+        "repetition": "repetition_002",
+        "source_plate": "plate6",
+        "target_plate": "plate14",
+        "populations": 110,
+        "discrimination": 0.8863636363636364
+      },
+      {
+        "task": "unseen_compound",
+        "repetition": "repetition_002",
+        "source_plate": "plate14",
+        "target_plate": "plate6",
+        "populations": 110,
+        "discrimination": 0.8227272727272728
+      },
+      {
+        "task": "unseen_line",
+        "repetition": "repetition_002",
+        "source_plate": "plate6",
+        "target_plate": "plate14",
+        "populations": 96,
+        "discrimination": 0.9134963768115942
+      },
+      {
+        "task": "unseen_line",
+        "repetition": "repetition_002",
+        "source_plate": "plate14",
+        "target_plate": "plate6",
+        "populations": 96,
+        "discrimination": 0.8129528985507246
+      },
+      {
+        "task": "unseen_compound",
+        "repetition": "repetition_003",
+        "source_plate": "plate6",
+        "target_plate": "plate14",
+        "populations": 110,
+        "discrimination": 0.9181818181818181
+      },
+      {
+        "task": "unseen_compound",
+        "repetition": "repetition_003",
+        "source_plate": "plate14",
+        "target_plate": "plate6",
+        "populations": 110,
+        "discrimination": 0.9704545454545456
+      },
+      {
+        "task": "unseen_line",
+        "repetition": "repetition_003",
+        "source_plate": "plate6",
+        "target_plate": "plate14",
+        "populations": 96,
+        "discrimination": 0.899909420289855
+      },
+      {
+        "task": "unseen_line",
+        "repetition": "repetition_003",
+        "source_plate": "plate14",
+        "target_plate": "plate6",
+        "populations": 96,
+        "discrimination": 0.7989130434782609
+      },
+      {
+        "task": "unseen_compound",
+        "repetition": "repetition_004",
+        "source_plate": "plate6",
+        "target_plate": "plate14",
+        "populations": 110,
+        "discrimination": 0.8863636363636364
+      },
+      {
+        "task": "unseen_compound",
+        "repetition": "repetition_004",
+        "source_plate": "plate14",
+        "target_plate": "plate6",
+        "populations": 110,
+        "discrimination": 0.8272727272727273
+      },
+      {
+        "task": "unseen_line",
+        "repetition": "repetition_004",
+        "source_plate": "plate6",
+        "target_plate": "plate14",
+        "populations": 96,
+        "discrimination": 0.9221014492753623
+      },
+      {
+        "task": "unseen_line",
+        "repetition": "repetition_004",
+        "source_plate": "plate14",
+        "target_plate": "plate6",
+        "populations": 96,
+        "discrimination": 0.838768115942029
+      },
+      {
+        "task": "unseen_compound",
+        "repetition": "repetition_005",
+        "source_plate": "plate6",
+        "target_plate": "plate14",
+        "populations": 110,
+        "discrimination": 0.890909090909091
+      },
+      {
+        "task": "unseen_compound",
+        "repetition": "repetition_005",
+        "source_plate": "plate14",
+        "target_plate": "plate6",
+        "populations": 110,
+        "discrimination": 0.959090909090909
+      },
+      {
+        "task": "unseen_line",
+        "repetition": "repetition_005",
+        "source_plate": "plate6",
+        "target_plate": "plate14",
+        "populations": 96,
+        "discrimination": 0.9098731884057971
+      },
+      {
+        "task": "unseen_line",
+        "repetition": "repetition_005",
+        "source_plate": "plate14",
+        "target_plate": "plate6",
+        "populations": 96,
+        "discrimination": 0.8125
+      },
+      {
+        "task": "unseen_compound",
+        "repetition": "repetition_006",
+        "source_plate": "plate6",
+        "target_plate": "plate14",
+        "populations": 110,
+        "discrimination": 0.9272727272727272
+      },
+      {
+        "task": "unseen_compound",
+        "repetition": "repetition_006",
+        "source_plate": "plate14",
+        "target_plate": "plate6",
+        "populations": 110,
+        "discrimination": 0.875
+      },
+      {
+        "task": "unseen_line",
+        "repetition": "repetition_006",
+        "source_plate": "plate6",
+        "target_plate": "plate14",
+        "populations": 96,
+        "discrimination": 0.9189311594202898
+      },
+      {
+        "task": "unseen_line",
+        "repetition": "repetition_006",
+        "source_plate": "plate14",
+        "target_plate": "plate6",
+        "populations": 96,
+        "discrimination": 0.838768115942029
+      },
+      {
+        "task": "unseen_compound",
+        "repetition": "repetition_007",
+        "source_plate": "plate6",
+        "target_plate": "plate14",
+        "populations": 110,
+        "discrimination": 0.890909090909091
+      },
+      {
+        "task": "unseen_compound",
+        "repetition": "repetition_007",
+        "source_plate": "plate14",
+        "target_plate": "plate6",
+        "populations": 110,
+        "discrimination": 0.65
+      },
+      {
+        "task": "unseen_line",
+        "repetition": "repetition_007",
+        "source_plate": "plate6",
+        "target_plate": "plate14",
+        "populations": 96,
+        "discrimination": 0.9221014492753623
+      },
+      {
+        "task": "unseen_line",
+        "repetition": "repetition_007",
+        "source_plate": "plate14",
+        "target_plate": "plate6",
+        "populations": 96,
+        "discrimination": 0.8211050724637681
+      },
+      {
+        "task": "unseen_compound",
+        "repetition": "repetition_008",
+        "source_plate": "plate6",
+        "target_plate": "plate14",
+        "populations": 110,
+        "discrimination": 0.8681818181818183
+      },
+      {
+        "task": "unseen_compound",
+        "repetition": "repetition_008",
+        "source_plate": "plate14",
+        "target_plate": "plate6",
+        "populations": 110,
+        "discrimination": 0.7181818181818181
+      },
+      {
+        "task": "unseen_line",
+        "repetition": "repetition_008",
+        "source_plate": "plate6",
+        "target_plate": "plate14",
+        "populations": 96,
+        "discrimination": 0.9252717391304348
+      },
+      {
+        "task": "unseen_line",
+        "repetition": "repetition_008",
+        "source_plate": "plate14",
+        "target_plate": "plate6",
+        "populations": 96,
+        "discrimination": 0.8378623188405797
+      },
+      {
+        "task": "unseen_compound",
+        "repetition": "repetition_009",
+        "source_plate": "plate6",
+        "target_plate": "plate14",
+        "populations": 110,
+        "discrimination": 0.9204545454545454
+      },
+      {
+        "task": "unseen_compound",
+        "repetition": "repetition_009",
+        "source_plate": "plate14",
+        "target_plate": "plate6",
+        "populations": 110,
+        "discrimination": 0.8159090909090909
+      },
+      {
+        "task": "unseen_line",
+        "repetition": "repetition_009",
+        "source_plate": "plate6",
+        "target_plate": "plate14",
+        "populations": 96,
+        "discrimination": 0.9134963768115942
+      },
+      {
+        "task": "unseen_line",
+        "repetition": "repetition_009",
+        "source_plate": "plate14",
+        "target_plate": "plate6",
+        "populations": 96,
+        "discrimination": 0.8002717391304348
+      },
+      {
+        "task": "unseen_compound",
+        "repetition": "repetition_010",
+        "source_plate": "plate6",
+        "target_plate": "plate14",
+        "populations": 110,
+        "discrimination": 0.9636363636363636
+      },
+      {
+        "task": "unseen_compound",
+        "repetition": "repetition_010",
+        "source_plate": "plate14",
+        "target_plate": "plate6",
+        "populations": 110,
+        "discrimination": 0.9022727272727273
+      },
+      {
+        "task": "unseen_line",
+        "repetition": "repetition_010",
+        "source_plate": "plate6",
+        "target_plate": "plate14",
+        "populations": 96,
+        "discrimination": 0.9039855072463768
+      },
+      {
+        "task": "unseen_line",
+        "repetition": "repetition_010",
+        "source_plate": "plate14",
+        "target_plate": "plate6",
+        "populations": 96,
+        "discrimination": 0.8170289855072465
+      }
+    ],
+    "interpretation": "Observed-response identity diagnostic, not a fitted predictor or noise ceiling. Each source observation already subtracts its own matched plate control. Equal source wells; complete target-plate candidates; signed L1 average-tie normalized ranks; both directions and original frozen shuffles. Conditional partition intervals do not establish biological or plate-population inference."
+  },
+  "target_distance": {
+    "settings": {
+      "graph_model": "graph/correct",
+      "reference": "ridge/state_present_targets_present",
+      "graph": "Undirected union of retained biological relations",
+      "fit_compounds": 51,
+      "fitting_target_nodes": 73,
+      "distance": "Shortest target-to-fitting-target path; shared targets have distance zero",
+      "gain": "Reference error minus graph error; graph score minus reference score for other metrics"
+    },
+    "compounds": 17,
+    "statuses": [
+      {
+        "status": "no_mapped_targets",
+        "len": 1
+      },
+      {
+        "status": "connected",
+        "len": 12
+      },
+      {
+        "status": "disconnected",
+        "len": 1
+      },
+      {
+        "status": "missing_annotation",
+        "len": 3
+      }
+    ],
+    "distance_counts": {
+      "0": 7,
+      "1": 5,
+      "undefined": 5
+    },
+    "associations": [
+      {
+        "predictor": "nearest_training_target_distance",
+        "metric": "rmse",
+        "compounds": 12,
+        "spearman": 0.22034393241350797
+      },
+      {
+        "predictor": "nearest_training_target_distance",
+        "metric": "discrimination",
+        "compounds": 12,
+        "spearman": 0.4651705239840723
+      },
+      {
+        "predictor": "mapped_targets",
+        "metric": "rmse",
+        "compounds": 17,
+        "spearman": -0.16685190513845483
+      },
+      {
+        "predictor": "mapped_targets",
+        "metric": "discrimination",
+        "compounds": 17,
+        "spearman": -0.27555844939532687
+      },
+      {
+        "predictor": "target_connected_fraction",
+        "metric": "rmse",
+        "compounds": 13,
+        "spearman": -0.23586408826243166
+      },
+      {
+        "predictor": "target_connected_fraction",
+        "metric": "discrimination",
+        "compounds": 13,
+        "spearman": 0.07862136275414389
+      }
+    ],
+    "interpretation": "Exploratory association on inspected compounds; fixed seeds/control assignments averaged as scores, not prediction ensembles. Undirected union of retained biological relations; disconnected and missing annotations remain explicit. No causal attribution or uncertainty calibration."
+  },
+  "limitations": "Previously inspected panels; conditional partition intervals, not biological replication. No fitting or cell-level DE inference.",
+  "original_results": {
+    "repeated": "mean_response_numerical_results.json",
+    "fresh_and_extensions": "mean_response_extension_numerical_results.json"
+  }
+}

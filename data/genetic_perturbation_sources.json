@@ -1,0 +1,26 @@
+{
+  "adapert": {
+    "repository": "https://github.com/qkrdmsghk/AdaPert",
+    "revision": "2c52f27d5c4a03f679b203963bdbe1a8fe9d016d",
+    "release": "https://github.com/qkrdmsghk/AdaPert/releases/tag/v1.0"
+  },
+  "k562": {
+    "expression_and_split": "https://zenodo.org/records/15420279",
+    "genept": "https://zenodo.org/records/10833191",
+    "gene_sets_and_graph": "https://github.com/valence-labs/TxPert/tree/08d82eea86746b044cf7531f4ec8c5f60e1cb73f/data",
+    "source_sha256": {
+      "expression": "d9a6e4ff52b97c97dfcaaf48869b0aa1476eb251fa427ee0240bd2dcee26da40",
+      "split": "d05a0fe13bf24a4892a54ed8840d67c0a8322456e8a7ba50625b3ab0dd6f464c",
+      "genept": "cd64611edab310b517cbb461295605a37821f6cd4f8ddae90ba18a2f861a6618",
+      "master_genes": "c62e4648a2a2e88d49b7d602a8a4147586dc7916b4f27df243e2903e2eb9533b",
+      "gears_genes": "7e2be69a204b72349b793cc6723a5f88419f1ca6472ea5e28c5f7d623ee8e23d",
+      "string": "55d312f8d6186078eb00a7caf108ef731cd27aa08a5b48de59cd0333f0206404",
+      "checkpoint": "2e0e6012fb20b35672a70789213286524e8312b93f273d9cc6eda538385341c9"
+    },
+    "checkpoint_sha256": {
+      "adapert-k562-seed1.ckpt": "2e0e6012fb20b35672a70789213286524e8312b93f273d9cc6eda538385341c9",
+      "adapert-k562-seed2.ckpt": "530db317e91fb4c3df00163b4839eb12a1f11de221cd5655b59951c340e94dfa",
+      "adapert-k562-seed3.ckpt": "1008439b5b3ec85e7fcbf09cfe6e0db924bac617492b7e848d575bebd470e79f"
+    }
+  }
+}

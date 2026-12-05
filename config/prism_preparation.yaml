@@ -1,0 +1,3 @@
+max_nodes: 2000
+allowed_source_licenses: [CC0 1.0, CC BY 2.5, CC BY 3.0, CC BY 4.0]
+required_curated_source_any: [SIGNOR, SPIKE, SPIKE_LC]

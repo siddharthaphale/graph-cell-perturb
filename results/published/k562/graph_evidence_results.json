@@ -1,0 +1,3511 @@
+{
+  "description": "Saved K562 scores and qualified synthetic follow-up summaries; copied without recomputing estimates or selecting results.",
+  "k562": {
+    "summary": {
+      "test_perturbations": 272,
+      "strongest_nongraph_reference": "genept_retrieval",
+      "bootstrap": {
+        "draws": 10000,
+        "seed": 8151673514764692775,
+        "pointwise_level": 0.95,
+        "bonferroni_level": 0.9833333333333333
+      },
+      "methods": {
+        "training_mean": {
+          "rmse": {
+            "mean": 0.04438705076955488,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.04258420323996687,
+              0.046286959339824615
+            ]
+          },
+          "mae": {
+            "mean": 0.02636155241056966,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.025383806528225056,
+              0.027400041261016014
+            ]
+          },
+          "pearson": {
+            "mean": 0.38939691759340367,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.36791229153897015,
+              0.4111212055257609
+            ]
+          },
+          "discrimination": {
+            "mean": 0.5,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.4660553912524419,
+              0.534106047861949
+            ]
+          },
+          "rmse_target_excluded": {
+            "mean": 0.04404064486866528,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.04226697304655882,
+              0.04591419967741492
+            ]
+          },
+          "mae_target_excluded": {
+            "mean": 0.02632673047089306,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.025348380197631595,
+              0.027363438555548306
+            ]
+          },
+          "pearson_target_excluded": {
+            "mean": 0.3911504988249351,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.3695035098630072,
+              0.41311699006998936
+            ]
+          },
+          "discrimination_target_excluded": {
+            "mean": 0.5009632081614934,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.4669110863902757,
+              0.5349471592142391
+            ]
+          },
+          "top_gene_overlap": {
+            "mean": 0.26169117647058826,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.2473511029411765,
+              0.2766911764705883
+            ]
+          },
+          "top_gene_direction": {
+            "mean": 0.8108088235294117,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.7930882352941178,
+              0.8280882352941176
+            ]
+          },
+          "pearson_delta_ce": {
+            "mean": 0.39163155192473686,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.3704147220773721,
+              0.41312302234612236
+            ]
+          },
+          "mae_ce": {
+            "mean": 0.02636155241056966,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.025383806528225056,
+              0.027400041261016014
+            ]
+          },
+          "discrimination_l1_ce": {
+            "mean": 0.5033520761245674,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.46945251676038063,
+              0.5371975697448097
+            ]
+          }
+        },
+        "ridge": {
+          "rmse": {
+            "mean": 0.039449656867806125,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.038017442200562045,
+              0.04095927802219474
+            ]
+          },
+          "mae": {
+            "mean": 0.02401298203850822,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.02320073219344515,
+              0.02488517812321198
+            ]
+          },
+          "pearson": {
+            "mean": 0.522929930495454,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.4926151283931157,
+              0.5530572680558649
+            ]
+          },
+          "discrimination": {
+            "mean": 0.6796993705231169,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.6455665291947037,
+              0.7128968146299111
+            ]
+          },
+          "rmse_target_excluded": {
+            "mean": 0.038969974165085734,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.03752612260524048,
+              0.04048107531204638
+            ]
+          },
+          "mae_target_excluded": {
+            "mean": 0.023978362428014665,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.023167341158792928,
+              0.024849805476236594
+            ]
+          },
+          "pearson_target_excluded": {
+            "mean": 0.5259718563023403,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.4951739518194869,
+              0.5564208110161856
+            ]
+          },
+          "discrimination_target_excluded": {
+            "mean": 0.6809474712394182,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.646895688626004,
+              0.7141849359670067
+            ]
+          },
+          "top_gene_overlap": {
+            "mean": 0.39897058823529413,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.37625000000000003,
+              0.4219117647058824
+            ]
+          },
+          "top_gene_direction": {
+            "mean": 0.8620588235294118,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.8434558823529411,
+              0.8797058823529411
+            ]
+          },
+          "pearson_delta_ce": {
+            "mean": 0.5241214107708201,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.4937630115927412,
+              0.5540381255196192
+            ]
+          },
+          "mae_ce": {
+            "mean": 0.024012982038508223,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.02320073219344515,
+              0.02488517812321198
+            ]
+          },
+          "discrimination_l1_ce": {
+            "mean": 0.6101995025951558,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.574110280601211,
+              0.6443960856401384
+            ]
+          }
+        },
+        "mlp": {
+          "rmse": {
+            "mean": 0.03988186041003467,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.038354246861431955,
+              0.04150109406053516
+            ]
+          },
+          "mae": {
+            "mean": 0.024782137831393523,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.02392796449446452,
+              0.025685205141150882
+            ]
+          },
+          "pearson": {
+            "mean": 0.5008898355625976,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.4689811770113168,
+              0.5325928950324246
+            ]
+          },
+          "discrimination": {
+            "mean": 0.716378156428623,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.6834977118153535,
+              0.7475085467766442
+            ]
+          },
+          "rmse_target_excluded": {
+            "mean": 0.03942869831931372,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.037907407221271124,
+              0.04105214547891569
+            ]
+          },
+          "mae_target_excluded": {
+            "mean": 0.02474832036840344,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.023893464248172028,
+              0.025648895498788807
+            ]
+          },
+          "pearson_target_excluded": {
+            "mean": 0.5037102127048433,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.4715919664002236,
+              0.5356980354965725
+            ]
+          },
+          "discrimination_target_excluded": {
+            "mean": 0.7173051877577601,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.6844455448230953,
+              0.7483728339121626
+            ]
+          },
+          "top_gene_overlap": {
+            "mean": 0.4030392156862745,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.37943627450980394,
+              0.4268878676470589
+            ]
+          },
+          "top_gene_direction": {
+            "mean": 0.850171568627451,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.8296066176470588,
+              0.8697800245098039
+            ]
+          },
+          "pearson_delta_ce": {
+            "mean": 0.5022447877528959,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.47034744118361765,
+              0.5337085469779896
+            ]
+          },
+          "mae_ce": {
+            "mean": 0.024782137831393523,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.02392796449446452,
+              0.02568520514115088
+            ]
+          },
+          "discrimination_l1_ce": {
+            "mean": 0.6512308967704729,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.6164257361952133,
+              0.684144544766436
+            ]
+          }
+        },
+        "genept_retrieval": {
+          "rmse": {
+            "mean": 0.03943338626589679,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.037958706754166724,
+              0.040961216210404355
+            ]
+          },
+          "mae": {
+            "mean": 0.024005925143718194,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.023162771583848486,
+              0.024896794869221146
+            ]
+          },
+          "pearson": {
+            "mean": 0.5264837110787876,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.4965388961674728,
+              0.5569310921236842
+            ]
+          },
+          "discrimination": {
+            "mean": 0.6841626872151074,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.6497310478619492,
+              0.7168588560885609
+            ]
+          },
+          "rmse_target_excluded": {
+            "mean": 0.03891996601299136,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.037432387639823504,
+              0.040485609653797335
+            ]
+          },
+          "mae_target_excluded": {
+            "mean": 0.02397129007937604,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.023127745087500696,
+              0.024858479539884546
+            ]
+          },
+          "pearson_target_excluded": {
+            "mean": 0.5295533539330991,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.499240474605407,
+              0.5604333021904815
+            ]
+          },
+          "discrimination_target_excluded": {
+            "mean": 0.6851123290644672,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.6508010907314955,
+              0.7178227425656609
+            ]
+          },
+          "top_gene_overlap": {
+            "mean": 0.4011029411764706,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.3772794117647059,
+              0.4252959558823529
+            ]
+          },
+          "top_gene_direction": {
+            "mean": 0.8702941176470587,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.851764705882353,
+              0.888014705882353
+            ]
+          },
+          "pearson_delta_ce": {
+            "mean": 0.528055309600888,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.49831643500683903,
+              0.5582068131072561
+            ]
+          },
+          "mae_ce": {
+            "mean": 0.024005925143718194,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.023162771583848486,
+              0.024896794869221146
+            ]
+          },
+          "discrimination_l1_ce": {
+            "mean": 0.6182688148788927,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.5826925416306229,
+              0.6523032006920415
+            ]
+          }
+        },
+        "graph_retrieval": {
+          "rmse": {
+            "mean": 0.03880531744061188,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.03716914792437334,
+              0.04052344025819976
+            ]
+          },
+          "mae": {
+            "mean": 0.024008452122832875,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.0231184103884238,
+              0.024946809218843975
+            ]
+          },
+          "pearson": {
+            "mean": 0.5851293391846286,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.5551390786627276,
+              0.6156746540527583
+            ]
+          },
+          "discrimination": {
+            "mean": 0.7456045148686781,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.7123399175168222,
+              0.7782314955502496
+            ]
+          },
+          "rmse_target_excluded": {
+            "mean": 0.03836198433501017,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.03673436072176178,
+              0.04006871749482679
+            ]
+          },
+          "mae_target_excluded": {
+            "mean": 0.023973240715115737,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.023084247637352576,
+              0.024908295083170166
+            ]
+          },
+          "pearson_target_excluded": {
+            "mean": 0.5883612527321844,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.5581951157657711,
+              0.619174664415964
+            ]
+          },
+          "discrimination_target_excluded": {
+            "mean": 0.7466084219665726,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.7133438246147169,
+              0.7791139841545475
+            ]
+          },
+          "top_gene_overlap": {
+            "mean": 0.45948529411764705,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.43492647058823536,
+              0.4847058823529411
+            ]
+          },
+          "top_gene_direction": {
+            "mean": 0.899264705882353,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.8819834558823529,
+              0.9158088235294117
+            ]
+          },
+          "pearson_delta_ce": {
+            "mean": 0.5863016801501706,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.5565181468891639,
+              0.6167335529692823
+            ]
+          },
+          "mae_ce": {
+            "mean": 0.024008452122832875,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.0231184103884238,
+              0.024946809218843975
+            ]
+          },
+          "discrimination_l1_ce": {
+            "mean": 0.6639138192041522,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.6286061851211073,
+              0.6998269896193772
+            ]
+          }
+        },
+        "rewired_retrieval": {
+          "rmse": {
+            "mean": 0.04438705076955488,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.04258420323996687,
+              0.046286959339824615
+            ]
+          },
+          "mae": {
+            "mean": 0.02636155241056966,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.025383806528225056,
+              0.027400041261016014
+            ]
+          },
+          "pearson": {
+            "mean": 0.38939691759340367,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.36791229153897015,
+              0.4111212055257609
+            ]
+          },
+          "discrimination": {
+            "mean": 0.5,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.4660553912524419,
+              0.534106047861949
+            ]
+          },
+          "rmse_target_excluded": {
+            "mean": 0.04404064486866528,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.04226697304655882,
+              0.04591419967741492
+            ]
+          },
+          "mae_target_excluded": {
+            "mean": 0.02632673047089306,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.025348380197631595,
+              0.027363438555548306
+            ]
+          },
+          "pearson_target_excluded": {
+            "mean": 0.3911504988249351,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.3695035098630072,
+              0.41311699006998936
+            ]
+          },
+          "discrimination_target_excluded": {
+            "mean": 0.5009632081614934,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.4669110863902757,
+              0.5349471592142391
+            ]
+          },
+          "top_gene_overlap": {
+            "mean": 0.26169117647058826,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.2473511029411765,
+              0.2766911764705883
+            ]
+          },
+          "top_gene_direction": {
+            "mean": 0.8108088235294117,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.7930882352941178,
+              0.8280882352941177
+            ]
+          },
+          "pearson_delta_ce": {
+            "mean": 0.3916315519247369,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.3704147220773721,
+              0.41312302234612236
+            ]
+          },
+          "mae_ce": {
+            "mean": 0.02636155241056966,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.025383806528225056,
+              0.027400041261016014
+            ]
+          },
+          "discrimination_l1_ce": {
+            "mean": 0.5033520761245674,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.46945251676038063,
+              0.5371975697448097
+            ]
+          }
+        },
+        "adapert": {
+          "rmse": {
+            "mean": 0.036032143418654676,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.03452973533345638,
+              0.037560971594873885
+            ]
+          },
+          "mae": {
+            "mean": 0.02224883072494291,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.021387501173151673,
+              0.023127303355155306
+            ]
+          },
+          "pearson": {
+            "mean": 0.6252331080130171,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.5955528733815609,
+              0.6541770890458227
+            ]
+          },
+          "discrimination": {
+            "mean": 0.800778706316475,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.7728404692135156,
+              0.8282870043773967
+            ]
+          },
+          "rmse_target_excluded": {
+            "mean": 0.035552384240661705,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.03405796504741132,
+              0.037075197215418874
+            ]
+          },
+          "mae_target_excluded": {
+            "mean": 0.022213998641838966,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.02135614669955027,
+              0.02308962256798487
+            ]
+          },
+          "pearson_target_excluded": {
+            "mean": 0.6285973227772671,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.5986950438739165,
+              0.6577844206417915
+            ]
+          },
+          "discrimination_target_excluded": {
+            "mean": 0.801588162940453,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.7736893811952826,
+              0.8290333776499529
+            ]
+          },
+          "top_gene_overlap": {
+            "mean": 0.4902696078431372,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.46605392156862746,
+              0.5147794117647059
+            ]
+          },
+          "top_gene_direction": {
+            "mean": 0.910343137254902,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.8940189950980392,
+              0.9261525735294117
+            ]
+          },
+          "pearson_delta_ce": {
+            "mean": 0.6262153298495283,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.5966965938160178,
+              0.6550248352780539
+            ]
+          },
+          "mae_ce": {
+            "mean": 0.02224883072494291,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.021387501173151677,
+              0.023127303355155306
+            ]
+          },
+          "discrimination_l1_ce": {
+            "mean": 0.7270445862168397,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.6942851382280855,
+              0.7586920820717993
+            ]
+          }
+        },
+        "strongest_nongraph_reference": {
+          "rmse": {
+            "mean": 0.03943338626589679,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.037958706754166724,
+              0.040961216210404355
+            ]
+          },
+          "mae": {
+            "mean": 0.024005925143718194,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.023162771583848486,
+              0.024896794869221146
+            ]
+          },
+          "pearson": {
+            "mean": 0.5264837110787876,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.4965388961674728,
+              0.5569310921236842
+            ]
+          },
+          "discrimination": {
+            "mean": 0.6841626872151074,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.6497310478619492,
+              0.7168588560885609
+            ]
+          },
+          "rmse_target_excluded": {
+            "mean": 0.03891996601299136,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.037432387639823504,
+              0.040485609653797335
+            ]
+          },
+          "mae_target_excluded": {
+            "mean": 0.02397129007937604,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.023127745087500696,
+              0.024858479539884546
+            ]
+          },
+          "pearson_target_excluded": {
+            "mean": 0.5295533539330991,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.499240474605407,
+              0.5604333021904815
+            ]
+          },
+          "discrimination_target_excluded": {
+            "mean": 0.6851123290644672,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.6508010907314955,
+              0.7178227425656609
+            ]
+          },
+          "top_gene_overlap": {
+            "mean": 0.4011029411764706,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.3772794117647059,
+              0.4252959558823529
+            ]
+          },
+          "top_gene_direction": {
+            "mean": 0.8702941176470587,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.851764705882353,
+              0.888014705882353
+            ]
+          },
+          "pearson_delta_ce": {
+            "mean": 0.528055309600888,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.49831643500683903,
+              0.5582068131072561
+            ]
+          },
+          "mae_ce": {
+            "mean": 0.024005925143718194,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.023162771583848486,
+              0.024896794869221146
+            ]
+          },
+          "discrimination_l1_ce": {
+            "mean": 0.6182688148788927,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.5826925416306229,
+              0.6523032006920415
+            ]
+          }
+        }
+      },
+      "units": {
+        "training_mean/mean": {
+          "rmse": {
+            "mean": 0.04438705076955488,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.04258420323996687,
+              0.046286959339824615
+            ]
+          },
+          "mae": {
+            "mean": 0.02636155241056966,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.025383806528225056,
+              0.027400041261016014
+            ]
+          },
+          "pearson": {
+            "mean": 0.38939691759340367,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.36791229153897015,
+              0.4111212055257609
+            ]
+          },
+          "discrimination": {
+            "mean": 0.5,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.4660553912524419,
+              0.534106047861949
+            ]
+          },
+          "rmse_target_excluded": {
+            "mean": 0.04404064486866528,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.04226697304655882,
+              0.04591419967741492
+            ]
+          },
+          "mae_target_excluded": {
+            "mean": 0.02632673047089306,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.025348380197631595,
+              0.027363438555548306
+            ]
+          },
+          "pearson_target_excluded": {
+            "mean": 0.3911504988249351,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.3695035098630072,
+              0.41311699006998936
+            ]
+          },
+          "discrimination_target_excluded": {
+            "mean": 0.5009632081614934,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.4669110863902757,
+              0.5349471592142391
+            ]
+          },
+          "top_gene_overlap": {
+            "mean": 0.26169117647058826,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.2473511029411765,
+              0.2766911764705883
+            ]
+          },
+          "top_gene_direction": {
+            "mean": 0.8108088235294117,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.7930882352941178,
+              0.8280882352941176
+            ]
+          },
+          "pearson_delta_ce": {
+            "mean": 0.39163155192473686,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.3704147220773721,
+              0.41312302234612236
+            ]
+          },
+          "mae_ce": {
+            "mean": 0.02636155241056966,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.025383806528225056,
+              0.027400041261016014
+            ]
+          },
+          "discrimination_l1_ce": {
+            "mean": 0.5033520761245674,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.46945251676038063,
+              0.5371975697448097
+            ]
+          }
+        },
+        "ridge/lambda10": {
+          "rmse": {
+            "mean": 0.039449656867806125,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.038017442200562045,
+              0.04095927802219474
+            ]
+          },
+          "mae": {
+            "mean": 0.02401298203850822,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.02320073219344515,
+              0.02488517812321198
+            ]
+          },
+          "pearson": {
+            "mean": 0.522929930495454,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.4926151283931157,
+              0.5530572680558649
+            ]
+          },
+          "discrimination": {
+            "mean": 0.6796993705231169,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.6455665291947037,
+              0.7128968146299111
+            ]
+          },
+          "rmse_target_excluded": {
+            "mean": 0.038969974165085734,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.03752612260524048,
+              0.04048107531204638
+            ]
+          },
+          "mae_target_excluded": {
+            "mean": 0.023978362428014665,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.023167341158792928,
+              0.024849805476236594
+            ]
+          },
+          "pearson_target_excluded": {
+            "mean": 0.5259718563023403,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.4951739518194869,
+              0.5564208110161856
+            ]
+          },
+          "discrimination_target_excluded": {
+            "mean": 0.6809474712394182,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.646895688626004,
+              0.7141849359670067
+            ]
+          },
+          "top_gene_overlap": {
+            "mean": 0.39897058823529413,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.37625000000000003,
+              0.4219117647058824
+            ]
+          },
+          "top_gene_direction": {
+            "mean": 0.8620588235294118,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.8434558823529411,
+              0.8797058823529411
+            ]
+          },
+          "pearson_delta_ce": {
+            "mean": 0.5241214107708201,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.4937630115927412,
+              0.5540381255196192
+            ]
+          },
+          "mae_ce": {
+            "mean": 0.024012982038508223,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.02320073219344515,
+              0.02488517812321198
+            ]
+          },
+          "discrimination_l1_ce": {
+            "mean": 0.6101995025951558,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.574110280601211,
+              0.6443960856401384
+            ]
+          }
+        },
+        "mlp/width128_lr0.0003_seed1": {
+          "rmse": {
+            "mean": 0.04009801311002791,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.03859940860759183,
+              0.041710629580775316
+            ]
+          },
+          "mae": {
+            "mean": 0.024967594328141583,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.024113501975230756,
+              0.025874560913629732
+            ]
+          },
+          "pearson": {
+            "mean": 0.49755808866329376,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.46561955091090174,
+              0.5291112591383224
+            ]
+          },
+          "discrimination": {
+            "mean": 0.7091789667896679,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.6759004639678751,
+              0.7413460494899067
+            ]
+          },
+          "rmse_target_excluded": {
+            "mean": 0.039632247379944155,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.038117022422571346,
+              0.04126801729922892
+            ]
+          },
+          "mae_target_excluded": {
+            "mean": 0.024933563353926432,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.02407978698572395,
+              0.025840426073504487
+            ]
+          },
+          "pearson_target_excluded": {
+            "mean": 0.5004474592622181,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.4681666656379646,
+              0.532486044780413
+            ]
+          },
+          "discrimination_target_excluded": {
+            "mean": 0.710060777078359,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.676836539505101,
+              0.742213275993054
+            ]
+          },
+          "top_gene_overlap": {
+            "mean": 0.3956617647058824,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.37190992647058824,
+              0.41985294117647065
+            ]
+          },
+          "top_gene_direction": {
+            "mean": 0.8478676470588236,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.8265422794117647,
+              0.8683088235294117
+            ]
+          },
+          "pearson_delta_ce": {
+            "mean": 0.4988681176943498,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.46700001389780654,
+              0.5303897597558389
+            ]
+          },
+          "mae_ce": {
+            "mean": 0.024967594328141586,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.024113501975230756,
+              0.025874560913629732
+            ]
+          },
+          "discrimination_l1_ce": {
+            "mean": 0.6491673875432525,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.6138472507569203,
+              0.6826881487889274
+            ]
+          }
+        },
+        "mlp/width128_lr0.0003_seed2": {
+          "rmse": {
+            "mean": 0.0397144406025672,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.038149645938203136,
+              0.0413746714366357
+            ]
+          },
+          "mae": {
+            "mean": 0.02466567474481465,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.023783381310427898,
+              0.025590855251097732
+            ]
+          },
+          "pearson": {
+            "mean": 0.5022168731864362,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.4695082121012036,
+              0.534701048032075
+            ]
+          },
+          "discrimination": {
+            "mean": 0.7215107445192099,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.6883672265031474,
+              0.7526864689602778
+            ]
+          },
+          "rmse_target_excluded": {
+            "mean": 0.03926077492958349,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.03769124882846721,
+              0.04092658027090709
+            ]
+          },
+          "mae_target_excluded": {
+            "mean": 0.02463185088404216,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.023747808398972073,
+              0.025557770007798693
+            ]
+          },
+          "pearson_target_excluded": {
+            "mean": 0.5049765373885977,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.472138982468661,
+              0.537766467164877
+            ]
+          },
+          "discrimination_target_excluded": {
+            "mean": 0.7225824831777731,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.6894535489472542,
+              0.7536768097460386
+            ]
+          },
+          "top_gene_overlap": {
+            "mean": 0.40698529411764706,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.3824264705882353,
+              0.4320606617647059
+            ]
+          },
+          "top_gene_direction": {
+            "mean": 0.8486764705882354,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.8274264705882353,
+              0.8688235294117647
+            ]
+          },
+          "pearson_delta_ce": {
+            "mean": 0.5035846658614553,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.47106195350099966,
+              0.5357104588222362
+            ]
+          },
+          "mae_ce": {
+            "mean": 0.02466567474481465,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.0237833813104279,
+              0.025590855251097732
+            ]
+          },
+          "discrimination_l1_ce": {
+            "mean": 0.6529114403114188,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.6173480076773357,
+              0.6868512110726643
+            ]
+          }
+        },
+        "mlp/width128_lr0.0003_seed3": {
+          "rmse": {
+            "mean": 0.039833127517508886,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.03828921845068842,
+              0.041448441369529125
+            ]
+          },
+          "mae": {
+            "mean": 0.024713144421224333,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.02385595669266135,
+              0.025623336604340085
+            ]
+          },
+          "pearson": {
+            "mean": 0.502894544838063,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.47069791295129854,
+              0.5348295398381201
+            ]
+          },
+          "discrimination": {
+            "mean": 0.7184447579769916,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.6850712909702628,
+              0.7499738848491426
+            ]
+          },
+          "rmse_target_excluded": {
+            "mean": 0.039393072648413505,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.03783691111082739,
+              0.04099991756750126
+            ]
+          },
+          "mae_target_excluded": {
+            "mean": 0.02467954686724174,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.023821982256519658,
+              0.025590221460765845
+            ]
+          },
+          "pearson_target_excluded": {
+            "mean": 0.5057066414637139,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.4732986908456854,
+              0.5377984126399943
+            ]
+          },
+          "discrimination_target_excluded": {
+            "mean": 0.7192723030171478,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.6859120631647493,
+              0.7507346158020404
+            ]
+          },
+          "top_gene_overlap": {
+            "mean": 0.40647058823529414,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.38279411764705884,
+              0.43051654411764706
+            ]
+          },
+          "top_gene_direction": {
+            "mean": 0.8539705882352941,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.833235294117647,
+              0.8736029411764706
+            ]
+          },
+          "pearson_delta_ce": {
+            "mean": 0.504281579702883,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.47210858862334953,
+              0.5360066164503218
+            ]
+          },
+          "mae_ce": {
+            "mean": 0.024713144421224333,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.02385595669266135,
+              0.02562333660434009
+            ]
+          },
+          "discrimination_l1_ce": {
+            "mean": 0.6516138624567475,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.6166596831747405,
+              0.6854188067690311
+            ]
+          }
+        },
+        "genept_retrieval/k20_shrink1": {
+          "rmse": {
+            "mean": 0.03943338626589679,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.037958706754166724,
+              0.040961216210404355
+            ]
+          },
+          "mae": {
+            "mean": 0.024005925143718194,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.023162771583848486,
+              0.024896794869221146
+            ]
+          },
+          "pearson": {
+            "mean": 0.5264837110787876,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.4965388961674728,
+              0.5569310921236842
+            ]
+          },
+          "discrimination": {
+            "mean": 0.6841626872151074,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.6497310478619492,
+              0.7168588560885609
+            ]
+          },
+          "rmse_target_excluded": {
+            "mean": 0.03891996601299136,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.037432387639823504,
+              0.040485609653797335
+            ]
+          },
+          "mae_target_excluded": {
+            "mean": 0.02397129007937604,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.023127745087500696,
+              0.024858479539884546
+            ]
+          },
+          "pearson_target_excluded": {
+            "mean": 0.5295533539330991,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.499240474605407,
+              0.5604333021904815
+            ]
+          },
+          "discrimination_target_excluded": {
+            "mean": 0.6851123290644672,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.6508010907314955,
+              0.7178227425656609
+            ]
+          },
+          "top_gene_overlap": {
+            "mean": 0.4011029411764706,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.3772794117647059,
+              0.4252959558823529
+            ]
+          },
+          "top_gene_direction": {
+            "mean": 0.8702941176470587,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.851764705882353,
+              0.888014705882353
+            ]
+          },
+          "pearson_delta_ce": {
+            "mean": 0.528055309600888,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.49831643500683903,
+              0.5582068131072561
+            ]
+          },
+          "mae_ce": {
+            "mean": 0.024005925143718194,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.023162771583848486,
+              0.024896794869221146
+            ]
+          },
+          "discrimination_l1_ce": {
+            "mean": 0.6182688148788927,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.5826925416306229,
+              0.6523032006920415
+            ]
+          }
+        },
+        "graph_retrieval/hops1_shrink0.75": {
+          "rmse": {
+            "mean": 0.03880531744061188,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.03716914792437334,
+              0.04052344025819976
+            ]
+          },
+          "mae": {
+            "mean": 0.024008452122832875,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.0231184103884238,
+              0.024946809218843975
+            ]
+          },
+          "pearson": {
+            "mean": 0.5851293391846286,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.5551390786627276,
+              0.6156746540527583
+            ]
+          },
+          "discrimination": {
+            "mean": 0.7456045148686781,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.7123399175168222,
+              0.7782314955502496
+            ]
+          },
+          "rmse_target_excluded": {
+            "mean": 0.03836198433501017,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.03673436072176178,
+              0.04006871749482679
+            ]
+          },
+          "mae_target_excluded": {
+            "mean": 0.023973240715115737,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.023084247637352576,
+              0.024908295083170166
+            ]
+          },
+          "pearson_target_excluded": {
+            "mean": 0.5883612527321844,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.5581951157657711,
+              0.619174664415964
+            ]
+          },
+          "discrimination_target_excluded": {
+            "mean": 0.7466084219665726,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.7133438246147169,
+              0.7791139841545475
+            ]
+          },
+          "top_gene_overlap": {
+            "mean": 0.45948529411764705,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.43492647058823536,
+              0.4847058823529411
+            ]
+          },
+          "top_gene_direction": {
+            "mean": 0.899264705882353,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.8819834558823529,
+              0.9158088235294117
+            ]
+          },
+          "pearson_delta_ce": {
+            "mean": 0.5863016801501706,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.5565181468891639,
+              0.6167335529692823
+            ]
+          },
+          "mae_ce": {
+            "mean": 0.024008452122832875,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.0231184103884238,
+              0.024946809218843975
+            ]
+          },
+          "discrimination_l1_ce": {
+            "mean": 0.6639138192041522,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.6286061851211073,
+              0.6998269896193772
+            ]
+          }
+        },
+        "rewired_retrieval/rewire1_hops1_shrink0": {
+          "rmse": {
+            "mean": 0.04438705076955488,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.04258420323996687,
+              0.046286959339824615
+            ]
+          },
+          "mae": {
+            "mean": 0.02636155241056966,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.025383806528225056,
+              0.027400041261016014
+            ]
+          },
+          "pearson": {
+            "mean": 0.38939691759340367,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.36791229153897015,
+              0.4111212055257609
+            ]
+          },
+          "discrimination": {
+            "mean": 0.5,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.4660553912524419,
+              0.534106047861949
+            ]
+          },
+          "rmse_target_excluded": {
+            "mean": 0.04404064486866528,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.04226697304655882,
+              0.04591419967741492
+            ]
+          },
+          "mae_target_excluded": {
+            "mean": 0.02632673047089306,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.025348380197631595,
+              0.027363438555548306
+            ]
+          },
+          "pearson_target_excluded": {
+            "mean": 0.3911504988249351,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.3695035098630072,
+              0.41311699006998936
+            ]
+          },
+          "discrimination_target_excluded": {
+            "mean": 0.5009632081614934,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.4669110863902757,
+              0.5349471592142391
+            ]
+          },
+          "top_gene_overlap": {
+            "mean": 0.26169117647058826,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.2473511029411765,
+              0.2766911764705883
+            ]
+          },
+          "top_gene_direction": {
+            "mean": 0.8108088235294117,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.7930882352941178,
+              0.8280882352941176
+            ]
+          },
+          "pearson_delta_ce": {
+            "mean": 0.39163155192473686,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.3704147220773721,
+              0.41312302234612236
+            ]
+          },
+          "mae_ce": {
+            "mean": 0.02636155241056966,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.025383806528225056,
+              0.027400041261016014
+            ]
+          },
+          "discrimination_l1_ce": {
+            "mean": 0.5033520761245674,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.46945251676038063,
+              0.5371975697448097
+            ]
+          }
+        },
+        "rewired_retrieval/rewire2_hops1_shrink0": {
+          "rmse": {
+            "mean": 0.04438705076955488,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.04258420323996687,
+              0.046286959339824615
+            ]
+          },
+          "mae": {
+            "mean": 0.02636155241056966,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.025383806528225056,
+              0.027400041261016014
+            ]
+          },
+          "pearson": {
+            "mean": 0.38939691759340367,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.36791229153897015,
+              0.4111212055257609
+            ]
+          },
+          "discrimination": {
+            "mean": 0.5,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.4660553912524419,
+              0.534106047861949
+            ]
+          },
+          "rmse_target_excluded": {
+            "mean": 0.04404064486866528,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.04226697304655882,
+              0.04591419967741492
+            ]
+          },
+          "mae_target_excluded": {
+            "mean": 0.02632673047089306,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.025348380197631595,
+              0.027363438555548306
+            ]
+          },
+          "pearson_target_excluded": {
+            "mean": 0.3911504988249351,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.3695035098630072,
+              0.41311699006998936
+            ]
+          },
+          "discrimination_target_excluded": {
+            "mean": 0.5009632081614934,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.4669110863902757,
+              0.5349471592142391
+            ]
+          },
+          "top_gene_overlap": {
+            "mean": 0.26169117647058826,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.2473511029411765,
+              0.2766911764705883
+            ]
+          },
+          "top_gene_direction": {
+            "mean": 0.8108088235294117,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.7930882352941178,
+              0.8280882352941176
+            ]
+          },
+          "pearson_delta_ce": {
+            "mean": 0.39163155192473686,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.3704147220773721,
+              0.41312302234612236
+            ]
+          },
+          "mae_ce": {
+            "mean": 0.02636155241056966,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.025383806528225056,
+              0.027400041261016014
+            ]
+          },
+          "discrimination_l1_ce": {
+            "mean": 0.5033520761245674,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.46945251676038063,
+              0.5371975697448097
+            ]
+          }
+        },
+        "rewired_retrieval/rewire3_hops1_shrink0": {
+          "rmse": {
+            "mean": 0.04438705076955488,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.04258420323996687,
+              0.046286959339824615
+            ]
+          },
+          "mae": {
+            "mean": 0.02636155241056966,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.025383806528225056,
+              0.027400041261016014
+            ]
+          },
+          "pearson": {
+            "mean": 0.38939691759340367,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.36791229153897015,
+              0.4111212055257609
+            ]
+          },
+          "discrimination": {
+            "mean": 0.5,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.4660553912524419,
+              0.534106047861949
+            ]
+          },
+          "rmse_target_excluded": {
+            "mean": 0.04404064486866528,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.04226697304655882,
+              0.04591419967741492
+            ]
+          },
+          "mae_target_excluded": {
+            "mean": 0.02632673047089306,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.025348380197631595,
+              0.027363438555548306
+            ]
+          },
+          "pearson_target_excluded": {
+            "mean": 0.3911504988249351,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.3695035098630072,
+              0.41311699006998936
+            ]
+          },
+          "discrimination_target_excluded": {
+            "mean": 0.5009632081614934,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.4669110863902757,
+              0.5349471592142391
+            ]
+          },
+          "top_gene_overlap": {
+            "mean": 0.26169117647058826,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.2473511029411765,
+              0.2766911764705883
+            ]
+          },
+          "top_gene_direction": {
+            "mean": 0.8108088235294117,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.7930882352941178,
+              0.8280882352941176
+            ]
+          },
+          "pearson_delta_ce": {
+            "mean": 0.39163155192473686,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.3704147220773721,
+              0.41312302234612236
+            ]
+          },
+          "mae_ce": {
+            "mean": 0.02636155241056966,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.025383806528225056,
+              0.027400041261016014
+            ]
+          },
+          "discrimination_l1_ce": {
+            "mean": 0.5033520761245674,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.46945251676038063,
+              0.5371975697448097
+            ]
+          }
+        },
+        "rewired_retrieval/rewire4_hops1_shrink0": {
+          "rmse": {
+            "mean": 0.04438705076955488,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.04258420323996687,
+              0.046286959339824615
+            ]
+          },
+          "mae": {
+            "mean": 0.02636155241056966,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.025383806528225056,
+              0.027400041261016014
+            ]
+          },
+          "pearson": {
+            "mean": 0.38939691759340367,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.36791229153897015,
+              0.4111212055257609
+            ]
+          },
+          "discrimination": {
+            "mean": 0.5,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.4660553912524419,
+              0.534106047861949
+            ]
+          },
+          "rmse_target_excluded": {
+            "mean": 0.04404064486866528,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.04226697304655882,
+              0.04591419967741492
+            ]
+          },
+          "mae_target_excluded": {
+            "mean": 0.02632673047089306,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.025348380197631595,
+              0.027363438555548306
+            ]
+          },
+          "pearson_target_excluded": {
+            "mean": 0.3911504988249351,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.3695035098630072,
+              0.41311699006998936
+            ]
+          },
+          "discrimination_target_excluded": {
+            "mean": 0.5009632081614934,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.4669110863902757,
+              0.5349471592142391
+            ]
+          },
+          "top_gene_overlap": {
+            "mean": 0.26169117647058826,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.2473511029411765,
+              0.2766911764705883
+            ]
+          },
+          "top_gene_direction": {
+            "mean": 0.8108088235294117,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.7930882352941178,
+              0.8280882352941176
+            ]
+          },
+          "pearson_delta_ce": {
+            "mean": 0.39163155192473686,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.3704147220773721,
+              0.41312302234612236
+            ]
+          },
+          "mae_ce": {
+            "mean": 0.02636155241056966,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.025383806528225056,
+              0.027400041261016014
+            ]
+          },
+          "discrimination_l1_ce": {
+            "mean": 0.5033520761245674,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.46945251676038063,
+              0.5371975697448097
+            ]
+          }
+        },
+        "rewired_retrieval/rewire5_hops1_shrink0": {
+          "rmse": {
+            "mean": 0.04438705076955488,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.04258420323996687,
+              0.046286959339824615
+            ]
+          },
+          "mae": {
+            "mean": 0.02636155241056966,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.025383806528225056,
+              0.027400041261016014
+            ]
+          },
+          "pearson": {
+            "mean": 0.38939691759340367,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.36791229153897015,
+              0.4111212055257609
+            ]
+          },
+          "discrimination": {
+            "mean": 0.5,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.4660553912524419,
+              0.534106047861949
+            ]
+          },
+          "rmse_target_excluded": {
+            "mean": 0.04404064486866528,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.04226697304655882,
+              0.04591419967741492
+            ]
+          },
+          "mae_target_excluded": {
+            "mean": 0.02632673047089306,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.025348380197631595,
+              0.027363438555548306
+            ]
+          },
+          "pearson_target_excluded": {
+            "mean": 0.3911504988249351,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.3695035098630072,
+              0.41311699006998936
+            ]
+          },
+          "discrimination_target_excluded": {
+            "mean": 0.5009632081614934,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.4669110863902757,
+              0.5349471592142391
+            ]
+          },
+          "top_gene_overlap": {
+            "mean": 0.26169117647058826,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.2473511029411765,
+              0.2766911764705883
+            ]
+          },
+          "top_gene_direction": {
+            "mean": 0.8108088235294117,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.7930882352941178,
+              0.8280882352941176
+            ]
+          },
+          "pearson_delta_ce": {
+            "mean": 0.39163155192473686,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.3704147220773721,
+              0.41312302234612236
+            ]
+          },
+          "mae_ce": {
+            "mean": 0.02636155241056966,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.025383806528225056,
+              0.027400041261016014
+            ]
+          },
+          "discrimination_l1_ce": {
+            "mean": 0.5033520761245674,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.46945251676038063,
+              0.5371975697448097
+            ]
+          }
+        },
+        "adapert/seed1": {
+          "rmse": {
+            "mean": 0.03595288162072923,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.03443272549545895,
+              0.03749146613442982
+            ]
+          },
+          "mae": {
+            "mean": 0.02219258489360479,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.021331706781200468,
+              0.023068456017459497
+            ]
+          },
+          "pearson": {
+            "mean": 0.6210022966668354,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.5912175386107977,
+              0.6501008679748433
+            ]
+          },
+          "discrimination": {
+            "mean": 0.7986487953114826,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.770023537551552,
+              0.8265831886260039
+            ]
+          },
+          "rmse_target_excluded": {
+            "mean": 0.03546541826298199,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.03394995408288143,
+              0.03701432279611292
+            ]
+          },
+          "mae_target_excluded": {
+            "mean": 0.022157654313482933,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.021295622428799767,
+              0.023031941835993233
+            ]
+          },
+          "pearson_target_excluded": {
+            "mean": 0.6243611502654403,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.5944104910959749,
+              0.6535186606668517
+            ]
+          },
+          "discrimination_target_excluded": {
+            "mean": 0.7995034729759062,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.770945707618841,
+              0.8274093770349468
+            ]
+          },
+          "top_gene_overlap": {
+            "mean": 0.48624999999999996,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.4614705882352941,
+              0.5111764705882353
+            ]
+          },
+          "top_gene_direction": {
+            "mean": 0.9091911764705882,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.8927205882352941,
+              0.9249999999999999
+            ]
+          },
+          "pearson_delta_ce": {
+            "mean": 0.6218869460233702,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.5923889438510977,
+              0.650898734233179
+            ]
+          },
+          "mae_ce": {
+            "mean": 0.02219258489360479,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.021331706781200468,
+              0.023068456017459497
+            ]
+          },
+          "discrimination_l1_ce": {
+            "mean": 0.7232104238754326,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.6894048037413495,
+              0.7560959126297578
+            ]
+          }
+        },
+        "adapert/seed2": {
+          "rmse": {
+            "mean": 0.036418414958795,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.03482216215581618,
+              0.038050329153547405
+            ]
+          },
+          "mae": {
+            "mean": 0.02243710530478801,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.02155343708502522,
+              0.023359891567493588
+            ]
+          },
+          "pearson": {
+            "mean": 0.6230368788837433,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.5923046587778757,
+              0.6527865505250667
+            ]
+          },
+          "discrimination": {
+            "mean": 0.7982825048838724,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.769182426199262,
+              0.8266089646190579
+            ]
+          },
+          "rmse_target_excluded": {
+            "mean": 0.035946720637852224,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.034351280627972915,
+              0.037575468729075016
+            ]
+          },
+          "mae_target_excluded": {
+            "mean": 0.022402386178743787,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.02151932507975514,
+              0.023322782695817584
+            ]
+          },
+          "pearson_target_excluded": {
+            "mean": 0.6263437614680215,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.5953953941246051,
+              0.6562271812179316
+            ]
+          },
+          "discrimination_target_excluded": {
+            "mean": 0.799096483611895,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.7700218417625352,
+              0.8273696955719557
+            ]
+          },
+          "top_gene_overlap": {
+            "mean": 0.4876470588235295,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.46257352941176466,
+              0.5134558823529412
+            ]
+          },
+          "top_gene_direction": {
+            "mean": 0.9089705882352942,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.8919117647058824,
+              0.9253694852941177
+            ]
+          },
+          "pearson_delta_ce": {
+            "mean": 0.6240768468216215,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.5935709944455172,
+              0.6536222234240657
+            ]
+          },
+          "mae_ce": {
+            "mean": 0.02243710530478801,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.02155343708502522,
+              0.023359891567493588
+            ]
+          },
+          "discrimination_l1_ce": {
+            "mean": 0.7232509731833909,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.6887570285467127,
+              0.7568393166089966
+            ]
+          }
+        },
+        "adapert/seed3": {
+          "rmse": {
+            "mean": 0.035725133676439806,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.03416795765552501,
+              0.03730736644336536
+            ]
+          },
+          "mae": {
+            "mean": 0.02211680197643592,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.021247930913653703,
+              0.023014211245124067
+            ]
+          },
+          "pearson": {
+            "mean": 0.6316601484884729,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.6021413410815264,
+              0.6604970995786644
+            ]
+          },
+          "discrimination": {
+            "mean": 0.8054048187540699,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.776575387996527,
+              0.8341250406989363
+            ]
+          },
+          "rmse_target_excluded": {
+            "mean": 0.03524501382115089,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.03368753459917431,
+              0.03681779384281273
+            ]
+          },
+          "mae_target_excluded": {
+            "mean": 0.022081955433290185,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.021213406688564175,
+              0.022978337361482793
+            ]
+          },
+          "pearson_target_excluded": {
+            "mean": 0.6350870565983397,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.6053465114134657,
+              0.6641364055096971
+            ]
+          },
+          "discrimination_target_excluded": {
+            "mean": 0.8061645322335577,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.7773496852615585,
+              0.8348437160842197
+            ]
+          },
+          "top_gene_overlap": {
+            "mean": 0.49691176470588233,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.4716893382352941,
+              0.5222058823529413
+            ]
+          },
+          "top_gene_direction": {
+            "mean": 0.9128676470588236,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.8959558823529412,
+              0.9286029411764706
+            ]
+          },
+          "pearson_delta_ce": {
+            "mean": 0.6326821967035935,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.6033391382565237,
+              0.6614131054940396
+            ]
+          },
+          "mae_ce": {
+            "mean": 0.02211680197643592,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.0212479309136537,
+              0.02301421124512407
+            ]
+          },
+          "discrimination_l1_ce": {
+            "mean": 0.7346723615916955,
+            "defined": 272,
+            "denominator": 272,
+            "interval": [
+              0.7005558634299308,
+              0.7676933526167821
+            ]
+          }
+        }
+      },
+      "primary_contrasts": {
+        "adapert_vs_strongest_nongraph": {
+          "first": "adapert",
+          "second": "strongest_nongraph_reference",
+          "complete": true,
+          "metrics": {
+            "rmse": {
+              "effect": 0.0034012428472421146,
+              "defined": 272,
+              "denominator": 272,
+              "intervals": {
+                "pointwise": [
+                  0.002314470494770099,
+                  0.004511776455699487
+                ],
+                "bonferroni": [
+                  0.0020616877806385403,
+                  0.0047793515568669166
+                ]
+              },
+              "orientation": "second minus first"
+            },
+            "discrimination": {
+              "effect": 0.1166160191013675,
+              "defined": 272,
+              "denominator": 272,
+              "intervals": {
+                "pointwise": [
+                  0.09367979433470805,
+                  0.14079627469068806
+                ]
+              },
+              "orientation": "first minus second"
+            },
+            "rmse_target_excluded": {
+              "effect": 0.0033675817723296587,
+              "defined": 272,
+              "denominator": 272,
+              "intervals": {
+                "pointwise": [
+                  0.002229520265202841,
+                  0.004527421678353093
+                ]
+              },
+              "orientation": "second minus first"
+            },
+            "discrimination_target_excluded": {
+              "effect": 0.11647583387598581,
+              "defined": 272,
+              "denominator": 272,
+              "intervals": {
+                "pointwise": [
+                  0.09368861243759496,
+                  0.1406513412560596
+                ]
+              },
+              "orientation": "first minus second"
+            },
+            "mae": {
+              "effect": 0.00175709441877529,
+              "defined": 272,
+              "denominator": 272,
+              "intervals": {
+                "pointwise": [
+                  0.0012061341770578029,
+                  0.002320945448333555
+                ]
+              },
+              "orientation": "second minus first"
+            },
+            "pearson": {
+              "effect": 0.09874939693422968,
+              "defined": 272,
+              "denominator": 272,
+              "intervals": {
+                "pointwise": [
+                  0.07931518107484341,
+                  0.11900983022145815
+                ]
+              },
+              "orientation": "first minus second"
+            },
+            "top_gene_overlap": {
+              "effect": 0.08916666666666667,
+              "defined": 272,
+              "denominator": 272,
+              "intervals": {
+                "pointwise": [
+                  0.07115134803921569,
+                  0.10806372549019608
+                ]
+              },
+              "orientation": "first minus second"
+            },
+            "top_gene_direction": {
+              "effect": 0.04004901960784313,
+              "defined": 272,
+              "denominator": 272,
+              "intervals": {
+                "pointwise": [
+                  0.02703370098039216,
+                  0.053481004901960776
+                ]
+              },
+              "orientation": "first minus second"
+            },
+            "pearson_delta_ce": {
+              "effect": 0.09816002024864046,
+              "defined": 272,
+              "denominator": 272,
+              "intervals": {
+                "pointwise": [
+                  0.0788242608101295,
+                  0.11828590813154126
+                ]
+              },
+              "orientation": "first minus second"
+            },
+            "mae_ce": {
+              "effect": 0.00175709441877529,
+              "defined": 272,
+              "denominator": 272,
+              "intervals": {
+                "pointwise": [
+                  0.0012061341770578024,
+                  0.0023209454483335548
+                ]
+              },
+              "orientation": "second minus first"
+            },
+            "discrimination_l1_ce": {
+              "effect": 0.10877577133794694,
+              "defined": 272,
+              "denominator": 272,
+              "intervals": {
+                "pointwise": [
+                  0.08570321510957325,
+                  0.13324063310986162
+                ]
+              },
+              "orientation": "first minus second"
+            }
+          }
+        },
+        "graph_vs_rewired_mean": {
+          "first": "graph_retrieval",
+          "second": "rewired_retrieval",
+          "complete": true,
+          "metrics": {
+            "rmse": {
+              "effect": 0.005581733328943005,
+              "defined": 272,
+              "denominator": 272,
+              "intervals": {
+                "pointwise": [
+                  0.004032684891893704,
+                  0.007092300771029477
+                ],
+                "bonferroni": [
+                  0.0036802592582831453,
+                  0.007458852148142573
+                ]
+              },
+              "orientation": "second minus first"
+            },
+            "discrimination": {
+              "effect": 0.2456045148686781,
+              "defined": 272,
+              "denominator": 272,
+              "intervals": {
+                "pointwise": [
+                  0.21640947199913177,
+                  0.2763322118515303
+                ]
+              },
+              "orientation": "first minus second"
+            },
+            "rmse_target_excluded": {
+              "effect": 0.005678660533655124,
+              "defined": 272,
+              "denominator": 272,
+              "intervals": {
+                "pointwise": [
+                  0.004115297825541215,
+                  0.007209726986585962
+                ]
+              },
+              "orientation": "second minus first"
+            },
+            "discrimination_target_excluded": {
+              "effect": 0.24564521380507925,
+              "defined": 272,
+              "denominator": 272,
+              "intervals": {
+                "pointwise": [
+                  0.21649120902973734,
+                  0.27629185207293244
+                ]
+              },
+              "orientation": "first minus second"
+            },
+            "mae": {
+              "effect": 0.002353100287736782,
+              "defined": 272,
+              "denominator": 272,
+              "intervals": {
+                "pointwise": [
+                  0.0015785364114499513,
+                  0.003109101809783744
+                ]
+              },
+              "orientation": "second minus first"
+            },
+            "pearson": {
+              "effect": 0.195732421591225,
+              "defined": 272,
+              "denominator": 272,
+              "intervals": {
+                "pointwise": [
+                  0.17206007254182915,
+                  0.21951940322587515
+                ]
+              },
+              "orientation": "first minus second"
+            },
+            "top_gene_overlap": {
+              "effect": 0.19779411764705881,
+              "defined": 272,
+              "denominator": 272,
+              "intervals": {
+                "pointwise": [
+                  0.17426470588235293,
+                  0.22191176470588236
+                ]
+              },
+              "orientation": "first minus second"
+            },
+            "top_gene_direction": {
+              "effect": 0.08845588235294116,
+              "defined": 272,
+              "denominator": 272,
+              "intervals": {
+                "pointwise": [
+                  0.07088235294117645,
+                  0.10558823529411762
+                ]
+              },
+              "orientation": "first minus second"
+            },
+            "pearson_delta_ce": {
+              "effect": 0.19467012822543361,
+              "defined": 272,
+              "denominator": 272,
+              "intervals": {
+                "pointwise": [
+                  0.17087801405243025,
+                  0.21837888353765036
+                ]
+              },
+              "orientation": "first minus second"
+            },
+            "mae_ce": {
+              "effect": 0.002353100287736782,
+              "defined": 272,
+              "denominator": 272,
+              "intervals": {
+                "pointwise": [
+                  0.0015785364114499522,
+                  0.003109101809783745
+                ]
+              },
+              "orientation": "second minus first"
+            },
+            "discrimination_l1_ce": {
+              "effect": 0.16056174307958476,
+              "defined": 272,
+              "denominator": 272,
+              "intervals": {
+                "pointwise": [
+                  0.13712289143598616,
+                  0.18575705557958477
+                ]
+              },
+              "orientation": "first minus second"
+            }
+          }
+        },
+        "graph_vs_genept_retrieval": {
+          "first": "graph_retrieval",
+          "second": "genept_retrieval",
+          "complete": true,
+          "metrics": {
+            "rmse": {
+              "effect": 0.000628068825284912,
+              "defined": 272,
+              "denominator": 272,
+              "intervals": {
+                "pointwise": [
+                  -0.0006175296378599466,
+                  0.0018460887006238702
+                ],
+                "bonferroni": [
+                  -0.0008872796398878794,
+                  0.0020943629849220144
+                ]
+              },
+              "orientation": "second minus first"
+            },
+            "discrimination": {
+              "effect": 0.06144182765357066,
+              "defined": 272,
+              "denominator": 272,
+              "intervals": {
+                "pointwise": [
+                  0.03869112220533971,
+                  0.08529174354243542
+                ]
+              },
+              "orientation": "first minus second"
+            },
+            "rmse_target_excluded": {
+              "effect": 0.0005579816779811989,
+              "defined": 272,
+              "denominator": 272,
+              "intervals": {
+                "pointwise": [
+                  -0.0007156675698648493,
+                  0.001800843307578901
+                ]
+              },
+              "orientation": "second minus first"
+            },
+            "discrimination_target_excluded": {
+              "effect": 0.0614960929021055,
+              "defined": 272,
+              "denominator": 272,
+              "intervals": {
+                "pointwise": [
+                  0.038772180920338614,
+                  0.08533244247883655
+                ]
+              },
+              "orientation": "first minus second"
+            },
+            "mae": {
+              "effect": -2.5269791146815028e-06,
+              "defined": 272,
+              "denominator": 272,
+              "intervals": {
+                "pointwise": [
+                  -0.0006113696937103967,
+                  0.000586464715372508
+                ]
+              },
+              "orientation": "second minus first"
+            },
+            "pearson": {
+              "effect": 0.05864562810584116,
+              "defined": 272,
+              "denominator": 272,
+              "intervals": {
+                "pointwise": [
+                  0.037926782721747036,
+                  0.08014554429133726
+                ]
+              },
+              "orientation": "first minus second"
+            },
+            "top_gene_overlap": {
+              "effect": 0.058382352941176476,
+              "defined": 272,
+              "denominator": 272,
+              "intervals": {
+                "pointwise": [
+                  0.03977941176470588,
+                  0.07794117647058824
+                ]
+              },
+              "orientation": "first minus second"
+            },
+            "top_gene_direction": {
+              "effect": 0.028970588235294113,
+              "defined": 272,
+              "denominator": 272,
+              "intervals": {
+                "pointwise": [
+                  0.01544117647058824,
+                  0.042795955882352923
+                ]
+              },
+              "orientation": "first minus second"
+            },
+            "pearson_delta_ce": {
+              "effect": 0.05824637054928267,
+              "defined": 272,
+              "denominator": 272,
+              "intervals": {
+                "pointwise": [
+                  0.0376666891027543,
+                  0.07974041859991339
+                ]
+              },
+              "orientation": "first minus second"
+            },
+            "mae_ce": {
+              "effect": -2.5269791146814773e-06,
+              "defined": 272,
+              "denominator": 272,
+              "intervals": {
+                "pointwise": [
+                  -0.0006113696937103966,
+                  0.0005864647153725078
+                ]
+              },
+              "orientation": "second minus first"
+            },
+            "discrimination_l1_ce": {
+              "effect": 0.045645004325259524,
+              "defined": 272,
+              "denominator": 272,
+              "intervals": {
+                "pointwise": [
+                  0.022449110618512128,
+                  0.06975866403546713
+                ]
+              },
+              "orientation": "first minus second"
+            }
+          }
+        }
+      },
+      "settings": {
+        "seeds": {
+          "master_seed": 2026120104,
+          "mlp_stream": 1,
+          "rewiring_stream": 2,
+          "bootstrap_stream": 3
+        },
+        "bootstrap_draws": 10000,
+        "pointwise_level": 0.95,
+        "primary_contrast_count": 3,
+        "top_genes": 50
+      }
+    },
+    "units": {
+      "training_mean": [
+        "training_mean/mean"
+      ],
+      "ridge": [
+        "ridge/lambda10"
+      ],
+      "mlp": [
+        "mlp/width128_lr0.0003_seed1",
+        "mlp/width128_lr0.0003_seed2",
+        "mlp/width128_lr0.0003_seed3"
+      ],
+      "genept_retrieval": [
+        "genept_retrieval/k20_shrink1"
+      ],
+      "graph_retrieval": [
+        "graph_retrieval/hops1_shrink0.75"
+      ],
+      "rewired_retrieval": [
+        "rewired_retrieval/rewire1_hops1_shrink0",
+        "rewired_retrieval/rewire2_hops1_shrink0",
+        "rewired_retrieval/rewire3_hops1_shrink0",
+        "rewired_retrieval/rewire4_hops1_shrink0",
+        "rewired_retrieval/rewire5_hops1_shrink0"
+      ],
+      "adapert": [
+        "adapert/seed1",
+        "adapert/seed2",
+        "adapert/seed3"
+      ]
+    }
+  },
+  "synthetic": {
+    "normalized": {
+      "neighbour": {
+        "correct_graph": {
+          "mean": 0.03606773164348487,
+          "lower": 0.03253789163424128,
+          "upper": 0.03959757165272846,
+          "values": [
+            0.033789490841373115,
+            0.036738393041579796,
+            0.033826683271533,
+            0.04127721786632349,
+            0.03157604421887225,
+            0.03581883383404101,
+            0.04328202182898488,
+            0.032233168245171376
+          ]
+        },
+        "rewired_graph": {
+          "mean": 0.7154933869915465,
+          "lower": 0.6889268031791773,
+          "upper": 0.7420599708039157,
+          "values": [
+            0.6667859982268783,
+            0.6859910329180576,
+            0.7145979899352369,
+            0.7359040338245282,
+            0.7262053980148613,
+            0.7610322241135634,
+            0.6920482748479136,
+            0.7413821440513328
+          ]
+        },
+        "nodewise_graph": {
+          "mean": 0.6926144254574368,
+          "lower": 0.6628650350897473,
+          "upper": 0.7223638158251263,
+          "values": [
+            0.632408514089456,
+            0.6603115004353542,
+            0.6788043469160833,
+            0.7239594181543085,
+            0.7200144391545427,
+            0.7382738123280097,
+            0.6839548215918565,
+            0.7031885509898833
+          ]
+        },
+        "target_local_mlp": {
+          "mean": 0.703213277229014,
+          "lower": 0.6807521061677201,
+          "upper": 0.725674448290308,
+          "values": [
+            0.665825235737266,
+            0.6879740603755999,
+            0.6800703844017342,
+            0.7368668008539005,
+            0.7358571673473205,
+            0.7270394591197293,
+            0.69905191281439,
+            0.6930211971821715
+          ]
+        },
+        "graph_summary_mlp": {
+          "mean": 0.00585680425830218,
+          "lower": 0.005299544487151622,
+          "upper": 0.0064140640294527386,
+          "values": [
+            0.00469902624635074,
+            0.0057321202091216925,
+            0.00535610490813423,
+            0.005930258112951256,
+            0.005550694474385689,
+            0.006354889284929805,
+            0.006568261026545354,
+            0.006663079803998679
+          ]
+        },
+        "target_conditioned_mlp": {
+          "mean": 0.5667599498827345,
+          "lower": 0.5326421275430502,
+          "upper": 0.6008777722224188,
+          "values": [
+            0.5050466468781434,
+            0.5537720878363277,
+            0.5117060274183818,
+            0.5726355239410384,
+            0.6126068324290895,
+            0.5809614326866317,
+            0.5869588204158018,
+            0.6103922274564615
+          ]
+        }
+      },
+      "interaction": {
+        "correct_graph": {
+          "mean": 0.09371373641885317,
+          "lower": 0.08034290458460612,
+          "upper": 0.10708456825310021,
+          "values": [
+            0.09445029482069925,
+            0.0723571494231369,
+            0.09232993096427028,
+            0.09039033067258617,
+            0.08247210335315414,
+            0.10292668733671986,
+            0.12656842279921998,
+            0.0882149719810388
+          ]
+        },
+        "rewired_graph": {
+          "mean": 0.8063527858028936,
+          "lower": 0.7844198192989192,
+          "upper": 0.828285752306868,
+          "values": [
+            0.7936746846035843,
+            0.7894822775815172,
+            0.7678439724353778,
+            0.8264474433383048,
+            0.8102624694301632,
+            0.8409502381455478,
+            0.7862928827697571,
+            0.8358683181188964
+          ]
+        },
+        "nodewise_graph": {
+          "mean": 0.8081231121841719,
+          "lower": 0.787460509701654,
+          "upper": 0.8287857146666897,
+          "values": [
+            0.7936635111304072,
+            0.7924281065304295,
+            0.7758532838903416,
+            0.8290243301913519,
+            0.8105181602860552,
+            0.8410542970713212,
+            0.7863927395836747,
+            0.8360504687897929
+          ]
+        },
+        "target_local_mlp": {
+          "mean": 0.7497442077086652,
+          "lower": 0.7330069337720558,
+          "upper": 0.7664814816452746,
+          "values": [
+            0.7503137592827183,
+            0.7314124859648977,
+            0.7235438765538864,
+            0.7633940157227754,
+            0.7503037623894948,
+            0.7781085172919366,
+            0.7305553945875907,
+            0.7703218498760223
+          ]
+        },
+        "graph_summary_mlp": {
+          "mean": 0.06385592174365154,
+          "lower": 0.05756298813743025,
+          "upper": 0.07014885534987284,
+          "values": [
+            0.07038179598187011,
+            0.050965380004911444,
+            0.05681404884352263,
+            0.06912506955085962,
+            0.0624310590446802,
+            0.06737328401870504,
+            0.0606398426665242,
+            0.07311689383813906
+          ]
+        },
+        "target_conditioned_mlp": {
+          "mean": 0.7906647248599539,
+          "lower": 0.7717692224566046,
+          "upper": 0.8095602272633031,
+          "values": [
+            0.7726152499991594,
+            0.766787456072868,
+            0.7659816664121439,
+            0.804649030646783,
+            0.7983273472337191,
+            0.8220816562691777,
+            0.7782328305155481,
+            0.8166425617302311
+          ]
+        }
+      },
+      "local": {
+        "correct_graph": {
+          "mean": 0.025251804217525393,
+          "lower": 0.022276350423112996,
+          "upper": 0.02822725801193779,
+          "values": [
+            0.022369156067556732,
+            0.023616482834671087,
+            0.027077703976881265,
+            0.028105939190526653,
+            0.02438461547824139,
+            0.024881606919600317,
+            0.031478819272121095,
+            0.020100110000604597
+          ]
+        },
+        "rewired_graph": {
+          "mean": 0.02561508083425624,
+          "lower": 0.022345003421970207,
+          "upper": 0.02888515824654227,
+          "values": [
+            0.022725821381747682,
+            0.023348559713699216,
+            0.02979806491639361,
+            0.027101767343164995,
+            0.02450579975163875,
+            0.024878960148147812,
+            0.03224934775911659,
+            0.020312325660141243
+          ]
+        },
+        "nodewise_graph": {
+          "mean": 0.02345729799477559,
+          "lower": 0.021165088894176166,
+          "upper": 0.025749507095375015,
+          "values": [
+            0.021038487192984696,
+            0.022393594670522037,
+            0.02526920348796112,
+            0.02485090148164914,
+            0.022973334063883084,
+            0.023526394696300336,
+            0.028271847358472994,
+            0.01933462100643131
+          ]
+        },
+        "target_local_mlp": {
+          "mean": 0.0036460884019958407,
+          "lower": 0.003401176229537255,
+          "upper": 0.0038910005744544262,
+          "values": [
+            0.00366716893331999,
+            0.0037526781900808345,
+            0.003270271278684896,
+            0.0032816133689750324,
+            0.0037604564125661194,
+            0.0041277024619066315,
+            0.0034677532122373853,
+            0.003841063358195836
+          ]
+        },
+        "graph_summary_mlp": {
+          "mean": 0.0049660438158292625,
+          "lower": 0.004531862420625026,
+          "upper": 0.005400225211033499,
+          "values": [
+            0.005122494702508477,
+            0.005156127484707578,
+            0.004289346872598979,
+            0.004444842433224825,
+            0.005237023667196271,
+            0.005770492227796723,
+            0.00527363644452601,
+            0.0044343866940752385
+          ]
+        },
+        "target_conditioned_mlp": {
+          "mean": 0.06454326317433608,
+          "lower": 0.05813948937302221,
+          "upper": 0.07094703697564994,
+          "values": [
+            0.06516967076442143,
+            0.0669979562653513,
+            0.07106129934837979,
+            0.05372850866144232,
+            0.06567123614315107,
+            0.05340542859379724,
+            0.07547198923742765,
+            0.06484001638071782
+          ]
+        }
+      }
+    },
+    "uncertainty": "Descriptive 95% t intervals across eight system means; two seeds within each system."
+  }
+}

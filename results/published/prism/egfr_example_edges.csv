@@ -1,0 +1,6 @@
+source_symbol,target_symbol,relation,sources,source_licenses,pmids
+AURKA,EGFR,activation,IntAct;Lit-BM-17;ProtMapper;REACH_ProtMapper;RLIMS-P_ProtMapper;SIGNOR;Sparser_ProtMapper,CC BY 4.0,23520446;35512704
+AP2M1,EGFR,inhibition,IntAct;Lit-BM-17;SIGNOR,CC BY 4.0,19351721;20029029;23956138;24189400;24797263;31980649
+PTPRG,EGFR,conflicting_effect,ProtMapper;SIGNOR;SIGNOR_ProtMapper,CC BY 4.0,25624455
+EGFR,DOCK1,activation,ProtMapper;REACH_ProtMapper;SIGNOR;Sparser_ProtMapper,CC BY 4.0,22323579;23728337;25022758
+EGFR,PRKDC,activation,Lit-BM-17;SPIKE;SPIKE_LC,CC BY 4.0,18237807;18789131;23178489;23956138

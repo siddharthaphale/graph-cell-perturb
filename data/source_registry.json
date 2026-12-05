@@ -1,0 +1,93 @@
+{
+  "datasets": [
+    {
+      "access_date": "2026-10-16",
+      "files": [
+        {
+          "name": "sample_metadata",
+          "path": "raw/tahoe/sample_metadata.parquet",
+          "sha256": "33167f0ce28cff8357c503cda67d1c7fea200bff6918ee1de3c4f3549175b9d3",
+          "size_bytes": 65636,
+          "url": "https://huggingface.co/datasets/tahoebio/Tahoe-100M/resolve/349e2a55f5538a3e73b32a06c6bdd8e9e87011e8/metadata/sample_metadata.parquet"
+        },
+        {
+          "name": "cell_line_metadata",
+          "path": "raw/tahoe/cell_line_metadata.parquet",
+          "sha256": "67641f5bdd3fb077978ff1fec4d0d617490674bcd42850515ae3997194c29d4d",
+          "size_bytes": 19040,
+          "url": "https://huggingface.co/datasets/tahoebio/Tahoe-100M/resolve/349e2a55f5538a3e73b32a06c6bdd8e9e87011e8/metadata/cell_line_metadata.parquet"
+        },
+        {
+          "name": "drug_metadata",
+          "path": "raw/tahoe/drug_metadata.parquet",
+          "sha256": "7a04c7a6611e74c92253163b994ff0a47191928ee7511f1c2ca508cee0e79f28",
+          "size_bytes": 40475,
+          "url": "https://huggingface.co/datasets/tahoebio/Tahoe-100M/resolve/349e2a55f5538a3e73b32a06c6bdd8e9e87011e8/metadata/drug_metadata.parquet"
+        },
+        {
+          "name": "gene_metadata",
+          "path": "raw/tahoe/gene_metadata.parquet",
+          "sha256": "d6104d1ca570d94832be0d27ffe8b7e4e54cfd366c9080239219f9c406eb751c",
+          "size_bytes": 1326799,
+          "url": "https://huggingface.co/datasets/tahoebio/Tahoe-100M/resolve/349e2a55f5538a3e73b32a06c6bdd8e9e87011e8/metadata/gene_metadata.parquet"
+        }
+      ],
+      "id": "tahoe_100m",
+      "license": {
+        "name": "CC0-1.0",
+        "url": "https://huggingface.co/datasets/tahoebio/Tahoe-100M/blob/349e2a55f5538a3e73b32a06c6bdd8e9e87011e8/LICENSE.md"
+      },
+      "loader": "graphperturb.data_loaders.source_files.load_dataset_files",
+      "name": "Tahoe-100M single-cell perturbation atlas (pinned metadata and selective expression reads)",
+      "notes": "Expression shards are accessed by selected row groups. Registered metadata and extracted subsets have file checksums.",
+      "origin_url": "https://huggingface.co/datasets/tahoebio/Tahoe-100M",
+      "version": "Hugging Face revision 349e2a55f5538a3e73b32a06c6bdd8e9e87011e8"
+    },
+    {
+      "access_date": "2026-10-31",
+      "files": [
+        {
+          "name": "hgnc_complete_set.tsv",
+          "path": "raw/hgnc/hgnc_complete_set_2026-10-06.tsv",
+          "sha256": "8bf6f686e640dbc864a346484626953621b0500d900d26cd085a35c2782d725d",
+          "size_bytes": 16973125,
+          "url": "https://storage.googleapis.com/public-download-files/hgnc/archive/archive/quarterly/tsv/hgnc_complete_set_2026-10-06.tsv"
+        }
+      ],
+      "id": "hgnc_gene_aliases",
+      "license": {
+        "name": "CC0 1.0",
+        "terms": "HGNC states that all data are released under CC0; attribution to HGNC is recommended.",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "loader": "graphperturb.graphs.annotations.load_hgnc_aliases",
+      "name": "HGNC complete approved gene set, quarterly archive 2026-10-06",
+      "notes": "Approved symbols, previous symbols, alias symbols, HGNC IDs and NCBI Gene IDs; ambiguous aliases remain unresolved.",
+      "origin_url": "https://www.genenames.org/download/",
+      "version": "2026-10-06 quarterly archive"
+    },
+    {
+      "access_date": "2026-10-26",
+      "files": [
+        {
+          "name": "interactions",
+          "path": "raw/omnipath/omnipath_webservice_interactions__20230728-20250813.tsv.xz",
+          "sha256": "02a7af0502dc555d9e325ad6e5ce28577e61320fee2c8897087dd64248f1ad16",
+          "size_bytes": 25441316,
+          "url": "https://archive.omnipathdb.org/omnipath_webservice_interactions__20230728-20250813.tsv.xz"
+        }
+      ],
+      "id": "omnipath_interactions",
+      "license": {
+        "name": "Composite resource licenses (OmniPath)",
+        "terms": "The OmniPath site states: \"The data redistributed by the OmniPath web service doesn't have a license, each original resource carries over its license.\" Each interaction inherits the licenses of its contributing resources; the archive is used here for academic research with resource names retained per edge.",
+        "url": "https://omnipathdb.org/"
+      },
+      "loader": "graphperturb.graphs.annotations.OmniPathLoader",
+      "name": "OmniPath interactions web-service archive, 2023-07-28 to 2025-08-13",
+      "notes": "Immutable archive of the interactions web-service content served over the closed interval 2023-07-28 to 2025-08-13; the checksum pins it. Inverse edges are generated at model-construction time rather than stored.",
+      "origin_url": "https://omnipathdb.org/",
+      "version": "archive snapshot 20230728-20250813"
+    }
+  ]
+}

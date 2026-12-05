@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this project when using the code."
+title: "Distinguishing Biological Information from Graph Computation in Cell Perturbation Modeling"
+authors:
+  - family-names: Lu
+    given-names: Joyce
+  - family-names: Aphale
+    given-names: Siddharth
+  - family-names: Saxena
+    given-names: Jhankar
+version: 0.1.0
+date-released: 2026-12-05
+license: MIT
+repository-code: "https://github.com/siddharthaphale/graph-cell-perturb"

@@ -1,0 +1,1437 @@
+{
+  "training_targets": [
+    "ARID1A",
+    "BAK1",
+    "BCL2L11",
+    "BCORL1",
+    "BPGM",
+    "CBFA2T3",
+    "CDKN1A",
+    "CDKN1B",
+    "CDKN1C",
+    "CEBPA",
+    "CEBPB",
+    "CELF2",
+    "CKS1B",
+    "CLDN6",
+    "CNN1",
+    "CNNM4",
+    "DLX2",
+    "DUSP9",
+    "ETS2",
+    "FOSB",
+    "FOXO4",
+    "HK2",
+    "HNF4A",
+    "HOXA13",
+    "HOXB9",
+    "HOXC13",
+    "IER5L",
+    "IGDCC3",
+    "IRF1",
+    "KIF2C",
+    "LHX1",
+    "MAML2",
+    "MAP2K3",
+    "MAP7D1",
+    "MEIS1",
+    "NCL",
+    "NIT1",
+    "OSR2",
+    "PLK4",
+    "PRDM1",
+    "PTPN1",
+    "PTPN12",
+    "PTPN13",
+    "RHOXF2",
+    "RUNX1T1",
+    "SAMD1",
+    "SGK1",
+    "SLC38A2",
+    "SLC4A1",
+    "SLC6A9",
+    "SNAI1",
+    "TGFBR2",
+    "TMSB4X",
+    "TP73",
+    "TSC22D1",
+    "UBASH3A",
+    "UBASH3B",
+    "ZBTB1",
+    "ZBTB10",
+    "ZBTB25",
+    "ZC3HAV1"
+  ],
+  "validation_targets": [
+    "AHR",
+    "ATL1",
+    "CBL",
+    "CITED1",
+    "COL2A1",
+    "EGR1",
+    "FEV",
+    "FOXA1",
+    "FOXF1",
+    "GLB1L2",
+    "HES7",
+    "ISL2",
+    "KIF18B",
+    "MAP2K6",
+    "MAP4K3",
+    "MAP4K5",
+    "MAPK1",
+    "SET",
+    "SPI1",
+    "TBX2"
+  ],
+  "output_genes": [
+    "ABCF1",
+    "ACTG1",
+    "ADRM1",
+    "AHR",
+    "AIF1",
+    "AK2",
+    "ALAS2",
+    "ALDOA",
+    "ANP32A",
+    "ANP32B",
+    "ANP32E",
+    "ANXA2",
+    "AP2B1",
+    "APOC1",
+    "APOE",
+    "ARGLU1",
+    "ARID1A",
+    "ARID3A",
+    "ARPC1B",
+    "ARPC3",
+    "ARPC5",
+    "ARPC5L",
+    "ARRDC3",
+    "ATF4",
+    "ATF7IP2",
+    "ATL1",
+    "ATP1B3",
+    "ATP6V0B",
+    "ATP6V0E1",
+    "AUP1",
+    "BAK1",
+    "BCL2L11",
+    "BCORL1",
+    "BEX4",
+    "BID",
+    "BIRC5",
+    "BLVRB",
+    "BOLA3",
+    "BPGM",
+    "BTG1",
+    "C12orf57",
+    "C19orf48",
+    "C1QBP",
+    "C8orf33",
+    "C9orf78",
+    "CACYBP",
+    "CALM1",
+    "CALM2",
+    "CALR",
+    "CANX",
+    "CAP1",
+    "CBFA2T3",
+    "CBL",
+    "CCDC34",
+    "CCDC85B",
+    "CCNA2",
+    "CCT2",
+    "CCT5",
+    "CCT6A",
+    "CCT7",
+    "CCT8",
+    "CD63",
+    "CD99",
+    "CDC42",
+    "CDK4",
+    "CDKN1A",
+    "CDKN1B",
+    "CDKN1C",
+    "CDV3",
+    "CEBPA",
+    "CEBPB",
+    "CEBPE",
+    "CELF2",
+    "CENPF",
+    "CFD",
+    "CFDP1",
+    "CHCHD10",
+    "CHD4",
+    "CHPT1",
+    "CIRBP",
+    "CISD1",
+    "CISD2",
+    "CITED1",
+    "CKB",
+    "CKS1B",
+    "CKS2",
+    "CLDN6",
+    "CLIC1",
+    "CLSPN",
+    "CLTA",
+    "CMSS1",
+    "CMTM6",
+    "CNBP",
+    "CNN1",
+    "CNNM4",
+    "COA1",
+    "COL18A1",
+    "COL1A1",
+    "COL2A1",
+    "COMT",
+    "COPG1",
+    "COX20",
+    "CSNK2B",
+    "CSRNP1",
+    "CST3",
+    "CYBA",
+    "CYC1",
+    "CYCS",
+    "DBI",
+    "DCTPP1",
+    "DCUN1D5",
+    "DDX1",
+    "DDX18",
+    "DDX21",
+    "DDX46",
+    "DEK",
+    "DHFR",
+    "DLX2",
+    "DNAJA1",
+    "DNAJC8",
+    "DNMT1",
+    "DTYMK",
+    "DUSP9",
+    "DUT",
+    "DYNC1LI1",
+    "DYNLL1",
+    "EBNA1BP2",
+    "EEF1E1",
+    "EGR1",
+    "EIF1AX",
+    "EIF2S3",
+    "EIF3A",
+    "EIF3E",
+    "EIF3F",
+    "EIF3G",
+    "EIF3I",
+    "EIF3L",
+    "EIF3M",
+    "EIF4B",
+    "EIF4EBP1",
+    "EIF4G2",
+    "EIF5",
+    "EMP3",
+    "ENO1",
+    "ERH",
+    "ERP29",
+    "ESD",
+    "ETS2",
+    "FEV",
+    "FKBP2",
+    "FOSB",
+    "FOXA1",
+    "FOXA3",
+    "FOXF1",
+    "FOXL2",
+    "FOXO4",
+    "GABARAPL2",
+    "GADD45A",
+    "GAL",
+    "GAMT",
+    "GCSH",
+    "GGCT",
+    "GHITM",
+    "GLB1L2",
+    "GMNN",
+    "GMPPA",
+    "GMPR",
+    "GPATCH4",
+    "GPSM3",
+    "GSTO1",
+    "GSTP1",
+    "GTF2A2",
+    "GTSF1",
+    "GYPA",
+    "GYPB",
+    "GYPC",
+    "HBA1",
+    "HBG1",
+    "HBG2",
+    "HBZ",
+    "HDDC2",
+    "HEBP2",
+    "HES7",
+    "HIC2",
+    "HK2",
+    "HMGB1",
+    "HMGB2",
+    "HMGN2",
+    "HNF4A",
+    "HNRNPA3",
+    "HNRNPAB",
+    "HNRNPD",
+    "HNRNPDL",
+    "HNRNPH1",
+    "HNRNPM",
+    "HNRNPR",
+    "HNRNPU",
+    "HOXA13",
+    "HOXB9",
+    "HOXC13",
+    "HSD17B10",
+    "HSP90AA1",
+    "HSP90B1",
+    "HSPA8",
+    "HSPB11",
+    "HSPD1",
+    "HSPE1",
+    "IER5L",
+    "IFITM2",
+    "IGDCC3",
+    "IKZF3",
+    "IRF1",
+    "ISL2",
+    "ISOC2",
+    "ITM2B",
+    "JUN",
+    "KCNH2",
+    "KIF18B",
+    "KIF2C",
+    "KIF5B",
+    "KLF1",
+    "KMT2A",
+    "KRT18",
+    "KRT8",
+    "LAPTM4B",
+    "LAPTM5",
+    "LCP1",
+    "LDHA",
+    "LDHB",
+    "LGALS1",
+    "LHX1",
+    "LIMD2",
+    "LMO4",
+    "LSM14B",
+    "LY6E",
+    "LYL1",
+    "MAML2",
+    "MAP2K3",
+    "MAP2K6",
+    "MAP4K3",
+    "MAP4K5",
+    "MAP7D1",
+    "MAPK1",
+    "MARCKSL1",
+    "MAT2A",
+    "MDH2",
+    "MDK",
+    "MEF2C",
+    "MEIS1",
+    "METTL5",
+    "METTL9",
+    "MGST2",
+    "MIDN",
+    "MIF",
+    "MPC2",
+    "MPZL1",
+    "MRPL12",
+    "MRPL18",
+    "MRPL21",
+    "MRPL36",
+    "MRPL37",
+    "MRPL4",
+    "MRPL40",
+    "MRPL55",
+    "MRPS12",
+    "MRPS18C",
+    "MRPS34",
+    "MRPS6",
+    "MSN",
+    "MT-ND4L",
+    "MT-ND6",
+    "MT2A",
+    "MTCH2",
+    "MYBL2",
+    "MYC",
+    "MYDGF",
+    "MYL12A",
+    "MYL12B",
+    "MYL4",
+    "MYL6",
+    "NAA10",
+    "NASP",
+    "NCL",
+    "NDUFA12",
+    "NDUFA5",
+    "NDUFA8",
+    "NDUFAF2",
+    "NDUFB3",
+    "NDUFB6",
+    "NDUFC2",
+    "NDUFV2",
+    "NENF",
+    "NIT1",
+    "NME1",
+    "NMT1",
+    "NOL7",
+    "NOP16",
+    "NOP56",
+    "NPM1",
+    "NPM3",
+    "NUCKS1",
+    "NUDC",
+    "ODC1",
+    "OSR2",
+    "PA2G4",
+    "PAICS",
+    "PCBP1",
+    "PCMT1",
+    "PDCD5",
+    "PDE4DIP",
+    "PDIA6",
+    "PFDN2",
+    "PGAM1",
+    "PGK1",
+    "PGP",
+    "PHF19",
+    "PITX1",
+    "PKM",
+    "PLK4",
+    "PNISR",
+    "PNN",
+    "POLD2",
+    "POLR2E",
+    "POLR2F",
+    "POLR2J3",
+    "POLR3K",
+    "POP7",
+    "POU3F2",
+    "PPA1",
+    "PPDPF",
+    "PPIB",
+    "PPIG",
+    "PPIH",
+    "PPM1G",
+    "PPP1CA",
+    "PPP1R14A",
+    "PPP1R14B",
+    "PPP1R18",
+    "PRDM1",
+    "PRDX1",
+    "PRDX2",
+    "PRDX4",
+    "PRDX6",
+    "PRKAR2B",
+    "PRKDC",
+    "PRMT1",
+    "PRR13",
+    "PRSS57",
+    "PRTG",
+    "PSAP",
+    "PSMA4",
+    "PSMB1",
+    "PSMB2",
+    "PSMB3",
+    "PSMB5",
+    "PSMB6",
+    "PSMB7",
+    "PSMC3",
+    "PSMD7",
+    "PSMD8",
+    "PSMG1",
+    "PSMG4",
+    "PTGES3",
+    "PTMA",
+    "PTMS",
+    "PTPN1",
+    "PTPN12",
+    "PTPN13",
+    "PTPN7",
+    "PTPN9",
+    "PTTG1",
+    "PYCARD",
+    "QPRT",
+    "RAC1",
+    "RAD23A",
+    "RAN",
+    "RANBP1",
+    "RBM17",
+    "RBM39",
+    "RBM8A",
+    "RBMX",
+    "RBX1",
+    "RGS10",
+    "RHEB",
+    "RHOBTB3",
+    "RHOC",
+    "RHOXF2",
+    "RREB1",
+    "RSL1D1",
+    "RTN4",
+    "RUNX1T1",
+    "S100A11",
+    "S100A13",
+    "S1PR2",
+    "SAMD1",
+    "SAP18",
+    "SDF2L1",
+    "SEC62",
+    "SET",
+    "SF3B5",
+    "SFPQ",
+    "SGK1",
+    "SH3BGRL3",
+    "SIVA1",
+    "SKP1",
+    "SLC25A1",
+    "SLC25A37",
+    "SLC25A39",
+    "SLC25A5",
+    "SLC38A2",
+    "SLC39A3",
+    "SLC4A1",
+    "SLC6A9",
+    "SLIRP",
+    "SMC4",
+    "SMIM4",
+    "SMS",
+    "SMYD3",
+    "SNAI1",
+    "SNRNP25",
+    "SNRPA1",
+    "SNRPB",
+    "SNRPB2",
+    "SNRPC",
+    "SNRPD1",
+    "SNRPD3",
+    "SOCS2",
+    "SPCS1",
+    "SPI1",
+    "SQLE",
+    "SRM",
+    "SRPK1",
+    "SRRM1",
+    "SRRM2",
+    "SRSF2",
+    "SRSF3",
+    "SRSF7",
+    "SSB",
+    "SSBP1",
+    "SSRP1",
+    "STIL",
+    "STMN1",
+    "STOML2",
+    "STUB1",
+    "SVIP",
+    "TAGLN2",
+    "TALDO1",
+    "TBX2",
+    "TBX3",
+    "TCP1",
+    "TESC",
+    "TEX30",
+    "TFDP1",
+    "TFRC",
+    "TGFBR2",
+    "THAP7",
+    "THRAP3",
+    "TIMM10",
+    "TIMM17A",
+    "TIMM44",
+    "TMA16",
+    "TMCO1",
+    "TMED9",
+    "TMEM147",
+    "TMEM160",
+    "TMSB10",
+    "TMSB4X",
+    "TNNT1",
+    "TOMM40",
+    "TOP2B",
+    "TP73",
+    "TPR",
+    "TPX2",
+    "TRA2B",
+    "TSC22D1",
+    "TTC3",
+    "TUBA1B",
+    "TUBA1C",
+    "TUBB",
+    "TUBB4B",
+    "TUFM",
+    "TXNDC17",
+    "TXNL4A",
+    "TYMS",
+    "U2SURP",
+    "UBAC1",
+    "UBASH3A",
+    "UBASH3B",
+    "UBB",
+    "UBC",
+    "UBE2D2",
+    "UBE2I",
+    "UBE2M",
+    "UBE2N",
+    "UBE2S",
+    "UQCC2",
+    "UROD",
+    "VAMP8",
+    "VDAC1",
+    "VDAC2",
+    "VIM",
+    "WDR43",
+    "YBX3",
+    "YWHAB",
+    "YWHAQ",
+    "ZBTB1",
+    "ZBTB10",
+    "ZBTB25",
+    "ZC3H15",
+    "ZC3HAV1",
+    "ZNF318",
+    "ZNF593"
+  ],
+  "coverage": {
+    "graph_retrieval": {
+      "validation_neighbour_counts": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        2,
+        0,
+        2,
+        0
+      ],
+      "validation_covered": 6,
+      "validation_missing_graph_nodes": 0,
+      "simple_undirected_edges": 134825,
+      "degree_sequence_preserved": true
+    },
+    "rewire_1": {
+      "validation_neighbour_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "validation_covered": 1,
+      "validation_missing_graph_nodes": 0,
+      "simple_undirected_edges": 134825,
+      "degree_sequence_preserved": true
+    },
+    "rewire_2": {
+      "validation_neighbour_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "validation_covered": 0,
+      "validation_missing_graph_nodes": 0,
+      "simple_undirected_edges": 134825,
+      "degree_sequence_preserved": true
+    },
+    "rewire_3": {
+      "validation_neighbour_counts": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "validation_covered": 1,
+      "validation_missing_graph_nodes": 0,
+      "simple_undirected_edges": 134825,
+      "degree_sequence_preserved": true
+    },
+    "rewire_4": {
+      "validation_neighbour_counts": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "validation_covered": 4,
+      "validation_missing_graph_nodes": 0,
+      "simple_undirected_edges": 134825,
+      "degree_sequence_preserved": true
+    },
+    "rewire_5": {
+      "validation_neighbour_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "validation_covered": 2,
+      "validation_missing_graph_nodes": 0,
+      "simple_undirected_edges": 134825,
+      "degree_sequence_preserved": true
+    },
+    "genept": {
+      "training_available": 61,
+      "validation_available": 20
+    }
+  },
+  "selected": {
+    "training_mean": "mean",
+    "graph_retrieval": "weight_0",
+    "rewire_1": "weight_0",
+    "rewire_2": "weight_0",
+    "rewire_3": "weight_0.25",
+    "rewire_4": "weight_0",
+    "rewire_5": "weight_0",
+    "genept_retrieval": "weight_0.25_k_1",
+    "ridge": "penalty_100"
+  },
+  "metrics": {
+    "training_mean": {
+      "rmse": {
+        "mean": 0.11254198621387776,
+        "interval": [
+          0.09038844880817977,
+          0.13610761572964472
+        ]
+      },
+      "mae": {
+        "mean": 0.07634396050177295,
+        "interval": [
+          0.06065795155454899,
+          0.09316994932741925
+        ]
+      },
+      "pearson": {
+        "mean": 0.5623908818396013,
+        "interval": [
+          0.41102221200384753,
+          0.6856846094951251
+        ]
+      },
+      "top_gene_overlap": {
+        "mean": 0.43899999999999995,
+        "interval": [
+          0.37,
+          0.5040249999999998
+        ]
+      },
+      "top_gene_direction": {
+        "mean": 0.841,
+        "interval": [
+          0.7450000000000001,
+          0.9120000000000001
+        ]
+      },
+      "discrimination": {
+        "mean": 0.5,
+        "interval": [
+          0.3684210526315789,
+          0.631578947368421
+        ]
+      },
+      "specificity": {
+        "mean": -2.4032859036182687e-15,
+        "interval": [
+          -5.708740771770415e-15,
+          5.884268766687127e-16
+        ]
+      }
+    },
+    "graph_retrieval": {
+      "rmse": {
+        "mean": 0.11254198621387776,
+        "interval": [
+          0.09038844880817977,
+          0.13610761572964472
+        ]
+      },
+      "mae": {
+        "mean": 0.07634396050177295,
+        "interval": [
+          0.06065795155454899,
+          0.09316994932741925
+        ]
+      },
+      "pearson": {
+        "mean": 0.5623908818396013,
+        "interval": [
+          0.41102221200384753,
+          0.6856846094951251
+        ]
+      },
+      "top_gene_overlap": {
+        "mean": 0.43899999999999995,
+        "interval": [
+          0.37,
+          0.5040249999999998
+        ]
+      },
+      "top_gene_direction": {
+        "mean": 0.841,
+        "interval": [
+          0.7450000000000001,
+          0.9120000000000001
+        ]
+      },
+      "discrimination": {
+        "mean": 0.5,
+        "interval": [
+          0.3684210526315789,
+          0.631578947368421
+        ]
+      },
+      "specificity": {
+        "mean": -2.4032859036182687e-15,
+        "interval": [
+          -5.708740771770415e-15,
+          5.884268766687127e-16
+        ]
+      }
+    },
+    "rewire_1": {
+      "rmse": {
+        "mean": 0.11254198621387776,
+        "interval": [
+          0.09038844880817977,
+          0.13610761572964472
+        ]
+      },
+      "mae": {
+        "mean": 0.07634396050177295,
+        "interval": [
+          0.06065795155454899,
+          0.09316994932741925
+        ]
+      },
+      "pearson": {
+        "mean": 0.5623908818396013,
+        "interval": [
+          0.41102221200384753,
+          0.6856846094951251
+        ]
+      },
+      "top_gene_overlap": {
+        "mean": 0.43899999999999995,
+        "interval": [
+          0.37,
+          0.5040249999999998
+        ]
+      },
+      "top_gene_direction": {
+        "mean": 0.841,
+        "interval": [
+          0.7450000000000001,
+          0.9120000000000001
+        ]
+      },
+      "discrimination": {
+        "mean": 0.5,
+        "interval": [
+          0.3684210526315789,
+          0.631578947368421
+        ]
+      },
+      "specificity": {
+        "mean": -2.4032859036182687e-15,
+        "interval": [
+          -5.708740771770415e-15,
+          5.884268766687127e-16
+        ]
+      }
+    },
+    "rewire_2": {
+      "rmse": {
+        "mean": 0.11254198621387776,
+        "interval": [
+          0.09038844880817977,
+          0.13610761572964472
+        ]
+      },
+      "mae": {
+        "mean": 0.07634396050177295,
+        "interval": [
+          0.06065795155454899,
+          0.09316994932741925
+        ]
+      },
+      "pearson": {
+        "mean": 0.5623908818396013,
+        "interval": [
+          0.41102221200384753,
+          0.6856846094951251
+        ]
+      },
+      "top_gene_overlap": {
+        "mean": 0.43899999999999995,
+        "interval": [
+          0.37,
+          0.5040249999999998
+        ]
+      },
+      "top_gene_direction": {
+        "mean": 0.841,
+        "interval": [
+          0.7450000000000001,
+          0.9120000000000001
+        ]
+      },
+      "discrimination": {
+        "mean": 0.5,
+        "interval": [
+          0.3684210526315789,
+          0.631578947368421
+        ]
+      },
+      "specificity": {
+        "mean": -2.4032859036182687e-15,
+        "interval": [
+          -5.708740771770415e-15,
+          5.884268766687127e-16
+        ]
+      }
+    },
+    "rewire_3": {
+      "rmse": {
+        "mean": 0.11255116149462914,
+        "interval": [
+          0.0903990489443569,
+          0.1361350507076921
+        ]
+      },
+      "mae": {
+        "mean": 0.07625574076996491,
+        "interval": [
+          0.06052079891782898,
+          0.0930738250253081
+        ]
+      },
+      "pearson": {
+        "mean": 0.5625467556371888,
+        "interval": [
+          0.41109888594164384,
+          0.6857441535756651
+        ]
+      },
+      "top_gene_overlap": {
+        "mean": 0.43999999999999995,
+        "interval": [
+          0.371,
+          0.5050000000000001
+        ]
+      },
+      "top_gene_direction": {
+        "mean": 0.841,
+        "interval": [
+          0.7450000000000001,
+          0.9120000000000001
+        ]
+      },
+      "discrimination": {
+        "mean": 0.49736842105263157,
+        "interval": [
+          0.3657894736842105,
+          0.6289473684210526
+        ]
+      },
+      "specificity": {
+        "mean": -0.0026157894736865287,
+        "interval": [
+          -0.008473684210529998,
+          0.001026381578943271
+        ]
+      }
+    },
+    "rewire_4": {
+      "rmse": {
+        "mean": 0.11254198621387776,
+        "interval": [
+          0.09038844880817977,
+          0.13610761572964472
+        ]
+      },
+      "mae": {
+        "mean": 0.07634396050177295,
+        "interval": [
+          0.06065795155454899,
+          0.09316994932741925
+        ]
+      },
+      "pearson": {
+        "mean": 0.5623908818396013,
+        "interval": [
+          0.41102221200384753,
+          0.6856846094951251
+        ]
+      },
+      "top_gene_overlap": {
+        "mean": 0.43899999999999995,
+        "interval": [
+          0.37,
+          0.5040249999999998
+        ]
+      },
+      "top_gene_direction": {
+        "mean": 0.841,
+        "interval": [
+          0.7450000000000001,
+          0.9120000000000001
+        ]
+      },
+      "discrimination": {
+        "mean": 0.5,
+        "interval": [
+          0.3684210526315789,
+          0.631578947368421
+        ]
+      },
+      "specificity": {
+        "mean": -2.4032859036182687e-15,
+        "interval": [
+          -5.708740771770415e-15,
+          5.884268766687127e-16
+        ]
+      }
+    },
+    "rewire_5": {
+      "rmse": {
+        "mean": 0.11254198621387776,
+        "interval": [
+          0.09038844880817977,
+          0.13610761572964472
+        ]
+      },
+      "mae": {
+        "mean": 0.07634396050177295,
+        "interval": [
+          0.06065795155454899,
+          0.09316994932741925
+        ]
+      },
+      "pearson": {
+        "mean": 0.5623908818396013,
+        "interval": [
+          0.41102221200384753,
+          0.6856846094951251
+        ]
+      },
+      "top_gene_overlap": {
+        "mean": 0.43899999999999995,
+        "interval": [
+          0.37,
+          0.5040249999999998
+        ]
+      },
+      "top_gene_direction": {
+        "mean": 0.841,
+        "interval": [
+          0.7450000000000001,
+          0.9120000000000001
+        ]
+      },
+      "discrimination": {
+        "mean": 0.5,
+        "interval": [
+          0.3684210526315789,
+          0.631578947368421
+        ]
+      },
+      "specificity": {
+        "mean": -2.4032859036182687e-15,
+        "interval": [
+          -5.708740771770415e-15,
+          5.884268766687127e-16
+        ]
+      }
+    },
+    "genept_retrieval": {
+      "rmse": {
+        "mean": 0.11293841962455435,
+        "interval": [
+          0.09079165883888765,
+          0.13615653346623463
+        ]
+      },
+      "mae": {
+        "mean": 0.07665682342824806,
+        "interval": [
+          0.06117842253047518,
+          0.09326367903996097
+        ]
+      },
+      "pearson": {
+        "mean": 0.5529551782244545,
+        "interval": [
+          0.4254394121610528,
+          0.662944637937494
+        ]
+      },
+      "top_gene_overlap": {
+        "mean": 0.40800000000000003,
+        "interval": [
+          0.34600000000000003,
+          0.46900000000000003
+        ]
+      },
+      "top_gene_direction": {
+        "mean": 0.8230000000000001,
+        "interval": [
+          0.738,
+          0.892
+        ]
+      },
+      "discrimination": {
+        "mean": 0.5315789473684212,
+        "interval": [
+          0.3921052631578947,
+          0.6736842105263158
+        ]
+      },
+      "specificity": {
+        "mean": 0.03141052631578724,
+        "interval": [
+          -0.014105657894738772,
+          0.07557118421052414
+        ]
+      }
+    },
+    "ridge": {
+      "rmse": {
+        "mean": 0.1105581430160866,
+        "interval": [
+          0.08938290251404278,
+          0.13227566574113256
+        ]
+      },
+      "mae": {
+        "mean": 0.0755342398512385,
+        "interval": [
+          0.061347495031994353,
+          0.09032770632910932
+        ]
+      },
+      "pearson": {
+        "mean": 0.5705734389590542,
+        "interval": [
+          0.4343068583857419,
+          0.6851430553736355
+        ]
+      },
+      "top_gene_overlap": {
+        "mean": 0.402,
+        "interval": [
+          0.335,
+          0.469
+        ]
+      },
+      "top_gene_direction": {
+        "mean": 0.844,
+        "interval": [
+          0.75,
+          0.9150249999999999
+        ]
+      },
+      "discrimination": {
+        "mean": 0.5394736842105263,
+        "interval": [
+          0.40789473684210514,
+          0.6710526315789473
+        ]
+      },
+      "specificity": {
+        "mean": 0.03975526315789247,
+        "interval": [
+          -0.008097631578949969,
+          0.09151414473684026
+        ]
+      }
+    }
+  },
+  "graph_rmse_contrasts": {
+    "training_mean": {
+      "rmse_gain": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "genept_retrieval": {
+      "rmse_gain": 0.00039643341067658775,
+      "interval": [
+        -0.006246630446125616,
+        0.006320641428918007
+      ]
+    },
+    "ridge": {
+      "rmse_gain": -0.001983843197791193,
+      "interval": [
+        -0.01065558566594038,
+        0.006784916845456972
+      ]
+    },
+    "mean_rewire_score": {
+      "rmse_gain": 1.8350561502754326e-06,
+      "interval": [
+        0.0,
+        5.50516845082491e-06
+      ]
+    }
+  },
+  "test_expression_accessed": false,
+  "evaluation_scope": "inspected development validation",
+  "selection_scope": "Leave-one-training-target-out mean RMSE; validation not used for selection.",
+  "retrieval_pools": "Graph retrieval uses training singles; GenePT retrieval uses embedding-available training singles. Missing query embeddings and empty neighbourhoods use the mean over all training singles.",
+  "selection_ties": "Ascending grids: lower shrinkage, fewer neighbours, then lower penalty.",
+  "averaging": "Equal weight per target; cells are averaged within each target before fitting.",
+  "selection": {
+    "selected": {
+      "training_mean": "mean",
+      "graph_retrieval": "weight_0",
+      "rewire_1": "weight_0",
+      "rewire_2": "weight_0",
+      "rewire_3": "weight_0.25",
+      "rewire_4": "weight_0",
+      "rewire_5": "weight_0",
+      "genept_retrieval": "weight_0.25_k_1",
+      "ridge": "penalty_100"
+    },
+    "loo_rmse": {
+      "training_mean": {
+        "mean": 0.12292301718540272
+      },
+      "graph_retrieval": {
+        "weight_0": 0.12292301718540272,
+        "weight_0.25": 0.12372862243494015,
+        "weight_0.5": 0.126108160042073,
+        "weight_0.75": 0.12935001040299093,
+        "weight_1": 0.13316877887220657
+      },
+      "rewire_1": {
+        "weight_0": 0.12292301718540272,
+        "weight_0.25": 0.12313518188635321,
+        "weight_0.5": 0.12398281445657551,
+        "weight_0.75": 0.12545935565736382,
+        "weight_1": 0.12755826213789284
+      },
+      "rewire_2": {
+        "weight_0": 0.12292301718540272,
+        "weight_0.25": 0.12292301718540272,
+        "weight_0.5": 0.12292301718540272,
+        "weight_0.75": 0.12292301718540272,
+        "weight_1": 0.12292301718540272
+      },
+      "rewire_3": {
+        "weight_0": 0.12292301718540272,
+        "weight_0.25": 0.1227603131321768,
+        "weight_0.5": 0.12287701247962174,
+        "weight_0.75": 0.12320991110384782,
+        "weight_1": 0.12368169695980323
+      },
+      "rewire_4": {
+        "weight_0": 0.12292301718540272,
+        "weight_0.25": 0.12332476545248755,
+        "weight_0.5": 0.12422271894773483,
+        "weight_0.75": 0.1255127460930782,
+        "weight_1": 0.12709281405289072
+      },
+      "rewire_5": {
+        "weight_0": 0.12292301718540272,
+        "weight_0.25": 0.12323280370283392,
+        "weight_0.5": 0.12367697144540911,
+        "weight_0.75": 0.12421355237829514,
+        "weight_1": 0.12481248368248359
+      },
+      "genept_retrieval": {
+        "weight_0_k_1": 0.12292301718540272,
+        "weight_0_k_3": 0.12292301718540272,
+        "weight_0_k_5": 0.12292301718540272,
+        "weight_0_k_10": 0.12292301718540272,
+        "weight_0_k_20": 0.12292301718540272,
+        "weight_0.25_k_1": 0.11860034530237604,
+        "weight_0.25_k_3": 0.11990747685775296,
+        "weight_0.25_k_5": 0.12112742894094375,
+        "weight_0.25_k_10": 0.1214574496211689,
+        "weight_0.25_k_20": 0.12172709252253414,
+        "weight_0.5_k_1": 0.12230132301122452,
+        "weight_0.5_k_3": 0.11972009623394742,
+        "weight_0.5_k_5": 0.12094678539168596,
+        "weight_0.5_k_10": 0.12085450208248186,
+        "weight_0.5_k_20": 0.12095469898056908,
+        "weight_0.75_k_1": 0.13408039616753453,
+        "weight_0.75_k_3": 0.12236335582652205,
+        "weight_0.75_k_5": 0.12243688176661617,
+        "weight_0.75_k_10": 0.12113723898459151,
+        "weight_0.75_k_20": 0.12061796513855393,
+        "weight_1_k_1": 0.1518495776032151,
+        "weight_1_k_3": 0.1277320174193738,
+        "weight_1_k_5": 0.1255670108986285,
+        "weight_1_k_10": 0.12230887130634974,
+        "weight_1_k_20": 0.12072501990870328
+      },
+      "ridge": {
+        "penalty_0.001": 0.1295965410814106,
+        "penalty_0.01": 0.12958430159586054,
+        "penalty_0.1": 0.12946306250579187,
+        "penalty_1": 0.12835412452404918,
+        "penalty_10": 0.12234645627567188,
+        "penalty_100": 0.1172822815364888
+      }
+    }
+  },
+  "settings": {
+    "settings": {
+      "shrinkage": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "genept_neighbours": [
+        1,
+        3,
+        5,
+        10,
+        20
+      ],
+      "ridge_penalties": [
+        0.001,
+        0.01,
+        0.1,
+        1.0,
+        10.0,
+        100.0
+      ],
+      "zero_scale_tolerance": 1e-12,
+      "bootstrap_draws": 10000,
+      "confidence_level": 0.95,
+      "bootstrap_seed": 202612061,
+      "shuffle_draws": 1000,
+      "shuffle_seed": 202612062,
+      "top_genes": 50
+    },
+    "inputs": {
+      "prepared": "source://scpdr/data/prepared/norman_development",
+      "graph_nodes": "source://scpdr/data/prepared/replogle_k562/graph_nodes.json",
+      "graph_edges": "source://scpdr/data/prepared/replogle_k562/graph_edges.npy",
+      "rewired_edges": [
+        "source://scpdr/results/campaign_4/k562/fits_001/models/rewire1_edges.npy",
+        "source://scpdr/results/campaign_4/k562/fits_001/models/rewire2_edges.npy",
+        "source://scpdr/results/campaign_4/k562/fits_001/models/rewire3_edges.npy",
+        "source://scpdr/results/campaign_4/k562/fits_001/models/rewire4_edges.npy",
+        "source://scpdr/results/campaign_4/k562/fits_001/models/rewire5_edges.npy"
+      ],
+      "genept_pickle": "source://scpdr/data/upstream/genept/GenePT_gene_protein_embedding_model_3_text.pickle",
+      "genept_sha256": "cd64611edab310b517cbb461295605a37821f6cd4f8ddae90ba18a2f861a6618"
+    },
+    "source_sha256": {
+      "source://scpdr/data/prepared/replogle_k562/graph_nodes.json": "d278bfcdd01f5f5d708757025c1e597bff525028ca43a25e16b90d06dac1622c",
+      "source://scpdr/data/prepared/replogle_k562/graph_edges.npy": "9f150752974c956972d4835f3f7e18773fded32f57198af4e3543cae2a6ef932",
+      "source://scpdr/results/campaign_4/k562/fits_001/models/rewire1_edges.npy": "bf21a2916f2b03f2adb02824124cee4f1ee086fe7c389e8b499496ace3dd4670",
+      "source://scpdr/results/campaign_4/k562/fits_001/models/rewire2_edges.npy": "6c4a7eeb8e78e52f19f09284e6f9639779b86496912194aea9596e0ec4de495a",
+      "source://scpdr/results/campaign_4/k562/fits_001/models/rewire3_edges.npy": "0e14eeef28b9925dc297b5c6ac4287f05a3208aeef8ab34957fdb8dbe12a8002",
+      "source://scpdr/results/campaign_4/k562/fits_001/models/rewire4_edges.npy": "a7167af51fe86ee657c83a9d882d60cc815738b1462f817c89adac82e7ba56b9",
+      "source://scpdr/results/campaign_4/k562/fits_001/models/rewire5_edges.npy": "3f10529d47c8823e8bdc605efdf20024d05acb4971ebfa23b4d5955b2e534ea0",
+      "source://scpdr/data/prepared/norman_development/integrity.json": "bcd4457e79c0ed98089d076b1d85f918634ae9ed74db7859ed02e2d4f7996ef9",
+      "source://scpdr/data/upstream/genept/GenePT_gene_protein_embedding_model_3_text.pickle": "cd64611edab310b517cbb461295605a37821f6cd4f8ddae90ba18a2f861a6618"
+    },
+    "test_expression_accessed": false
+  }
+}

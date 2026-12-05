@@ -1,0 +1,24 @@
+{
+  "perturbations": 272,
+  "variants": {
+    "pearson_delta|control=overall": 0.6326821983086282,
+    "discrimination_l1|control=overall|effect=absolute|target=excluded|rank=argsort": 0.7346723615916955,
+    "discrimination_l1|control=overall|effect=absolute|target=excluded|rank=strict": 0.7346723615916955,
+    "discrimination_l1|control=overall|effect=absolute|target=included|rank=argsort": 0.7335369809688581,
+    "discrimination_l1|control=overall|effect=absolute|target=included|rank=strict": 0.7335369809688581,
+    "discrimination_l1|control=overall|effect=signed|target=excluded|rank=argsort": 0.8075259515570935,
+    "discrimination_l1|control=overall|effect=signed|target=excluded|rank=strict": 0.8075259515570935,
+    "discrimination_l1|control=overall|effect=signed|target=included|rank=argsort": 0.806971777681661,
+    "discrimination_l1|control=overall|effect=signed|target=included|rank=strict": 0.806971777681661,
+    "pearson_delta|control=matched": 0.6316601501120894,
+    "discrimination_l1|control=matched|effect=absolute|target=excluded|rank=argsort": 0.733280168685121,
+    "discrimination_l1|control=matched|effect=absolute|target=excluded|rank=strict": 0.733280168685121,
+    "discrimination_l1|control=matched|effect=absolute|target=included|rank=argsort": 0.7322258866782007,
+    "discrimination_l1|control=matched|effect=absolute|target=included|rank=strict": 0.7322258866782007,
+    "discrimination_l1|control=matched|effect=signed|target=excluded|rank=argsort": 0.8068771626297577,
+    "discrimination_l1|control=matched|effect=signed|target=excluded|rank=strict": 0.8068771626297577,
+    "discrimination_l1|control=matched|effect=signed|target=included|rank=argsort": 0.8061202422145328,
+    "discrimination_l1|control=matched|effect=signed|target=included|rank=strict": 0.8061202422145328
+  },
+  "mae": 0.022116802091646633
+}

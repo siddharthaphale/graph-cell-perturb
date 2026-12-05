@@ -1,0 +1,24 @@
+{
+  "upstream_revision": "2c52f27d5c4a03f679b203963bdbe1a8fe9d016d",
+  "release_cell_eval_version": "0.5.43",
+  "evaluator_versions": ["0.5.43", "0.6.8", "0.8.1"],
+  "upstream_scripts": {
+    "release-inference": "scripts/get_predictions.py",
+    "release-score": "scripts/run_cell_eval.py"
+  },
+  "evaluator_dependency_cutoffs": {
+    "0.6.8": "2026-01-17T00:00:00Z",
+    "0.8.1": "2026-06-30T00:00:00Z"
+  },
+  "release_scoring": {
+    "profile": "full", "de_method": "wilcoxon",
+    "skipped_metrics": ["pearson_edistance", "clustering_agreement"],
+    "perturbations": 272
+  },
+  "published_table_9": {
+    "pearson_delta": 0.6200, "mae_delta": 0.0220,
+    "discrimination_score_l1": 0.7014, "overlap_at_50": 0.2607,
+    "de_direction_match": 0.8663, "de_spearman_lfc_sig": 0.6745
+  },
+  "scope": "Historical post-test evaluator diagnostics with unchanged predictions; later evaluator versions cover global metrics only. DE uses upstream cell-eval 0.5.43. Table 1 equation correspondence was subsequently corrected."
+}

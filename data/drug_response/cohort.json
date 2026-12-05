@@ -1,0 +1,16 @@
+{
+  "artifact_sha256": {
+    "cell_line_groups.csv": "d179af994c9206640b3b19131aadefad71f771fee270ab3a1e94c349927f1cef",
+    "compound_groups.csv": "bdae55c157ddd936269e334efeef669dafb17b1b08a69b83129e9f0859d02523",
+    "query_control_cells.csv": "0316801ef19c83e485ac0e54fd0bf430a56e470dfade87e0408e1721ae149360",
+    "selected_cells.parquet": "0cae56a9d258f2b685fe0ac1ebcfb7fbb2f2703763bff06c646f2fee33612667",
+    "split_assignments.json": "f303817299fb2e36dafb798770fb150df28b22f05e3fc586a370ac4f3438f254",
+    "treatment_conditions.csv": "3a59e4efbf4a6ff6dfb4e83723c6577b89bb8ea654d28cc6d180437e8fe022b0"
+  },
+  "expression_values_included": false,
+  "source_file_sha256": {
+    "gene_metadata.parquet": "d6104d1ca570d94832be0d27ffe8b7e4e54cfd366c9080239219f9c406eb751c",
+    "shard_index.parquet": "2e3b22090fb5c7e1d1b6884ca5e92bd6330124d7fedb3e5e4ba0efedd8fd0054"
+  },
+  "source_revision": "349e2a55f5538a3e73b32a06c6bdd8e9e87011e8"
+}

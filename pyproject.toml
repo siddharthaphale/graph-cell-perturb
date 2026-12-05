@@ -1,0 +1,59 @@
+[project]
+name = "graph-perturbation-generalisation"
+version = "0.1.0"
+description = "Graph structure, biological information and generalisation in cell perturbation response prediction."
+readme = "README.md"
+license = "MIT"
+authors = [{name = "Joyce Lu"}, {name = "Siddharth Aphale"}, {name = "Jhankar Saxena"}]
+requires-python = ">=3.12"
+dependencies = [
+  "numpy==2.5.3",
+  "scipy==1.18.1",
+  "scikit-learn==1.9.1",
+  "torch==2.14.1",
+  "torch-geometric==2.8.0.post1",
+  "polars==2.0.0",
+  "pydantic>=2.10,<3",
+  "pyyaml>=6",
+  "threadpoolctl>=3.6",
+]
+
+[project.optional-dependencies]
+prepare = [
+  "rdkit==2026.9.1",
+  "pyarrow>=26.0.0",
+  "anndata==0.13.4",
+  "pandas",
+  "joblib",
+  "huggingface-hub>=2.2.0",
+  "h5py>=3.16",
+]
+analysis = ["matplotlib>=3.11.2", "ipykernel>=6.29"]
+
+[dependency-groups]
+dev = ["ruff==0.16.10", "nbformat>=5.10", "nbclient>=0.10"]
+
+[project.urls]
+Repository = "https://github.com/siddharthaphale/graph-cell-perturb"
+Issues = "https://github.com/siddharthaphale/graph-cell-perturb/issues"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/graphperturb"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "UP", "B"]
+ignore = ["B008"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["graphperturb"]
+
+[tool.ruff.format]
+quote-style = "double"

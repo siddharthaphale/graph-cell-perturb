@@ -1,0 +1,36 @@
+{
+  "cell_eval_version": "0.6.8",
+  "pair_signature": "(real: anndata._core.anndata.AnnData, pred: anndata._core.anndata.AnnData, pert_col: str, control_pert: str, embed_key: str | None = None) -> None",
+  "units": {
+    "adapert_seed1": {
+      "pearson_delta": 0.6218869460233702,
+      "mae": 0.02219258489360479,
+      "mae_delta": 0.02219258489360479,
+      "discrimination_score_l1": 0.8012408088235294
+    },
+    "adapert_seed2": {
+      "pearson_delta": 0.6240768468216213,
+      "mae": 0.02243710530478801,
+      "mae_delta": 0.02243710530478801,
+      "discrimination_score_l1": 0.8011732266435987
+    },
+    "adapert_seed3": {
+      "pearson_delta": 0.6326821967035935,
+      "mae": 0.02211680197643592,
+      "mae_delta": 0.02211680197643592,
+      "discrimination_score_l1": 0.8075259515570935
+    },
+    "training_mean": {
+      "pearson_delta": 0.39163155192473686,
+      "mae": 0.02636155241056966,
+      "mae_delta": 0.02636155241056966,
+      "discrimination_score_l1": 0.5054065743944638
+    },
+    "adapert_mean": {
+      "pearson_delta": 0.6262153298495283,
+      "mae": 0.02224883072494291,
+      "mae_delta": 0.02224883072494291,
+      "discrimination_score_l1": 0.8033133290080738
+    }
+  }
+}

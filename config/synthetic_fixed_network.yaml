@@ -1,0 +1,8 @@
+seed: 42
+repeats: 1
+steps: 1500
+learning_rates: [0.001, 0.0001]
+batch_size: 64
+fitting_rows: 256
+validation_rows: 256
+held_rows: 1024

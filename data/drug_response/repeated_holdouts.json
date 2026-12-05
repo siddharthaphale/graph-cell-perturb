@@ -1,0 +1,1060 @@
+{
+  "coverage": [
+    {
+      "fitting": 7,
+      "group": "parent_sha256:03ee89f11ca4a4c168cde13bf750339a6c5e9b384e080296a329fe70ca2b454f",
+      "outer": 0,
+      "task": "unseen_compound",
+      "validation": 3
+    },
+    {
+      "fitting": 6,
+      "group": "parent_sha256:07f4ab32053ef6fb3026eec448d5ae5decada8e14d822a96d2c8deb1c6920f20",
+      "outer": 1,
+      "task": "unseen_compound",
+      "validation": 3
+    },
+    {
+      "fitting": 8,
+      "group": "parent_sha256:14c7df7d1e83fa4e24ed85b157e397fc9daa4e002bd04182844735877f6f19a6",
+      "outer": 1,
+      "task": "unseen_compound",
+      "validation": 1
+    },
+    {
+      "fitting": 9,
+      "group": "parent_sha256:19abbfe29be8087844b2a87ac6ca80e4210975a608a92e4076d2f9c44d88daf1",
+      "outer": 1,
+      "task": "unseen_compound",
+      "validation": 0
+    },
+    {
+      "fitting": 7,
+      "group": "parent_sha256:288dca2c0779b0dca4d3ddd0fa49905f70aec43d045ee6caa7cca330ff8d1524",
+      "outer": 2,
+      "task": "unseen_compound",
+      "validation": 1
+    },
+    {
+      "fitting": 5,
+      "group": "parent_sha256:47e59459eb3fe06849524525b6285899d564c73e7ee0403ab81bddd244171658",
+      "outer": 5,
+      "task": "unseen_compound",
+      "validation": 0
+    },
+    {
+      "fitting": 5,
+      "group": "parent_sha256:48d865b5a18a0a808a050f9b92910f7a73e2c120d36161cb53756743a6339b6d",
+      "outer": 4,
+      "task": "unseen_compound",
+      "validation": 1
+    },
+    {
+      "fitting": 7,
+      "group": "parent_sha256:4cdb83680f9f3dfaa62a699157235d70c1a0894947ca02bad2e71434c2f5dfc9",
+      "outer": 2,
+      "task": "unseen_compound",
+      "validation": 1
+    },
+    {
+      "fitting": 6,
+      "group": "parent_sha256:64ea0c1a0edd331ccac8b074f3c1703eab63512bec5f34e27a79dcf899bf954f",
+      "outer": 2,
+      "task": "unseen_compound",
+      "validation": 2
+    },
+    {
+      "fitting": 5,
+      "group": "parent_sha256:68a684c2a344e27c73ab0da1ad89cb645013cc6d90b99514f08c1ad1d875cc02",
+      "outer": 3,
+      "task": "unseen_compound",
+      "validation": 2
+    },
+    {
+      "fitting": 8,
+      "group": "parent_sha256:798017a9e404dd47235c8d883ad10d6948ab1dfdb167de86e5840662fb9d5b49",
+      "outer": 1,
+      "task": "unseen_compound",
+      "validation": 1
+    },
+    {
+      "fitting": 3,
+      "group": "parent_sha256:952d4eb68fe7ff02293e74ed3f9195c7418f114a1675809b7b02fe4c59a301bf",
+      "outer": 1,
+      "task": "unseen_compound",
+      "validation": 6
+    },
+    {
+      "fitting": 4,
+      "group": "parent_sha256:9d576fff2779f29b8e462662d119ad576ae047ec3e5bb2b4116c48d59b521d35",
+      "outer": 5,
+      "task": "unseen_compound",
+      "validation": 1
+    },
+    {
+      "fitting": 8,
+      "group": "parent_sha256:b5e5f50ee10450907f30335f03ba303eb1cf2595ed2d3a873e19ccafea4d32a9",
+      "outer": 1,
+      "task": "unseen_compound",
+      "validation": 1
+    },
+    {
+      "fitting": 8,
+      "group": "parent_sha256:b82f416a4940940b437913a3396ad9d9588b35a465f78c7e87d7e4a0d2e82fed",
+      "outer": 2,
+      "task": "unseen_compound",
+      "validation": 0
+    },
+    {
+      "fitting": 6,
+      "group": "parent_sha256:bd7fbce48359bcdc85469e5a02872bab9f975bce824916639dc30196c8683b35",
+      "outer": 2,
+      "task": "unseen_compound",
+      "validation": 2
+    },
+    {
+      "fitting": 8,
+      "group": "parent_sha256:c135415625dda25ca3a2ca0553d2dd2a3bb21f3a0a70ed9ee6964bea59aa0bf6",
+      "outer": 1,
+      "task": "unseen_compound",
+      "validation": 1
+    },
+    {
+      "fitting": 5,
+      "group": "parent_sha256:cd3d5f9a84ef65b88d8c08775537d0f5425aedf8a2ba03968d5db00ca8099550",
+      "outer": 3,
+      "task": "unseen_compound",
+      "validation": 2
+    },
+    {
+      "fitting": 7,
+      "group": "parent_sha256:d173107033b604f8763c4b3e81c8d0ad88b1c1274c7c5aa74b194cde93c3404b",
+      "outer": 2,
+      "task": "unseen_compound",
+      "validation": 1
+    },
+    {
+      "fitting": 7,
+      "group": "parent_sha256:d37be8791e7583a7aa15fb5600b9454ba887499f1caec880e0eefbfc1edeef76",
+      "outer": 2,
+      "task": "unseen_compound",
+      "validation": 1
+    },
+    {
+      "fitting": 6,
+      "group": "parent_sha256:dd11c6fb4a11d32ef52767a0430858d6a856026fb8ea2e4183c0991e694dc9b2",
+      "outer": 3,
+      "task": "unseen_compound",
+      "validation": 1
+    },
+    {
+      "fitting": 5,
+      "group": "parent_sha256:f401d6242488c5ccb186b1b6c3098762bc2d8f15f1c17237783ff7f61553425f",
+      "outer": 2,
+      "task": "unseen_compound",
+      "validation": 3
+    },
+    {
+      "fitting": 6,
+      "group": "parent_sha256:f8898921d3ea0b385a2ef133b0e308ad656a9cc55753e10048ccd859002237ee",
+      "outer": 1,
+      "task": "unseen_compound",
+      "validation": 3
+    },
+    {
+      "fitting": 4,
+      "group": "parent_sha256:fc16bbb781f3ef2979df3f728f9466f28e71bed6b3cd1e35cbe177a4a5a61202",
+      "outer": 3,
+      "task": "unseen_compound",
+      "validation": 3
+    },
+    {
+      "fitting": 6,
+      "group": "CVCL_0006",
+      "outer": 1,
+      "task": "unseen_line",
+      "validation": 3
+    },
+    {
+      "fitting": 5,
+      "group": "CVCL_0028",
+      "outer": 3,
+      "task": "unseen_line",
+      "validation": 2
+    },
+    {
+      "fitting": 7,
+      "group": "CVCL_0152",
+      "outer": 0,
+      "task": "unseen_line",
+      "validation": 3
+    },
+    {
+      "fitting": 3,
+      "group": "CVCL_0293",
+      "outer": 4,
+      "task": "unseen_line",
+      "validation": 3
+    },
+    {
+      "fitting": 4,
+      "group": "CVCL_0334",
+      "outer": 2,
+      "task": "unseen_line",
+      "validation": 4
+    },
+    {
+      "fitting": 6,
+      "group": "CVCL_0359",
+      "outer": 4,
+      "task": "unseen_line",
+      "validation": 0
+    },
+    {
+      "fitting": 7,
+      "group": "CVCL_0366",
+      "outer": 1,
+      "task": "unseen_line",
+      "validation": 2
+    },
+    {
+      "fitting": 8,
+      "group": "CVCL_0371",
+      "outer": 1,
+      "task": "unseen_line",
+      "validation": 1
+    },
+    {
+      "fitting": 5,
+      "group": "CVCL_0428",
+      "outer": 2,
+      "task": "unseen_line",
+      "validation": 3
+    },
+    {
+      "fitting": 7,
+      "group": "CVCL_0459",
+      "outer": 1,
+      "task": "unseen_line",
+      "validation": 2
+    },
+    {
+      "fitting": 6,
+      "group": "CVCL_0480",
+      "outer": 1,
+      "task": "unseen_line",
+      "validation": 3
+    },
+    {
+      "fitting": 5,
+      "group": "CVCL_0486",
+      "outer": 5,
+      "task": "unseen_line",
+      "validation": 0
+    },
+    {
+      "fitting": 6,
+      "group": "CVCL_1056",
+      "outer": 1,
+      "task": "unseen_line",
+      "validation": 3
+    },
+    {
+      "fitting": 7,
+      "group": "CVCL_1094",
+      "outer": 3,
+      "task": "unseen_line",
+      "validation": 0
+    },
+    {
+      "fitting": 9,
+      "group": "CVCL_1285",
+      "outer": 0,
+      "task": "unseen_line",
+      "validation": 1
+    },
+    {
+      "fitting": 6,
+      "group": "CVCL_1478",
+      "outer": 3,
+      "task": "unseen_line",
+      "validation": 1
+    },
+    {
+      "fitting": 8,
+      "group": "CVCL_1495",
+      "outer": 1,
+      "task": "unseen_line",
+      "validation": 1
+    },
+    {
+      "fitting": 8,
+      "group": "CVCL_1517",
+      "outer": 0,
+      "task": "unseen_line",
+      "validation": 2
+    },
+    {
+      "fitting": 6,
+      "group": "CVCL_1547",
+      "outer": 3,
+      "task": "unseen_line",
+      "validation": 1
+    },
+    {
+      "fitting": 7,
+      "group": "CVCL_1550",
+      "outer": 1,
+      "task": "unseen_line",
+      "validation": 2
+    },
+    {
+      "fitting": 6,
+      "group": "CVCL_1693",
+      "outer": 2,
+      "task": "unseen_line",
+      "validation": 2
+    },
+    {
+      "fitting": 8,
+      "group": "CVCL_1731",
+      "outer": 1,
+      "task": "unseen_line",
+      "validation": 1
+    }
+  ],
+  "coverage_sha256": "6183d58781d4a3960523b490aab7e8c9f68d6d5c91101175c6298b0524d6dd71",
+  "prepared_data_reuse": "None across task partitions: refit gene selection and transforms and rebuild graph inputs separately for every task/repetition; retain original extraction, selected cells, public sources and query-control identities.",
+  "query_controls_byte_identical": true,
+  "randomness": {
+    "allocation": "sorted unique groups; first outer_count, next validation_count, remainder fitting; no redraws or stratification",
+    "bit_generator": "PCG64",
+    "derivation": "master.spawn(repetitions); each child.spawn(4) in compound, origin, optimization, permutation order; permutation child.spawn(2) in unseen_compound, unseen_line order; generate_state(1, uint32) supplies each recorded generator seed",
+    "numpy_version": "2.5.3",
+    "optimization_seed_scope": "one independently drawn seed per repetition, shared across both tasks and all neural arms",
+    "seed_sequence": "numpy.random.SeedSequence"
+  },
+  "repetitions": [
+    {
+      "artifact_sha256": {
+        "cell_line_groups.csv": "865af7cd5b9c83ed13c6f79a4954085d9daa30cdce781f97333837c885754378",
+        "compound_groups.csv": "5edbad83487236cdd53439e78d3525706d02204e265afffc849d74bd02303399",
+        "query_control_cells.csv": "0316801ef19c83e485ac0e54fd0bf430a56e470dfade87e0408e1721ae149360",
+        "split_assignments.json": "100b30169d79c10aaec4bcdadf9a5a8dbeb972cd452a5829a27417777b5eb561",
+        "treatment_conditions.csv": "165b878d9b7cdfab8b3e0b23dae4a267d80f283e9efa1d5b31a6bb3b09274645"
+      },
+      "directory": "repetition_001",
+      "population_counts": {
+        "unseen_compound": {
+          "fitting": 660,
+          "outer": 220,
+          "validation": 176
+        },
+        "unseen_line": {
+          "fitting": 672,
+          "outer": 192,
+          "validation": 192
+        }
+      },
+      "seeds": {
+        "compound_partition": {
+          "seed": 1283836267,
+          "spawn_key": [
+            0,
+            0
+          ]
+        },
+        "optimization": {
+          "seed": 1492809659,
+          "spawn_key": [
+            0,
+            2
+          ]
+        },
+        "origin_partition": {
+          "seed": 1924262372,
+          "spawn_key": [
+            0,
+            1
+          ]
+        },
+        "prediction_permutations": {
+          "unseen_compound": {
+            "seed": 2284862935,
+            "spawn_key": [
+              0,
+              3,
+              0
+            ]
+          },
+          "unseen_line": {
+            "seed": 2161169340,
+            "spawn_key": [
+              0,
+              3,
+              1
+            ]
+          }
+        },
+        "repetition": 1,
+        "spawn_key": [
+          0
+        ]
+      }
+    },
+    {
+      "artifact_sha256": {
+        "cell_line_groups.csv": "67d835f0800b98000d3dbc1a00f760d2c1f336295eb467de93d488185b65756e",
+        "compound_groups.csv": "62b64129d4324f529155f3e9a4f382a81607f7d782c068dd5162a82d6eeb0b59",
+        "query_control_cells.csv": "0316801ef19c83e485ac0e54fd0bf430a56e470dfade87e0408e1721ae149360",
+        "split_assignments.json": "c647e07d0618199529efaa2f38d6a928728135d68b136a804aa6a6f7a2f8a61d",
+        "treatment_conditions.csv": "8b64a674254fd1efa2c495bb5cb08c45d76b4a345a48bf89a989632e291dc473"
+      },
+      "directory": "repetition_002",
+      "population_counts": {
+        "unseen_compound": {
+          "fitting": 660,
+          "outer": 220,
+          "validation": 176
+        },
+        "unseen_line": {
+          "fitting": 672,
+          "outer": 192,
+          "validation": 192
+        }
+      },
+      "seeds": {
+        "compound_partition": {
+          "seed": 504223281,
+          "spawn_key": [
+            1,
+            0
+          ]
+        },
+        "optimization": {
+          "seed": 3244865937,
+          "spawn_key": [
+            1,
+            2
+          ]
+        },
+        "origin_partition": {
+          "seed": 3450455751,
+          "spawn_key": [
+            1,
+            1
+          ]
+        },
+        "prediction_permutations": {
+          "unseen_compound": {
+            "seed": 1119120470,
+            "spawn_key": [
+              1,
+              3,
+              0
+            ]
+          },
+          "unseen_line": {
+            "seed": 3719464360,
+            "spawn_key": [
+              1,
+              3,
+              1
+            ]
+          }
+        },
+        "repetition": 2,
+        "spawn_key": [
+          1
+        ]
+      }
+    },
+    {
+      "artifact_sha256": {
+        "cell_line_groups.csv": "ecc557c6adbb5e0126128ff087a916893b5bb00b2c24ec34d565889a061300d7",
+        "compound_groups.csv": "e27173d60babb6bd92c5d2d457a05b4cdd9786c65667f96452ff70ada2a4eff1",
+        "query_control_cells.csv": "0316801ef19c83e485ac0e54fd0bf430a56e470dfade87e0408e1721ae149360",
+        "split_assignments.json": "6694155916fdd2ee2ef15857ed2424a3ad9201162b89f7a875d8cb235ccdaa01",
+        "treatment_conditions.csv": "56fc0b9205cff1dd4ff9adf9c691a7bd85d10b8879400ec128f6077bd8b826eb"
+      },
+      "directory": "repetition_003",
+      "population_counts": {
+        "unseen_compound": {
+          "fitting": 660,
+          "outer": 220,
+          "validation": 176
+        },
+        "unseen_line": {
+          "fitting": 672,
+          "outer": 192,
+          "validation": 192
+        }
+      },
+      "seeds": {
+        "compound_partition": {
+          "seed": 3049046648,
+          "spawn_key": [
+            2,
+            0
+          ]
+        },
+        "optimization": {
+          "seed": 1422160995,
+          "spawn_key": [
+            2,
+            2
+          ]
+        },
+        "origin_partition": {
+          "seed": 2445264396,
+          "spawn_key": [
+            2,
+            1
+          ]
+        },
+        "prediction_permutations": {
+          "unseen_compound": {
+            "seed": 1229161179,
+            "spawn_key": [
+              2,
+              3,
+              0
+            ]
+          },
+          "unseen_line": {
+            "seed": 508323872,
+            "spawn_key": [
+              2,
+              3,
+              1
+            ]
+          }
+        },
+        "repetition": 3,
+        "spawn_key": [
+          2
+        ]
+      }
+    },
+    {
+      "artifact_sha256": {
+        "cell_line_groups.csv": "0947118327eab6b07866d9fac0f8a153f42906b53df178681243001706b00fa2",
+        "compound_groups.csv": "9940b631784e9bd8e10dcf5419f5faf2d91da1e15b2a5e5f99fbb8b349cf269b",
+        "query_control_cells.csv": "0316801ef19c83e485ac0e54fd0bf430a56e470dfade87e0408e1721ae149360",
+        "split_assignments.json": "13e1d4550b872a97df693267dec37da99eba7c7b9e16cb03ffa1e1d426513eb4",
+        "treatment_conditions.csv": "baa0218e81be84ecfd8cbc7907da5a50d8c0b581fabc563d932eb5a4c4893be6"
+      },
+      "directory": "repetition_004",
+      "population_counts": {
+        "unseen_compound": {
+          "fitting": 660,
+          "outer": 220,
+          "validation": 176
+        },
+        "unseen_line": {
+          "fitting": 672,
+          "outer": 192,
+          "validation": 192
+        }
+      },
+      "seeds": {
+        "compound_partition": {
+          "seed": 1363747346,
+          "spawn_key": [
+            3,
+            0
+          ]
+        },
+        "optimization": {
+          "seed": 4280231295,
+          "spawn_key": [
+            3,
+            2
+          ]
+        },
+        "origin_partition": {
+          "seed": 219611546,
+          "spawn_key": [
+            3,
+            1
+          ]
+        },
+        "prediction_permutations": {
+          "unseen_compound": {
+            "seed": 1659828642,
+            "spawn_key": [
+              3,
+              3,
+              0
+            ]
+          },
+          "unseen_line": {
+            "seed": 4066499037,
+            "spawn_key": [
+              3,
+              3,
+              1
+            ]
+          }
+        },
+        "repetition": 4,
+        "spawn_key": [
+          3
+        ]
+      }
+    },
+    {
+      "artifact_sha256": {
+        "cell_line_groups.csv": "1146a560ac97e1422730733055fb02b4384fe5ac64cccccaef355764c43738cf",
+        "compound_groups.csv": "695553b1d7200f5f49f4e6d9866bed44a7b720be1b3bf75a2ee03b43b6d4e32e",
+        "query_control_cells.csv": "0316801ef19c83e485ac0e54fd0bf430a56e470dfade87e0408e1721ae149360",
+        "split_assignments.json": "1dd727f1da636e804a90689af71484096312c8346857351b9fe413bc40bd0282",
+        "treatment_conditions.csv": "7d9fc3d95e0366f2d1c42231838e845b2837370974d717dfd79d8db9facd10da"
+      },
+      "directory": "repetition_005",
+      "population_counts": {
+        "unseen_compound": {
+          "fitting": 660,
+          "outer": 220,
+          "validation": 176
+        },
+        "unseen_line": {
+          "fitting": 672,
+          "outer": 192,
+          "validation": 192
+        }
+      },
+      "seeds": {
+        "compound_partition": {
+          "seed": 4059150541,
+          "spawn_key": [
+            4,
+            0
+          ]
+        },
+        "optimization": {
+          "seed": 36544822,
+          "spawn_key": [
+            4,
+            2
+          ]
+        },
+        "origin_partition": {
+          "seed": 4181340372,
+          "spawn_key": [
+            4,
+            1
+          ]
+        },
+        "prediction_permutations": {
+          "unseen_compound": {
+            "seed": 146272249,
+            "spawn_key": [
+              4,
+              3,
+              0
+            ]
+          },
+          "unseen_line": {
+            "seed": 3427369887,
+            "spawn_key": [
+              4,
+              3,
+              1
+            ]
+          }
+        },
+        "repetition": 5,
+        "spawn_key": [
+          4
+        ]
+      }
+    },
+    {
+      "artifact_sha256": {
+        "cell_line_groups.csv": "5c1adadb26f1250d27ac8f5c9fa0a8a3b678ecf16d7414fc1ca92f44d89f7d6e",
+        "compound_groups.csv": "42638069133bd224f510d4dbd3d4a462ea439030c5786a38a3afefb380fc06ca",
+        "query_control_cells.csv": "0316801ef19c83e485ac0e54fd0bf430a56e470dfade87e0408e1721ae149360",
+        "split_assignments.json": "45462b8682f6240a7ee8e59b45c97b85c9d3e4e7ca6699181ac403729676096c",
+        "treatment_conditions.csv": "5606c9c2f30ed94fc3d90b6209c6bdd2d30b5dc7a0cec3a612ed69127d04d0a9"
+      },
+      "directory": "repetition_006",
+      "population_counts": {
+        "unseen_compound": {
+          "fitting": 660,
+          "outer": 220,
+          "validation": 176
+        },
+        "unseen_line": {
+          "fitting": 672,
+          "outer": 192,
+          "validation": 192
+        }
+      },
+      "seeds": {
+        "compound_partition": {
+          "seed": 2381416945,
+          "spawn_key": [
+            5,
+            0
+          ]
+        },
+        "optimization": {
+          "seed": 2907518934,
+          "spawn_key": [
+            5,
+            2
+          ]
+        },
+        "origin_partition": {
+          "seed": 3946820649,
+          "spawn_key": [
+            5,
+            1
+          ]
+        },
+        "prediction_permutations": {
+          "unseen_compound": {
+            "seed": 2754670216,
+            "spawn_key": [
+              5,
+              3,
+              0
+            ]
+          },
+          "unseen_line": {
+            "seed": 1044902579,
+            "spawn_key": [
+              5,
+              3,
+              1
+            ]
+          }
+        },
+        "repetition": 6,
+        "spawn_key": [
+          5
+        ]
+      }
+    },
+    {
+      "artifact_sha256": {
+        "cell_line_groups.csv": "e303e9c20042fe5770952fb1c138bee0da4ac32009e09fd08b302d73af907549",
+        "compound_groups.csv": "7ee7148d549dd3f8f9225de0e01420284bfef67c2cc7a20aa6548fbed07c7ae9",
+        "query_control_cells.csv": "0316801ef19c83e485ac0e54fd0bf430a56e470dfade87e0408e1721ae149360",
+        "split_assignments.json": "93936fedf92bebe519ff08b3246a35ba654564aa26aaf852f7171316c8a2bee4",
+        "treatment_conditions.csv": "149ef595e7e263dea21f86fc6f408fe60120b7f0181f337cc5dfb251192f40e6"
+      },
+      "directory": "repetition_007",
+      "population_counts": {
+        "unseen_compound": {
+          "fitting": 660,
+          "outer": 220,
+          "validation": 176
+        },
+        "unseen_line": {
+          "fitting": 672,
+          "outer": 192,
+          "validation": 192
+        }
+      },
+      "seeds": {
+        "compound_partition": {
+          "seed": 930143749,
+          "spawn_key": [
+            6,
+            0
+          ]
+        },
+        "optimization": {
+          "seed": 2632716318,
+          "spawn_key": [
+            6,
+            2
+          ]
+        },
+        "origin_partition": {
+          "seed": 2651374191,
+          "spawn_key": [
+            6,
+            1
+          ]
+        },
+        "prediction_permutations": {
+          "unseen_compound": {
+            "seed": 2147938571,
+            "spawn_key": [
+              6,
+              3,
+              0
+            ]
+          },
+          "unseen_line": {
+            "seed": 3343171159,
+            "spawn_key": [
+              6,
+              3,
+              1
+            ]
+          }
+        },
+        "repetition": 7,
+        "spawn_key": [
+          6
+        ]
+      }
+    },
+    {
+      "artifact_sha256": {
+        "cell_line_groups.csv": "a889bd86c83136203fc08481011823ac67f081b243e1bef94af84e29891ad99b",
+        "compound_groups.csv": "9d1e05d1409e388fd6ac0404e940080eca62f11729e63f59ba33a57da3564f66",
+        "query_control_cells.csv": "0316801ef19c83e485ac0e54fd0bf430a56e470dfade87e0408e1721ae149360",
+        "split_assignments.json": "45e1fd4827372228b2877b7965c5978b8871fab375b3bb858b0ac5e7826aaa42",
+        "treatment_conditions.csv": "de6f0e3364665c1e36de414b62fd99b5caa7be9ce36b647b29cea5e7571b7fd0"
+      },
+      "directory": "repetition_008",
+      "population_counts": {
+        "unseen_compound": {
+          "fitting": 660,
+          "outer": 220,
+          "validation": 176
+        },
+        "unseen_line": {
+          "fitting": 672,
+          "outer": 192,
+          "validation": 192
+        }
+      },
+      "seeds": {
+        "compound_partition": {
+          "seed": 3836508761,
+          "spawn_key": [
+            7,
+            0
+          ]
+        },
+        "optimization": {
+          "seed": 606270872,
+          "spawn_key": [
+            7,
+            2
+          ]
+        },
+        "origin_partition": {
+          "seed": 3713747772,
+          "spawn_key": [
+            7,
+            1
+          ]
+        },
+        "prediction_permutations": {
+          "unseen_compound": {
+            "seed": 2199543074,
+            "spawn_key": [
+              7,
+              3,
+              0
+            ]
+          },
+          "unseen_line": {
+            "seed": 61424592,
+            "spawn_key": [
+              7,
+              3,
+              1
+            ]
+          }
+        },
+        "repetition": 8,
+        "spawn_key": [
+          7
+        ]
+      }
+    },
+    {
+      "artifact_sha256": {
+        "cell_line_groups.csv": "3a2c6e1de45b7fe39fcb3af997027595a17347447040b666fccd8252398daa8b",
+        "compound_groups.csv": "9e6afe56c6cb2f9460223e208add3c375ecacb753a28a57bd382f5ebd9006004",
+        "query_control_cells.csv": "0316801ef19c83e485ac0e54fd0bf430a56e470dfade87e0408e1721ae149360",
+        "split_assignments.json": "3f9319c99452fe98563187c1ec17e09ecfbeef065dedafcc993f95f8fa16bce2",
+        "treatment_conditions.csv": "00239ed29c00c085162786f78798d17458fb1cbe2eef3552a29e6fc3cabcd64d"
+      },
+      "directory": "repetition_009",
+      "population_counts": {
+        "unseen_compound": {
+          "fitting": 660,
+          "outer": 220,
+          "validation": 176
+        },
+        "unseen_line": {
+          "fitting": 672,
+          "outer": 192,
+          "validation": 192
+        }
+      },
+      "seeds": {
+        "compound_partition": {
+          "seed": 1174096260,
+          "spawn_key": [
+            8,
+            0
+          ]
+        },
+        "optimization": {
+          "seed": 1391379348,
+          "spawn_key": [
+            8,
+            2
+          ]
+        },
+        "origin_partition": {
+          "seed": 2229245954,
+          "spawn_key": [
+            8,
+            1
+          ]
+        },
+        "prediction_permutations": {
+          "unseen_compound": {
+            "seed": 2535223720,
+            "spawn_key": [
+              8,
+              3,
+              0
+            ]
+          },
+          "unseen_line": {
+            "seed": 2480310427,
+            "spawn_key": [
+              8,
+              3,
+              1
+            ]
+          }
+        },
+        "repetition": 9,
+        "spawn_key": [
+          8
+        ]
+      }
+    },
+    {
+      "artifact_sha256": {
+        "cell_line_groups.csv": "83126286baeb6edf8305c83999dbde517d0af67bd009efca561e7526461654f5",
+        "compound_groups.csv": "237d2b61909aca4b9833dc459e88cc231ebc8c5171d00a2fad5fb16ada3cf6b5",
+        "query_control_cells.csv": "0316801ef19c83e485ac0e54fd0bf430a56e470dfade87e0408e1721ae149360",
+        "split_assignments.json": "a3900ab3eab3f714e7eab7ce0541d92a6c7d0e63560d8f80e641d5209a4eb72c",
+        "treatment_conditions.csv": "31bd500d176aecdb9f48375b3961587181010bdaf1542cbe89b46f0232f9375d"
+      },
+      "directory": "repetition_010",
+      "population_counts": {
+        "unseen_compound": {
+          "fitting": 660,
+          "outer": 220,
+          "validation": 176
+        },
+        "unseen_line": {
+          "fitting": 672,
+          "outer": 192,
+          "validation": 192
+        }
+      },
+      "seeds": {
+        "compound_partition": {
+          "seed": 1072935389,
+          "spawn_key": [
+            9,
+            0
+          ]
+        },
+        "optimization": {
+          "seed": 653437871,
+          "spawn_key": [
+            9,
+            2
+          ]
+        },
+        "origin_partition": {
+          "seed": 2716347248,
+          "spawn_key": [
+            9,
+            1
+          ]
+        },
+        "prediction_permutations": {
+          "unseen_compound": {
+            "seed": 2165693751,
+            "spawn_key": [
+              9,
+              3,
+              0
+            ]
+          },
+          "unseen_line": {
+            "seed": 1151019281,
+            "spawn_key": [
+              9,
+              3,
+              1
+            ]
+          }
+        },
+        "repetition": 10,
+        "spawn_key": [
+          9
+        ]
+      }
+    }
+  ],
+  "response_values_read": false,
+  "schema_version": "mean_response_repetitions_1",
+  "settings": {
+    "compound_groups": {
+      "fitting": 15,
+      "outer": 5,
+      "validation": 4
+    },
+    "control_wells_per_context": 2,
+    "master_seed": 20261130,
+    "origin_groups": {
+      "fitting": 14,
+      "outer": 4,
+      "validation": 4
+    },
+    "prediction_permutations": 1000,
+    "query_cells_per_well": 128,
+    "repetitions": 10
+  },
+  "sources": {
+    "cell_line_groups.csv": {
+      "path": "cell_line_groups.csv",
+      "sha256": "d179af994c9206640b3b19131aadefad71f771fee270ab3a1e94c349927f1cef",
+      "size_bytes": 2733
+    },
+    "cohort.json": {
+      "path": "cohort.json",
+      "sha256": "d7f25c5c85e9d0113e3ac134e9760d79db2a79d37bf0ada78309e94f957021f5",
+      "size_bytes": 942
+    },
+    "compound_groups.csv": {
+      "path": "compound_groups.csv",
+      "sha256": "bdae55c157ddd936269e334efeef669dafb17b1b08a69b83129e9f0859d02523",
+      "size_bytes": 5221
+    },
+    "query_control_cells.csv": {
+      "path": "query_control_cells.csv",
+      "sha256": "0316801ef19c83e485ac0e54fd0bf430a56e470dfade87e0408e1721ae149360",
+      "size_bytes": 660769
+    },
+    "split_assignments.json": {
+      "path": "split_assignments.json",
+      "sha256": "f303817299fb2e36dafb798770fb150df28b22f05e3fc586a370ac4f3438f254",
+      "size_bytes": 30243
+    },
+    "treatment_conditions.csv": {
+      "path": "treatment_conditions.csv",
+      "sha256": "3a59e4efbf4a6ff6dfb4e83723c6577b89bb8ea654d28cc6d180437e8fe022b0",
+      "size_bytes": 170325
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "artifact_sha256": {
+    "cell_line_groups.csv": "3e6be8a64137952a45923fa49879d96f7ccef5a9bee3359ae24d8e2ffe339ca1",
+    "compound_groups.csv": "66ea393cc79d96fe37d07be1da5b836277da5f75328d3d4a59d1548cd42f568b",
+    "control_well_roles.csv": "6d333bd764a082d2fe45eedef35b8341ace80d050c64d7518a915a5ffc845467",
+    "selected_cells.parquet": "182779a0fd0e0354cdbb7d3eb8fd39ac84bd01f30a5d02636bdc60b39958cc73",
+    "training_cells.parquet": "2737e8d5f5a893337529383d8dd72e85a59217a87a7cda6f53a6723ade2e93ec",
+    "treatment_conditions.csv": "3c30f4968fe7cc7c43f9cb35498dd3ad804a386fffec3c4914fe19b3595d3606"
+  },
+  "exposure_hours": 24,
+  "master_seed": 2026113002,
+  "namespace": 200,
+  "nested_training_compound_group_counts": [
+    8,
+    16,
+    32,
+    51
+  ],
+  "nested_training_origin_counts": [
+    6,
+    12,
+    22
+  ],
+  "source_file_sha256": {
+    "gene_metadata.parquet": "d6104d1ca570d94832be0d27ffe8b7e4e54cfd366c9080239219f9c406eb751c",
+    "shard_index.parquet": "2e3b22090fb5c7e1d1b6884ca5e92bd6330124d7fedb3e5e4ba0efedd8fd0054"
+  },
+  "source_revision": "349e2a55f5538a3e73b32a06c6bdd8e9e87011e8",
+  "split_counts": [
+    {
+      "len": 17,
+      "split": "outer"
+    },
+    {
+      "len": 51,
+      "split": "train"
+    },
+    {
+      "len": 17,
+      "split": "validation"
+    }
+  ],
+  "status": "frozen_metadata_memberships",
+  "training_cell_depth_levels": [
+    64,
+    128,
+    256,
+    512
+  ]
+}

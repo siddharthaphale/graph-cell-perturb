@@ -1,0 +1,2650 @@
+{
+  "schema_version": "k562_neighbor_figure_1",
+  "status": "complete",
+  "summary": {
+    "query_count": 272,
+    "eligible_training_count": 728,
+    "unreachable_queries": 4,
+    "missing_graph_nodes": 0,
+    "coverage_bins": {
+      "training_neighbors_1hop": {
+        "0": {
+          "focal_rmse": {
+            "n": 30,
+            "undefined": 0,
+            "mean": 0.03882264050599501,
+            "interval": [
+              0.034763232418103925,
+              0.04298987882784901
+            ]
+          },
+          "gain_vs_genept_retrieval": {
+            "n": 30,
+            "undefined": 0,
+            "mean": -0.003495592940194832,
+            "interval": [
+              -0.007339503933841574,
+              -0.00020928521191643218
+            ]
+          },
+          "gain_vs_training_mean": {
+            "n": 30,
+            "undefined": 0,
+            "mean": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "gain_vs_rewired_retrieval": {
+            "n": 30,
+            "undefined": 0,
+            "mean": 8.0953762212251e-19,
+            "interval": [
+              -1.1564823173178714e-19,
+              1.8503717077085942e-18
+            ]
+          }
+        },
+        "1": {
+          "focal_rmse": {
+            "n": 28,
+            "undefined": 0,
+            "mean": 0.0461444063075099,
+            "interval": [
+              0.039004496631010646,
+              0.0541085029916668
+            ]
+          },
+          "gain_vs_genept_retrieval": {
+            "n": 28,
+            "undefined": 0,
+            "mean": -0.008097389106874278,
+            "interval": [
+              -0.014578125491931862,
+              -0.0026258047821887697
+            ]
+          },
+          "gain_vs_training_mean": {
+            "n": 28,
+            "undefined": 0,
+            "mean": -0.009943838885612096,
+            "interval": [
+              -0.016302300100082674,
+              -0.004497302133784192
+            ]
+          },
+          "gain_vs_rewired_retrieval": {
+            "n": 28,
+            "undefined": 0,
+            "mean": -0.009943838885612096,
+            "interval": [
+              -0.016302300100082674,
+              -0.004497302133784192
+            ]
+          }
+        },
+        "2-4": {
+          "focal_rmse": {
+            "n": 83,
+            "undefined": 0,
+            "mean": 0.03787546268493609,
+            "interval": [
+              0.03505341229912099,
+              0.0409944948887488
+            ]
+          },
+          "gain_vs_genept_retrieval": {
+            "n": 83,
+            "undefined": 0,
+            "mean": 0.0010110023717035937,
+            "interval": [
+              -0.0009766495009474027,
+              0.003029290768966026
+            ]
+          },
+          "gain_vs_training_mean": {
+            "n": 83,
+            "undefined": 0,
+            "mean": 0.0024477730669114272,
+            "interval": [
+              -0.0002514416032479747,
+              0.005061934829617652
+            ]
+          },
+          "gain_vs_rewired_retrieval": {
+            "n": 83,
+            "undefined": 0,
+            "mean": 0.0024477730669114272,
+            "interval": [
+              -0.0002514416032479743,
+              0.005061934829617652
+            ]
+          }
+        },
+        "5+": {
+          "focal_rmse": {
+            "n": 131,
+            "undefined": 0,
+            "mean": 0.037821834726768,
+            "interval": [
+              0.035731106605935314,
+              0.03996204471421182
+            ]
+          },
+          "gain_vs_genept_retrieval": {
+            "n": 131,
+            "undefined": 0,
+            "mean": 0.0031947802047665834,
+            "interval": [
+              0.0018731986937270003,
+              0.004542041041446182
+            ]
+          },
+          "gain_vs_training_mean": {
+            "n": 131,
+            "undefined": 0,
+            "mean": 0.012164074730656392,
+            "interval": [
+              0.010532186369705853,
+              0.013778655863588563
+            ]
+          },
+          "gain_vs_rewired_retrieval": {
+            "n": 131,
+            "undefined": 0,
+            "mean": 0.012164074730656392,
+            "interval": [
+              0.010532186369705853,
+              0.013778655863588564
+            ]
+          }
+        }
+      },
+      "training_neighbors_2hop": {
+        "0": {
+          "focal_rmse": {
+            "n": 4,
+            "undefined": 0,
+            "mean": 0.0587069273439294,
+            "interval": [
+              0.05589614587767354,
+              0.061404280242807356
+            ]
+          },
+          "gain_vs_genept_retrieval": {
+            "n": 4,
+            "undefined": 0,
+            "mean": -0.026555119993137255,
+            "interval": [
+              -0.031925192279671326,
+              -0.021185047706603188
+            ]
+          },
+          "gain_vs_training_mean": {
+            "n": 4,
+            "undefined": 0,
+            "mean": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "gain_vs_rewired_retrieval": {
+            "n": 4,
+            "undefined": 0,
+            "mean": 1.734723475976807e-18,
+            "interval": [
+              -3.469446951953614e-18,
+              6.938893903907228e-18
+            ]
+          }
+        },
+        "1": {
+          "focal_rmse": {
+            "n": 2,
+            "undefined": 0,
+            "mean": 0.03282620995345471,
+            "interval": [
+              0.027485628781711163,
+              0.03816679112519827
+            ]
+          },
+          "gain_vs_genept_retrieval": {
+            "n": 2,
+            "undefined": 0,
+            "mean": 0.0029117701694260385,
+            "interval": [
+              0.0010644401829712838,
+              0.004759100155880793
+            ]
+          },
+          "gain_vs_training_mean": {
+            "n": 2,
+            "undefined": 0,
+            "mean": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "gain_vs_rewired_retrieval": {
+            "n": 2,
+            "undefined": 0,
+            "mean": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "2-4": {
+          "focal_rmse": {
+            "n": 10,
+            "undefined": 0,
+            "mean": 0.030669549301865794,
+            "interval": [
+              0.02473399920661157,
+              0.03777974435821183
+            ]
+          },
+          "gain_vs_genept_retrieval": {
+            "n": 10,
+            "undefined": 0,
+            "mean": 0.0008727218971598397,
+            "interval": [
+              -0.0011472083947102732,
+              0.00305545548378624
+            ]
+          },
+          "gain_vs_training_mean": {
+            "n": 10,
+            "undefined": 0,
+            "mean": 0.00027907894209047224,
+            "interval": [
+              -0.0015412730864148906,
+              0.002186408004732893
+            ]
+          },
+          "gain_vs_rewired_retrieval": {
+            "n": 10,
+            "undefined": 0,
+            "mean": 0.0002790789420904726,
+            "interval": [
+              -0.001541273086414889,
+              0.002186408004732893
+            ]
+          }
+        },
+        "5+": {
+          "focal_rmse": {
+            "n": 256,
+            "undefined": 0,
+            "mean": 0.038858870006035724,
+            "interval": [
+              0.03710811629613235,
+              0.04069601432560529
+            ]
+          },
+          "gain_vs_genept_retrieval": {
+            "n": 256,
+            "undefined": 0,
+            "mean": 0.0010254079732015414,
+            "interval": [
+              -0.0002500701446540454,
+              0.002250679792717774
+            ]
+          },
+          "gain_vs_training_mean": {
+            "n": 256,
+            "undefined": 0,
+            "mean": 0.005919690140826533,
+            "interval": [
+              0.004204412931711807,
+              0.007519771475823315
+            ]
+          },
+          "gain_vs_rewired_retrieval": {
+            "n": 256,
+            "undefined": 0,
+            "mean": 0.005919690140826533,
+            "interval": [
+              0.004204412931711807,
+              0.007519771475823315
+            ]
+          }
+        }
+      }
+    },
+    "associations": {
+      "training_neighbors_1hop": {
+        "focal_rmse": {
+          "n": 272,
+          "undefined": 0,
+          "spearman_rho": -0.020180284366630004
+        },
+        "gain_vs_genept_retrieval": {
+          "n": 272,
+          "undefined": 0,
+          "spearman_rho": 0.22697956075418058
+        },
+        "gain_vs_training_mean": {
+          "n": 272,
+          "undefined": 0,
+          "spearman_rho": 0.6096172608270338
+        },
+        "gain_vs_rewired_retrieval": {
+          "n": 272,
+          "undefined": 0,
+          "spearman_rho": 0.6094185144901236
+        }
+      },
+      "training_neighbors_2hop": {
+        "focal_rmse": {
+          "n": 272,
+          "undefined": 0,
+          "spearman_rho": 0.1467419487539716
+        },
+        "gain_vs_genept_retrieval": {
+          "n": 272,
+          "undefined": 0,
+          "spearman_rho": 0.07385275111872922
+        },
+        "gain_vs_training_mean": {
+          "n": 272,
+          "undefined": 0,
+          "spearman_rho": 0.35635181267781074
+        },
+        "gain_vs_rewired_retrieval": {
+          "n": 272,
+          "undefined": 0,
+          "spearman_rho": 0.35598534149162203
+        }
+      },
+      "nearest_training_distance": {
+        "focal_rmse": {
+          "n": 268,
+          "undefined": 4,
+          "spearman_rho": -0.04024958887046363
+        },
+        "gain_vs_genept_retrieval": {
+          "n": 268,
+          "undefined": 4,
+          "spearman_rho": -0.08685437598363205
+        },
+        "gain_vs_training_mean": {
+          "n": 268,
+          "undefined": 4,
+          "spearman_rho": -0.23736897040137442
+        },
+        "gain_vs_rewired_retrieval": {
+          "n": 268,
+          "undefined": 4,
+          "spearman_rho": -0.23733565123886788
+        }
+      },
+      "response_dispersion_1hop": {
+        "focal_rmse": {
+          "n": 214,
+          "undefined": 58,
+          "spearman_rho": 0.4624344944314372
+        },
+        "gain_vs_genept_retrieval": {
+          "n": 214,
+          "undefined": 58,
+          "spearman_rho": -0.09062581982409958
+        },
+        "gain_vs_training_mean": {
+          "n": 214,
+          "undefined": 58,
+          "spearman_rho": -0.1084755994339711
+        },
+        "gain_vs_rewired_retrieval": {
+          "n": 214,
+          "undefined": 58,
+          "spearman_rho": -0.1084755994339711
+        }
+      },
+      "response_dispersion_2hop": {
+        "focal_rmse": {
+          "n": 266,
+          "undefined": 6,
+          "spearman_rho": 0.4418286189018211
+        },
+        "gain_vs_genept_retrieval": {
+          "n": 266,
+          "undefined": 6,
+          "spearman_rho": -0.04609946204808168
+        },
+        "gain_vs_training_mean": {
+          "n": 266,
+          "undefined": 6,
+          "spearman_rho": -0.07205800740561673
+        },
+        "gain_vs_rewired_retrieval": {
+          "n": 266,
+          "undefined": 6,
+          "spearman_rho": -0.07338345404959082
+        }
+      }
+    },
+    "interpretation": {
+      "status": "Exploratory associations on the previously inspected K562 test panel.",
+      "gain": "Reference per-perturbation RMSE minus biological retrieval RMSE; positive favors graph.",
+      "eligible_pool": "Training perturbations with GenePT embeddings, matching the original retrieval pool.",
+      "neighbors": "Distinct eligible training nodes at undirected shortest-path distance at most 1 or 2.",
+      "dispersion": "Square root of mean gene-wise unbiased response variance; undefined below two neighbors.",
+      "unreachable": "Nearest-training distance is null; these queries remain in coverage and error summaries.",
+      "uncertainty": "Percentile bootstrap of paired perturbations, conditional on fixed models; no multiplicity correction.",
+      "associations": "Spearman correlations omit only undefined pairs; no causal or calibrated-uncertainty claim.",
+      "discrimination": "Saved signed-L1 inverse average rank (N-r)/(N-1); ties average, chance 0.5.",
+      "top_genes": "Saved response-ranked overlap/direction, not differential-expression significance."
+    },
+    "settings": {
+      "bootstrap_draws": 5000,
+      "bootstrap_seed": 41012,
+      "interval_level": 0.95,
+      "count_bin_starts": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "focal_method": "graph_retrieval",
+      "reference_methods": [
+        "genept_retrieval",
+        "training_mean",
+        "rewired_retrieval"
+      ],
+      "reported_metrics": [
+        "rmse",
+        "mae",
+        "pearson",
+        "discrimination",
+        "top_gene_overlap",
+        "top_gene_direction",
+        "pearson_delta_ce",
+        "discrimination_l1_ce"
+      ],
+      "split": "test"
+    }
+  },
+  "queries": [
+    {
+      "gene": "ACTR8",
+      "training_neighbors_1hop": "4",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.05365482760618112",
+      "rmse_graph_retrieval": "0.033873325500109096",
+      "gain_vs_genept_retrieval": "0.00034320970634564574"
+    },
+    {
+      "gene": "ALG13",
+      "training_neighbors_1hop": "0",
+      "coverage_bin_1hop": "0",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.028142309819234584",
+      "gain_vs_genept_retrieval": "-0.0001016117057254795"
+    },
+    {
+      "gene": "ANKRD11",
+      "training_neighbors_1hop": "0",
+      "coverage_bin_1hop": "0",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.042244273691841285",
+      "gain_vs_genept_retrieval": "-0.0029917699449927837"
+    },
+    {
+      "gene": "AP2S1",
+      "training_neighbors_1hop": "0",
+      "coverage_bin_1hop": "0",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.032431178018251586",
+      "gain_vs_genept_retrieval": "0.0018401012551008955"
+    },
+    {
+      "gene": "ARGLU1",
+      "training_neighbors_1hop": "6",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.0485219431598495",
+      "rmse_graph_retrieval": "0.034081105594840864",
+      "gain_vs_genept_retrieval": "-0.00043264729760310316"
+    },
+    {
+      "gene": "ARIH1",
+      "training_neighbors_1hop": "0",
+      "coverage_bin_1hop": "0",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.034075215490260186",
+      "gain_vs_genept_retrieval": "0.0009788505801162362"
+    },
+    {
+      "gene": "ARPC4",
+      "training_neighbors_1hop": "0",
+      "coverage_bin_1hop": "0",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.027485628781711163",
+      "gain_vs_genept_retrieval": "0.004759100155880793"
+    },
+    {
+      "gene": "ATP6AP1",
+      "training_neighbors_1hop": "2",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.021060141943830032",
+      "rmse_graph_retrieval": "0.021275761405637545",
+      "gain_vs_genept_retrieval": "0.008020997409395696"
+    },
+    {
+      "gene": "BGLAP",
+      "training_neighbors_1hop": "0",
+      "coverage_bin_1hop": "0",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.01911829508512146",
+      "gain_vs_genept_retrieval": "0.0017463969964765617"
+    },
+    {
+      "gene": "BMS1",
+      "training_neighbors_1hop": "12",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.029821094837226943",
+      "rmse_graph_retrieval": "0.05306554360933711",
+      "gain_vs_genept_retrieval": "-0.0006418050072100681"
+    },
+    {
+      "gene": "BRIX1",
+      "training_neighbors_1hop": "8",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.026200524485195904",
+      "rmse_graph_retrieval": "0.04014571835254151",
+      "gain_vs_genept_retrieval": "0.0018340386765896902"
+    },
+    {
+      "gene": "BYSL",
+      "training_neighbors_1hop": "13",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.03057207508751387",
+      "rmse_graph_retrieval": "0.025287337864227474",
+      "gain_vs_genept_retrieval": "0.022202521718086177"
+    },
+    {
+      "gene": "C1QBP",
+      "training_neighbors_1hop": "2",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.0849104557851005",
+      "rmse_graph_retrieval": "0.06101704827170773",
+      "gain_vs_genept_retrieval": "-0.025970954858046645"
+    },
+    {
+      "gene": "CCDC86",
+      "training_neighbors_1hop": "2",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.021390807903245598",
+      "rmse_graph_retrieval": "0.019472721426151793",
+      "gain_vs_genept_retrieval": "0.013208674943009743"
+    },
+    {
+      "gene": "CDC123",
+      "training_neighbors_1hop": "2",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.07715364086037005",
+      "rmse_graph_retrieval": "0.04161007132977447",
+      "gain_vs_genept_retrieval": "-0.008071448310904103"
+    },
+    {
+      "gene": "CDC23",
+      "training_neighbors_1hop": "5",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.023676628596246918",
+      "rmse_graph_retrieval": "0.023349381793988086",
+      "gain_vs_genept_retrieval": "0.004061831917595994"
+    },
+    {
+      "gene": "CDC40",
+      "training_neighbors_1hop": "14",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.04702607013477722",
+      "rmse_graph_retrieval": "0.030713379620653375",
+      "gain_vs_genept_retrieval": "0.0012898472433654426"
+    },
+    {
+      "gene": "CENPC",
+      "training_neighbors_1hop": "1",
+      "coverage_bin_1hop": "1",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.025132335543887382",
+      "gain_vs_genept_retrieval": "-0.00019573062461194363"
+    },
+    {
+      "gene": "CENPE",
+      "training_neighbors_1hop": "3",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.02615935376626108",
+      "rmse_graph_retrieval": "0.027907901641649503",
+      "gain_vs_genept_retrieval": "-0.004401126366165867"
+    },
+    {
+      "gene": "CHERP",
+      "training_neighbors_1hop": "4",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.04575582811904165",
+      "rmse_graph_retrieval": "0.036820890967103594",
+      "gain_vs_genept_retrieval": "0.0072127924034743746"
+    },
+    {
+      "gene": "CHMP6",
+      "training_neighbors_1hop": "3",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.045698391465789544",
+      "rmse_graph_retrieval": "0.019135939134827834",
+      "gain_vs_genept_retrieval": "0.0047853671625352825"
+    },
+    {
+      "gene": "CNIH4",
+      "training_neighbors_1hop": "0",
+      "coverage_bin_1hop": "0",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.037455038161058954",
+      "gain_vs_genept_retrieval": "0.0008913651032829012"
+    },
+    {
+      "gene": "COG2",
+      "training_neighbors_1hop": "1",
+      "coverage_bin_1hop": "1",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.028155528777550884",
+      "gain_vs_genept_retrieval": "-0.0049573325518174095"
+    },
+    {
+      "gene": "CPSF3",
+      "training_neighbors_1hop": "8",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.04542180728673318",
+      "rmse_graph_retrieval": "0.03182134145341886",
+      "gain_vs_genept_retrieval": "0.01249994407762442"
+    },
+    {
+      "gene": "CPSF4",
+      "training_neighbors_1hop": "9",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.04688446890751309",
+      "rmse_graph_retrieval": "0.052720746945474836",
+      "gain_vs_genept_retrieval": "0.005518428620643681"
+    },
+    {
+      "gene": "CSTF1",
+      "training_neighbors_1hop": "2",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.05432924923768806",
+      "rmse_graph_retrieval": "0.04007755614388033",
+      "gain_vs_genept_retrieval": "-0.003843211187895351"
+    },
+    {
+      "gene": "CSTF3",
+      "training_neighbors_1hop": "5",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.041642553387084724",
+      "rmse_graph_retrieval": "0.04475340035864009",
+      "gain_vs_genept_retrieval": "0.0059186202871028964"
+    },
+    {
+      "gene": "CTR9",
+      "training_neighbors_1hop": "8",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.06405575202641475",
+      "rmse_graph_retrieval": "0.05526419829559021",
+      "gain_vs_genept_retrieval": "0.013520960294413374"
+    },
+    {
+      "gene": "CUL1",
+      "training_neighbors_1hop": "4",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.035493186105335174",
+      "rmse_graph_retrieval": "0.024410139443103867",
+      "gain_vs_genept_retrieval": "0.002016461232098834"
+    },
+    {
+      "gene": "CWC15",
+      "training_neighbors_1hop": "10",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.048021364985730605",
+      "rmse_graph_retrieval": "0.043298391755016236",
+      "gain_vs_genept_retrieval": "0.002966760662334922"
+    },
+    {
+      "gene": "CWC22",
+      "training_neighbors_1hop": "14",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.03679208997055762",
+      "rmse_graph_retrieval": "0.04365839706011193",
+      "gain_vs_genept_retrieval": "0.0009191778691174865"
+    },
+    {
+      "gene": "DAD1",
+      "training_neighbors_1hop": "0",
+      "coverage_bin_1hop": "0",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.04262875724501378",
+      "gain_vs_genept_retrieval": "-0.0022130431433331488"
+    },
+    {
+      "gene": "DBR1",
+      "training_neighbors_1hop": "2",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.03587905731683148",
+      "rmse_graph_retrieval": "0.04969264336270333",
+      "gain_vs_genept_retrieval": "-0.0011487143153245047"
+    },
+    {
+      "gene": "DDOST",
+      "training_neighbors_1hop": "1",
+      "coverage_bin_1hop": "1",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.04722659783436685",
+      "gain_vs_genept_retrieval": "-0.010188069913802895"
+    },
+    {
+      "gene": "DDX41",
+      "training_neighbors_1hop": "3",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.04610501048713375",
+      "rmse_graph_retrieval": "0.08260485691799241",
+      "gain_vs_genept_retrieval": "-0.014094953745884611"
+    },
+    {
+      "gene": "DDX49",
+      "training_neighbors_1hop": "8",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.03471735004043828",
+      "rmse_graph_retrieval": "0.039256611671326394",
+      "gain_vs_genept_retrieval": "0.0017280066943615724"
+    },
+    {
+      "gene": "DDX5",
+      "training_neighbors_1hop": "1",
+      "coverage_bin_1hop": "1",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.07145079127653889",
+      "gain_vs_genept_retrieval": "-0.032395333878462745"
+    },
+    {
+      "gene": "DDX52",
+      "training_neighbors_1hop": "6",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.037249818703809084",
+      "rmse_graph_retrieval": "0.029248335035352884",
+      "gain_vs_genept_retrieval": "0.006083242722382535"
+    },
+    {
+      "gene": "DDX54",
+      "training_neighbors_1hop": "6",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.0370575455770136",
+      "rmse_graph_retrieval": "0.025968211508757867",
+      "gain_vs_genept_retrieval": "0.004823552035816615"
+    },
+    {
+      "gene": "DERL2",
+      "training_neighbors_1hop": "0",
+      "coverage_bin_1hop": "0",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.02833491216550684",
+      "gain_vs_genept_retrieval": "-0.00028810303259585793"
+    },
+    {
+      "gene": "DHX37",
+      "training_neighbors_1hop": "9",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.036687314967653595",
+      "rmse_graph_retrieval": "0.023829155443827542",
+      "gain_vs_genept_retrieval": "0.011292820045204072"
+    },
+    {
+      "gene": "DLD",
+      "training_neighbors_1hop": "0",
+      "coverage_bin_1hop": "0",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.05620914621967083",
+      "gain_vs_genept_retrieval": "0.0027050292897579584"
+    },
+    {
+      "gene": "DNAJC8",
+      "training_neighbors_1hop": "3",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.05338150769301624",
+      "rmse_graph_retrieval": "0.0313430045632462",
+      "gain_vs_genept_retrieval": "0.0025808665932531283"
+    },
+    {
+      "gene": "DNTTIP2",
+      "training_neighbors_1hop": "3",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.03753162927426918",
+      "rmse_graph_retrieval": "0.032984634313275286",
+      "gain_vs_genept_retrieval": "0.029520484696426645"
+    },
+    {
+      "gene": "DONSON",
+      "training_neighbors_1hop": "6",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.03546708595451599",
+      "rmse_graph_retrieval": "0.024686562645342417",
+      "gain_vs_genept_retrieval": "0.0041193503545598475"
+    },
+    {
+      "gene": "DPH2",
+      "training_neighbors_1hop": "1",
+      "coverage_bin_1hop": "1",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.04723908842131799",
+      "gain_vs_genept_retrieval": "-0.014562366427187848"
+    },
+    {
+      "gene": "DYNC1H1",
+      "training_neighbors_1hop": "3",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.030630641363246155",
+      "rmse_graph_retrieval": "0.021681188172703134",
+      "gain_vs_genept_retrieval": "0.000307077436865609"
+    },
+    {
+      "gene": "DYNLRB1",
+      "training_neighbors_1hop": "3",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.030630641363246155",
+      "rmse_graph_retrieval": "0.022477052498423567",
+      "gain_vs_genept_retrieval": "-0.0001901246744076407"
+    },
+    {
+      "gene": "E4F1",
+      "training_neighbors_1hop": "1",
+      "coverage_bin_1hop": "1",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.051340016637169375",
+      "gain_vs_genept_retrieval": "-0.008383504136063286"
+    },
+    {
+      "gene": "EBNA1BP2",
+      "training_neighbors_1hop": "15",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.026739897985603965",
+      "rmse_graph_retrieval": "0.029275178160456536",
+      "gain_vs_genept_retrieval": "0.00975809821026355"
+    },
+    {
+      "gene": "ECD",
+      "training_neighbors_1hop": "0",
+      "coverage_bin_1hop": "0",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.03768317723246088",
+      "gain_vs_genept_retrieval": "-0.0058439598601638595"
+    },
+    {
+      "gene": "EIF2B3",
+      "training_neighbors_1hop": "5",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.04304629604466138",
+      "rmse_graph_retrieval": "0.03170825010965543",
+      "gain_vs_genept_retrieval": "0.010189802299404686"
+    },
+    {
+      "gene": "EIF2S1",
+      "training_neighbors_1hop": "10",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.05200099959404163",
+      "rmse_graph_retrieval": "0.07525615146117459",
+      "gain_vs_genept_retrieval": "0.0019742405827239407"
+    },
+    {
+      "gene": "EIF3E",
+      "training_neighbors_1hop": "7",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.046526431670280116",
+      "rmse_graph_retrieval": "0.04798410623998679",
+      "gain_vs_genept_retrieval": "0.00557658011537944"
+    },
+    {
+      "gene": "EIF3F",
+      "training_neighbors_1hop": "5",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.04462485957211217",
+      "rmse_graph_retrieval": "0.0405873063765414",
+      "gain_vs_genept_retrieval": "0.0055815514485687695"
+    },
+    {
+      "gene": "EIF3G",
+      "training_neighbors_1hop": "8",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.055500143835750394",
+      "rmse_graph_retrieval": "0.04004993352814552",
+      "gain_vs_genept_retrieval": "0.004631145975208438"
+    },
+    {
+      "gene": "EIF3J",
+      "training_neighbors_1hop": "4",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.04426988198032064",
+      "rmse_graph_retrieval": "0.050736065823537145",
+      "gain_vs_genept_retrieval": "-0.013308604603442915"
+    },
+    {
+      "gene": "EIF3M",
+      "training_neighbors_1hop": "5",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.0494235661727984",
+      "rmse_graph_retrieval": "0.033822338891988685",
+      "gain_vs_genept_retrieval": "0.004157727207472824"
+    },
+    {
+      "gene": "EIF5A",
+      "training_neighbors_1hop": "5",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.05294435214068499",
+      "rmse_graph_retrieval": "0.05196001631417859",
+      "gain_vs_genept_retrieval": "-0.0021309186529012494"
+    },
+    {
+      "gene": "ELP5",
+      "training_neighbors_1hop": "1",
+      "coverage_bin_1hop": "1",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.020107964515757734",
+      "gain_vs_genept_retrieval": "0.0151118900184909"
+    },
+    {
+      "gene": "EXOC7",
+      "training_neighbors_1hop": "0",
+      "coverage_bin_1hop": "0",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.05284040829230516",
+      "gain_vs_genept_retrieval": "0.003422778561615422"
+    },
+    {
+      "gene": "EXOSC10",
+      "training_neighbors_1hop": "10",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.05147026030030094",
+      "rmse_graph_retrieval": "0.03867930208565381",
+      "gain_vs_genept_retrieval": "-0.004492128192951389"
+    },
+    {
+      "gene": "EXOSC2",
+      "training_neighbors_1hop": "9",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.045997583515106286",
+      "rmse_graph_retrieval": "0.040716763031350016",
+      "gain_vs_genept_retrieval": "0.011074022222340836"
+    },
+    {
+      "gene": "FAM50A",
+      "training_neighbors_1hop": "0",
+      "coverage_bin_1hop": "0",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.06308461598788381",
+      "gain_vs_genept_retrieval": "0.0008753956762045656"
+    },
+    {
+      "gene": "FASTKD5",
+      "training_neighbors_1hop": "1",
+      "coverage_bin_1hop": "1",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.03721146610401799",
+      "gain_vs_genept_retrieval": "0.00020440293232065754"
+    },
+    {
+      "gene": "FCF1",
+      "training_neighbors_1hop": "3",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.02854178212799352",
+      "rmse_graph_retrieval": "0.026939795806831028",
+      "gain_vs_genept_retrieval": "0.006012594915996511"
+    },
+    {
+      "gene": "FTSJ3",
+      "training_neighbors_1hop": "9",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.034358107363504774",
+      "rmse_graph_retrieval": "0.0538320605644013",
+      "gain_vs_genept_retrieval": "-0.009106228922642748"
+    },
+    {
+      "gene": "GFER",
+      "training_neighbors_1hop": "4",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.022395088896238386",
+      "rmse_graph_retrieval": "0.018597062635857153",
+      "gain_vs_genept_retrieval": "0.0032780182068163494"
+    },
+    {
+      "gene": "GFM1",
+      "training_neighbors_1hop": "2",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.02198717732915663",
+      "rmse_graph_retrieval": "0.01863273959637956",
+      "gain_vs_genept_retrieval": "0.004266728079521068"
+    },
+    {
+      "gene": "GNL3",
+      "training_neighbors_1hop": "5",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.031105114530815266",
+      "rmse_graph_retrieval": "0.03871367480941624",
+      "gain_vs_genept_retrieval": "0.005162953994933543"
+    },
+    {
+      "gene": "GNL3L",
+      "training_neighbors_1hop": "7",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.029264626651324413",
+      "rmse_graph_retrieval": "0.026958202550890674",
+      "gain_vs_genept_retrieval": "0.0074382717448405675"
+    },
+    {
+      "gene": "GPKOW",
+      "training_neighbors_1hop": "4",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.03076121449211543",
+      "rmse_graph_retrieval": "0.02886296822142103",
+      "gain_vs_genept_retrieval": "0.006611967115174915"
+    },
+    {
+      "gene": "GRPEL1",
+      "training_neighbors_1hop": "4",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.04395703356700635",
+      "rmse_graph_retrieval": "0.02624881987318591",
+      "gain_vs_genept_retrieval": "0.01015283596796845"
+    },
+    {
+      "gene": "GTF2E1",
+      "training_neighbors_1hop": "8",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.031397819914981015",
+      "rmse_graph_retrieval": "0.020240260881914936",
+      "gain_vs_genept_retrieval": "0.0056028705102381775"
+    },
+    {
+      "gene": "GTF2E2",
+      "training_neighbors_1hop": "7",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.03233683537873745",
+      "rmse_graph_retrieval": "0.029458416792521504",
+      "gain_vs_genept_retrieval": "0.004291513804565553"
+    },
+    {
+      "gene": "HAUS5",
+      "training_neighbors_1hop": "1",
+      "coverage_bin_1hop": "1",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.021213040431601143",
+      "gain_vs_genept_retrieval": "0.002995861868864195"
+    },
+    {
+      "gene": "HEATR1",
+      "training_neighbors_1hop": "11",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.03635264040405821",
+      "rmse_graph_retrieval": "0.0419978736220568",
+      "gain_vs_genept_retrieval": "0.00014736266708726548"
+    },
+    {
+      "gene": "HGS",
+      "training_neighbors_1hop": "0",
+      "coverage_bin_1hop": "0",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.043356797450612196",
+      "gain_vs_genept_retrieval": "-0.00460007913328235"
+    },
+    {
+      "gene": "HIRA",
+      "training_neighbors_1hop": "0",
+      "coverage_bin_1hop": "0",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.027505244322390283",
+      "gain_vs_genept_retrieval": "0.008408528617075538"
+    },
+    {
+      "gene": "HNRNPH1",
+      "training_neighbors_1hop": "9",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.045215837965224034",
+      "rmse_graph_retrieval": "0.04246853476074288",
+      "gain_vs_genept_retrieval": "0.001022925329856414"
+    },
+    {
+      "gene": "HNRNPM",
+      "training_neighbors_1hop": "8",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.041236774707477296",
+      "rmse_graph_retrieval": "0.03214289179309065",
+      "gain_vs_genept_retrieval": "0.000040752809012979674"
+    },
+    {
+      "gene": "HNRNPU",
+      "training_neighbors_1hop": "1",
+      "coverage_bin_1hop": "1",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.05783954730904595",
+      "gain_vs_genept_retrieval": "-0.014920853650506487"
+    },
+    {
+      "gene": "HSCB",
+      "training_neighbors_1hop": "3",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.05744731721371018",
+      "rmse_graph_retrieval": "0.0349505990370182",
+      "gain_vs_genept_retrieval": "-0.005860264026678923"
+    },
+    {
+      "gene": "HSD17B12",
+      "training_neighbors_1hop": "0",
+      "coverage_bin_1hop": "0",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.032588141340679215",
+      "gain_vs_genept_retrieval": "-0.003452584216408098"
+    },
+    {
+      "gene": "HSPA8",
+      "training_neighbors_1hop": "4",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.04910589836097239",
+      "rmse_graph_retrieval": "0.06580185133892512",
+      "gain_vs_genept_retrieval": "0.0013200373075660798"
+    },
+    {
+      "gene": "HSPE1",
+      "training_neighbors_1hop": "2",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.07368134434011582",
+      "rmse_graph_retrieval": "0.05340724145164474",
+      "gain_vs_genept_retrieval": "0.009173956152962216"
+    },
+    {
+      "gene": "IGBP1",
+      "training_neighbors_1hop": "2",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.025679788568218363",
+      "rmse_graph_retrieval": "0.045949025155294934",
+      "gain_vs_genept_retrieval": "-0.010270977165814349"
+    },
+    {
+      "gene": "ISCU",
+      "training_neighbors_1hop": "3",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.05744731721371018",
+      "rmse_graph_retrieval": "0.048032081651110684",
+      "gain_vs_genept_retrieval": "0.00029332797791052634"
+    },
+    {
+      "gene": "KRI1",
+      "training_neighbors_1hop": "7",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.03162223601173792",
+      "rmse_graph_retrieval": "0.033579304962043595",
+      "gain_vs_genept_retrieval": "0.020624619403484472"
+    },
+    {
+      "gene": "LSM4",
+      "training_neighbors_1hop": "9",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.038582807925930475",
+      "rmse_graph_retrieval": "0.03424933549702558",
+      "gain_vs_genept_retrieval": "0.0026376002689925265"
+    },
+    {
+      "gene": "MAGOH",
+      "training_neighbors_1hop": "5",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.057701160814345745",
+      "rmse_graph_retrieval": "0.032084065893537995",
+      "gain_vs_genept_retrieval": "0.009384176269387194"
+    },
+    {
+      "gene": "MCM10",
+      "training_neighbors_1hop": "5",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.02444662002155777",
+      "rmse_graph_retrieval": "0.028996437778863585",
+      "gain_vs_genept_retrieval": "-0.0030318305753594503"
+    },
+    {
+      "gene": "MCM3AP",
+      "training_neighbors_1hop": "4",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.03394138923764732",
+      "rmse_graph_retrieval": "0.029688346735112843",
+      "gain_vs_genept_retrieval": "0.006192137663297716"
+    },
+    {
+      "gene": "MDN1",
+      "training_neighbors_1hop": "5",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.0211103059362511",
+      "rmse_graph_retrieval": "0.029953463078153737",
+      "gain_vs_genept_retrieval": "0.0009971924395199248"
+    },
+    {
+      "gene": "MED20",
+      "training_neighbors_1hop": "6",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.02879528152259527",
+      "rmse_graph_retrieval": "0.03136729723354668",
+      "gain_vs_genept_retrieval": "0.0019533534845676895"
+    },
+    {
+      "gene": "MED26",
+      "training_neighbors_1hop": "4",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.022954864731167167",
+      "rmse_graph_retrieval": "0.06171427773405616",
+      "gain_vs_genept_retrieval": "-0.01058736161354211"
+    },
+    {
+      "gene": "MED31",
+      "training_neighbors_1hop": "4",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.026204892788834696",
+      "rmse_graph_retrieval": "0.05944887927553299",
+      "gain_vs_genept_retrieval": "-0.007675675282492751"
+    },
+    {
+      "gene": "MED8",
+      "training_neighbors_1hop": "8",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.03035554406168405",
+      "rmse_graph_retrieval": "0.03389875448713268",
+      "gain_vs_genept_retrieval": "-0.00008946162230793336"
+    },
+    {
+      "gene": "MFAP1",
+      "training_neighbors_1hop": "7",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.04477222324449589",
+      "rmse_graph_retrieval": "0.03786735648266425",
+      "gain_vs_genept_retrieval": "0.0032043001746922886"
+    },
+    {
+      "gene": "MRPL18",
+      "training_neighbors_1hop": "3",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.020017754575322184",
+      "rmse_graph_retrieval": "0.021813873549001224",
+      "gain_vs_genept_retrieval": "0.0015030605723410848"
+    },
+    {
+      "gene": "MRPL3",
+      "training_neighbors_1hop": "10",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.021073551923027196",
+      "rmse_graph_retrieval": "0.01941570825479459",
+      "gain_vs_genept_retrieval": "-0.0004932708346334878"
+    },
+    {
+      "gene": "MRPL32",
+      "training_neighbors_1hop": "6",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.018938217618023456",
+      "rmse_graph_retrieval": "0.025966671814749293",
+      "gain_vs_genept_retrieval": "0.0007602460891068287"
+    },
+    {
+      "gene": "MRPL38",
+      "training_neighbors_1hop": "2",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.021568810805632978",
+      "rmse_graph_retrieval": "0.021253021008740387",
+      "gain_vs_genept_retrieval": "-0.002071732598156996"
+    },
+    {
+      "gene": "MRPL4",
+      "training_neighbors_1hop": "14",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.01963065771625296",
+      "rmse_graph_retrieval": "0.020072269029324467",
+      "gain_vs_genept_retrieval": "0.00042458745945425994"
+    },
+    {
+      "gene": "MRPL49",
+      "training_neighbors_1hop": "6",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.019586469929368685",
+      "rmse_graph_retrieval": "0.05368338225261802",
+      "gain_vs_genept_retrieval": "-0.002164409671896232"
+    },
+    {
+      "gene": "MRPL50",
+      "training_neighbors_1hop": "5",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.017003475013709447",
+      "rmse_graph_retrieval": "0.019358780345350334",
+      "gain_vs_genept_retrieval": "-0.0015122278014686394"
+    },
+    {
+      "gene": "MRPL54",
+      "training_neighbors_1hop": "3",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.021671932067266662",
+      "rmse_graph_retrieval": "0.0229242562321829",
+      "gain_vs_genept_retrieval": "-0.0013364242918925719"
+    },
+    {
+      "gene": "MRPS11",
+      "training_neighbors_1hop": "7",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.022920858028640592",
+      "rmse_graph_retrieval": "0.02661982489324652",
+      "gain_vs_genept_retrieval": "0.00028902121856618293"
+    },
+    {
+      "gene": "MRPS14",
+      "training_neighbors_1hop": "4",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.021059218062973086",
+      "rmse_graph_retrieval": "0.04395648441243856",
+      "gain_vs_genept_retrieval": "-0.0005953857946980404"
+    },
+    {
+      "gene": "MRPS18A",
+      "training_neighbors_1hop": "1",
+      "coverage_bin_1hop": "1",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.02955232268834156",
+      "gain_vs_genept_retrieval": "-0.00498323764699702"
+    },
+    {
+      "gene": "MRPS24",
+      "training_neighbors_1hop": "3",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.027851511273902632",
+      "rmse_graph_retrieval": "0.02553251056280235",
+      "gain_vs_genept_retrieval": "-0.002746745843788947"
+    },
+    {
+      "gene": "MRPS26",
+      "training_neighbors_1hop": "4",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.025190012213404615",
+      "rmse_graph_retrieval": "0.02341212558725979",
+      "gain_vs_genept_retrieval": "-0.0016341412805826148"
+    },
+    {
+      "gene": "MRPS27",
+      "training_neighbors_1hop": "8",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.022179701077801876",
+      "rmse_graph_retrieval": "0.03209766386454067",
+      "gain_vs_genept_retrieval": "-0.0023132229294280417"
+    },
+    {
+      "gene": "MTPAP",
+      "training_neighbors_1hop": "4",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.04357086216565535",
+      "rmse_graph_retrieval": "0.060582685528193445",
+      "gain_vs_genept_retrieval": "0.01937203404047662"
+    },
+    {
+      "gene": "MZT1",
+      "training_neighbors_1hop": "1",
+      "coverage_bin_1hop": "1",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.023397629772963252",
+      "gain_vs_genept_retrieval": "0.0035242521435554473"
+    },
+    {
+      "gene": "NAA15",
+      "training_neighbors_1hop": "4",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.02427755213480037",
+      "rmse_graph_retrieval": "0.025461107186453683",
+      "gain_vs_genept_retrieval": "0.0016047463807531935"
+    },
+    {
+      "gene": "NARS",
+      "training_neighbors_1hop": "0",
+      "coverage_bin_1hop": "0",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.05489292325049489",
+      "gain_vs_genept_retrieval": "-0.01989566715081753"
+    },
+    {
+      "gene": "NBAS",
+      "training_neighbors_1hop": "2",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.020473682119217747",
+      "rmse_graph_retrieval": "0.023804397727196256",
+      "gain_vs_genept_retrieval": "0.008686062314916813"
+    },
+    {
+      "gene": "NCAPH",
+      "training_neighbors_1hop": "2",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.026858006150285538",
+      "rmse_graph_retrieval": "0.036278221530264755",
+      "gain_vs_genept_retrieval": "-0.0027124046326724854"
+    },
+    {
+      "gene": "NDC80",
+      "training_neighbors_1hop": "9",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.03605125550107205",
+      "rmse_graph_retrieval": "0.021807235832272034",
+      "gain_vs_genept_retrieval": "0.0026908247373678904"
+    },
+    {
+      "gene": "NDUFA8",
+      "training_neighbors_1hop": "0",
+      "coverage_bin_1hop": "0",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.03174084245083464",
+      "gain_vs_genept_retrieval": "-0.005368454953665596"
+    },
+    {
+      "gene": "NEDD1",
+      "training_neighbors_1hop": "0",
+      "coverage_bin_1hop": "0",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.029747584262815062",
+      "gain_vs_genept_retrieval": "-0.0014711210774323406"
+    },
+    {
+      "gene": "NELFA",
+      "training_neighbors_1hop": "8",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.05120030029596887",
+      "rmse_graph_retrieval": "0.045470234520746916",
+      "gain_vs_genept_retrieval": "0.0021368070177966783"
+    },
+    {
+      "gene": "NFRKB",
+      "training_neighbors_1hop": "2",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.05985148378274431",
+      "rmse_graph_retrieval": "0.04002261521947341",
+      "gain_vs_genept_retrieval": "-0.0023985984852067654"
+    },
+    {
+      "gene": "NOL6",
+      "training_neighbors_1hop": "11",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.03272013623908314",
+      "rmse_graph_retrieval": "0.03574156255011486",
+      "gain_vs_genept_retrieval": "0.00040881753008444044"
+    },
+    {
+      "gene": "NOP10",
+      "training_neighbors_1hop": "3",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.03475712358134662",
+      "rmse_graph_retrieval": "0.02514786438483879",
+      "gain_vs_genept_retrieval": "0.0019013155642877144"
+    },
+    {
+      "gene": "NRBP1",
+      "training_neighbors_1hop": "1",
+      "coverage_bin_1hop": "1",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.05106929461382167",
+      "gain_vs_genept_retrieval": "-0.01142605482715793"
+    },
+    {
+      "gene": "NSA2",
+      "training_neighbors_1hop": "10",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.021092910404651735",
+      "rmse_graph_retrieval": "0.026928766109037255",
+      "gain_vs_genept_retrieval": "0.00318354559587522"
+    },
+    {
+      "gene": "NUBP1",
+      "training_neighbors_1hop": "3",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.03215012060930981",
+      "rmse_graph_retrieval": "0.022271538577798",
+      "gain_vs_genept_retrieval": "0.005481468680086993"
+    },
+    {
+      "gene": "NUDC",
+      "training_neighbors_1hop": "2",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.06469860314225598",
+      "rmse_graph_retrieval": "0.04793539814056762",
+      "gain_vs_genept_retrieval": "-0.01613098072343431"
+    },
+    {
+      "gene": "NUP54",
+      "training_neighbors_1hop": "4",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.039487220641377344",
+      "rmse_graph_retrieval": "0.03125628874272738",
+      "gain_vs_genept_retrieval": "0.005758913202974107"
+    },
+    {
+      "gene": "NUTF2",
+      "training_neighbors_1hop": "4",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.04671604817986163",
+      "rmse_graph_retrieval": "0.04592742060606377",
+      "gain_vs_genept_retrieval": "0.006292982283371204"
+    },
+    {
+      "gene": "OGFOD1",
+      "training_neighbors_1hop": "1",
+      "coverage_bin_1hop": "1",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.050912356357550176",
+      "gain_vs_genept_retrieval": "-0.002395676369228876"
+    },
+    {
+      "gene": "OPA1",
+      "training_neighbors_1hop": "1",
+      "coverage_bin_1hop": "1",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.07644820179075086",
+      "gain_vs_genept_retrieval": "-0.003893150572500073"
+    },
+    {
+      "gene": "ORC5",
+      "training_neighbors_1hop": "4",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.022387672192628293",
+      "rmse_graph_retrieval": "0.031150264106981282",
+      "gain_vs_genept_retrieval": "0.0033999021988588424"
+    },
+    {
+      "gene": "OXA1L",
+      "training_neighbors_1hop": "1",
+      "coverage_bin_1hop": "1",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.034047525800977335",
+      "gain_vs_genept_retrieval": "-0.0062687851042997"
+    },
+    {
+      "gene": "PAM16",
+      "training_neighbors_1hop": "4",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.03702181275762266",
+      "rmse_graph_retrieval": "0.03784954642253688",
+      "gain_vs_genept_retrieval": "0.012332468332479453"
+    },
+    {
+      "gene": "PCF11",
+      "training_neighbors_1hop": "4",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.046868821643256134",
+      "rmse_graph_retrieval": "0.039281293090007934",
+      "gain_vs_genept_retrieval": "0.002041137309591372"
+    },
+    {
+      "gene": "PDCD2",
+      "training_neighbors_1hop": "1",
+      "coverage_bin_1hop": "1",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.044285474006213105",
+      "gain_vs_genept_retrieval": "-0.0002222938196683108"
+    },
+    {
+      "gene": "PET117",
+      "training_neighbors_1hop": "2",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.02569202900146557",
+      "rmse_graph_retrieval": "0.039280490502868845",
+      "gain_vs_genept_retrieval": "0.009391693654719424"
+    },
+    {
+      "gene": "PGPEP1",
+      "training_neighbors_1hop": "0",
+      "coverage_bin_1hop": "0",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.03816679112519827",
+      "gain_vs_genept_retrieval": "0.0010644401829712838"
+    },
+    {
+      "gene": "PHF5A",
+      "training_neighbors_1hop": "8",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.04155256913953194",
+      "rmse_graph_retrieval": "0.04277170112753985",
+      "gain_vs_genept_retrieval": "0.008235915226774207"
+    },
+    {
+      "gene": "PIAS4",
+      "training_neighbors_1hop": "0",
+      "coverage_bin_1hop": "0",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.037559700656921303",
+      "gain_vs_genept_retrieval": "0.004808048293776977"
+    },
+    {
+      "gene": "POLA1",
+      "training_neighbors_1hop": "8",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.031686121246195985",
+      "rmse_graph_retrieval": "0.021626478728997568",
+      "gain_vs_genept_retrieval": "0.009099928416757639"
+    },
+    {
+      "gene": "POLD2",
+      "training_neighbors_1hop": "5",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.038745095502618246",
+      "rmse_graph_retrieval": "0.030025342786261372",
+      "gain_vs_genept_retrieval": "0.006661863357399676"
+    },
+    {
+      "gene": "POLE",
+      "training_neighbors_1hop": "6",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.026439499547049314",
+      "rmse_graph_retrieval": "0.02999341873472623",
+      "gain_vs_genept_retrieval": "0.00025690629069682544"
+    },
+    {
+      "gene": "POLR1E",
+      "training_neighbors_1hop": "2",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.046490735332551554",
+      "rmse_graph_retrieval": "0.027050423045025338",
+      "gain_vs_genept_retrieval": "0.009703373238410213"
+    },
+    {
+      "gene": "POLR2E",
+      "training_neighbors_1hop": "19",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.04297467788424917",
+      "rmse_graph_retrieval": "0.02830781173162172",
+      "gain_vs_genept_retrieval": "0.0016578372134056912"
+    },
+    {
+      "gene": "POLR2F",
+      "training_neighbors_1hop": "14",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.04746800523335081",
+      "rmse_graph_retrieval": "0.025183080618322543",
+      "gain_vs_genept_retrieval": "0.00790278573649019"
+    },
+    {
+      "gene": "POLR3B",
+      "training_neighbors_1hop": "1",
+      "coverage_bin_1hop": "1",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.026194589580046713",
+      "gain_vs_genept_retrieval": "0.01347261093213169"
+    },
+    {
+      "gene": "POLR3C",
+      "training_neighbors_1hop": "5",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.048155986452469116",
+      "rmse_graph_retrieval": "0.029330864021835764",
+      "gain_vs_genept_retrieval": "0.009208828682370235"
+    },
+    {
+      "gene": "POLR3D",
+      "training_neighbors_1hop": "4",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.05139415642119347",
+      "rmse_graph_retrieval": "0.03295295159007283",
+      "gain_vs_genept_retrieval": "0.005200751809734484"
+    },
+    {
+      "gene": "POLR3F",
+      "training_neighbors_1hop": "4",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.0301881438974674",
+      "rmse_graph_retrieval": "0.023739592297596163",
+      "gain_vs_genept_retrieval": "0.013569461337923739"
+    },
+    {
+      "gene": "POP4",
+      "training_neighbors_1hop": "7",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.029079080567413394",
+      "rmse_graph_retrieval": "0.022448514316102782",
+      "gain_vs_genept_retrieval": "0.018790313906360778"
+    },
+    {
+      "gene": "PPP1R11",
+      "training_neighbors_1hop": "2",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.05270771062553105",
+      "rmse_graph_retrieval": "0.044173879630392356",
+      "gain_vs_genept_retrieval": "-0.005529189997433487"
+    },
+    {
+      "gene": "PPP4R2",
+      "training_neighbors_1hop": "2",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.03969754438906195",
+      "rmse_graph_retrieval": "0.03520491033830413",
+      "gain_vs_genept_retrieval": "-0.00046047834106508617"
+    },
+    {
+      "gene": "PRELID1",
+      "training_neighbors_1hop": "0",
+      "coverage_bin_1hop": "0",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.030176299860551346",
+      "gain_vs_genept_retrieval": "-0.006645278342759971"
+    },
+    {
+      "gene": "PRPF3",
+      "training_neighbors_1hop": "7",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.036900800178643695",
+      "rmse_graph_retrieval": "0.03297036916920732",
+      "gain_vs_genept_retrieval": "0.007126004766682799"
+    },
+    {
+      "gene": "PRPF31",
+      "training_neighbors_1hop": "7",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.042393876738579965",
+      "rmse_graph_retrieval": "0.059067967632391756",
+      "gain_vs_genept_retrieval": "0.0038619373338626486"
+    },
+    {
+      "gene": "PRPF4B",
+      "training_neighbors_1hop": "5",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.049474563648083655",
+      "rmse_graph_retrieval": "0.042424069916888",
+      "gain_vs_genept_retrieval": "-0.0015677869607885267"
+    },
+    {
+      "gene": "PRPF8",
+      "training_neighbors_1hop": "15",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.04740265174893709",
+      "rmse_graph_retrieval": "0.02812082765118244",
+      "gain_vs_genept_retrieval": "-0.00010913256905006538"
+    },
+    {
+      "gene": "PSMA2",
+      "training_neighbors_1hop": "8",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.03900422437350763",
+      "rmse_graph_retrieval": "0.04853110566090211",
+      "gain_vs_genept_retrieval": "-0.0026682129799806206"
+    },
+    {
+      "gene": "PSMA3",
+      "training_neighbors_1hop": "10",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.03730894322105353",
+      "rmse_graph_retrieval": "0.04580940534991676",
+      "gain_vs_genept_retrieval": "0.0031314473122380296"
+    },
+    {
+      "gene": "PSMA6",
+      "training_neighbors_1hop": "8",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.03888176043578399",
+      "rmse_graph_retrieval": "0.05137644053176917",
+      "gain_vs_genept_retrieval": "0.0020721964749954858"
+    },
+    {
+      "gene": "PSMB1",
+      "training_neighbors_1hop": "7",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.03674676105511686",
+      "rmse_graph_retrieval": "0.031350158325967714",
+      "gain_vs_genept_retrieval": "-0.0006281251594036676"
+    },
+    {
+      "gene": "PSMD1",
+      "training_neighbors_1hop": "9",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.04389984828989015",
+      "rmse_graph_retrieval": "0.026818606341204847",
+      "gain_vs_genept_retrieval": "0.020488708267727754"
+    },
+    {
+      "gene": "PSMD4",
+      "training_neighbors_1hop": "8",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.047622241020284097",
+      "rmse_graph_retrieval": "0.04006062468777992",
+      "gain_vs_genept_retrieval": "-0.0018867830273546701"
+    },
+    {
+      "gene": "PSMD7",
+      "training_neighbors_1hop": "6",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.039336466173458866",
+      "rmse_graph_retrieval": "0.06753409918107134",
+      "gain_vs_genept_retrieval": "-0.008684083159662653"
+    },
+    {
+      "gene": "PTCD1",
+      "training_neighbors_1hop": "1",
+      "coverage_bin_1hop": "1",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.06349671303836629",
+      "gain_vs_genept_retrieval": "-0.042518531676862405"
+    },
+    {
+      "gene": "PUF60",
+      "training_neighbors_1hop": "4",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.06052000517348102",
+      "rmse_graph_retrieval": "0.054606026665518226",
+      "gain_vs_genept_retrieval": "-0.012594100388906224"
+    },
+    {
+      "gene": "PWP2",
+      "training_neighbors_1hop": "4",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.032631642004679794",
+      "rmse_graph_retrieval": "0.03415540878166519",
+      "gain_vs_genept_retrieval": "-0.0004642644207219146"
+    },
+    {
+      "gene": "QARS",
+      "training_neighbors_1hop": "0",
+      "coverage_bin_1hop": "0",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.058905813759209495",
+      "gain_vs_genept_retrieval": "-0.022474428262388844"
+    },
+    {
+      "gene": "RARS2",
+      "training_neighbors_1hop": "2",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.023435049920714927",
+      "rmse_graph_retrieval": "0.024235484624469995",
+      "gain_vs_genept_retrieval": "0.004304737902594703"
+    },
+    {
+      "gene": "RBM19",
+      "training_neighbors_1hop": "2",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.029939394957743073",
+      "rmse_graph_retrieval": "0.042631408771835695",
+      "gain_vs_genept_retrieval": "0.0036239679945604605"
+    },
+    {
+      "gene": "RBM28",
+      "training_neighbors_1hop": "10",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.03424868705808388",
+      "rmse_graph_retrieval": "0.035615047893258735",
+      "gain_vs_genept_retrieval": "0.0214844757274451"
+    },
+    {
+      "gene": "RBM39",
+      "training_neighbors_1hop": "6",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.03941201956150959",
+      "rmse_graph_retrieval": "0.04680989160372415",
+      "gain_vs_genept_retrieval": "0.0004115587422485259"
+    },
+    {
+      "gene": "RBM42",
+      "training_neighbors_1hop": "3",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.04232363937682815",
+      "rmse_graph_retrieval": "0.042347809069305097",
+      "gain_vs_genept_retrieval": "0.0024726692562551528"
+    },
+    {
+      "gene": "RBX1",
+      "training_neighbors_1hop": "11",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.033475534447237804",
+      "rmse_graph_retrieval": "0.04555092730625272",
+      "gain_vs_genept_retrieval": "0.0010601756869390994"
+    },
+    {
+      "gene": "RCC1",
+      "training_neighbors_1hop": "3",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.0375068144105754",
+      "rmse_graph_retrieval": "0.03430270846796548",
+      "gain_vs_genept_retrieval": "-0.005455520094922301"
+    },
+    {
+      "gene": "RFC3",
+      "training_neighbors_1hop": "6",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.03580765348801794",
+      "rmse_graph_retrieval": "0.017498829949500683",
+      "gain_vs_genept_retrieval": "0.008208646449341224"
+    },
+    {
+      "gene": "RFC4",
+      "training_neighbors_1hop": "5",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.03472515307254473",
+      "rmse_graph_retrieval": "0.028183183258819685",
+      "gain_vs_genept_retrieval": "0.005317351327816151"
+    },
+    {
+      "gene": "RIOK1",
+      "training_neighbors_1hop": "5",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.043773114938508745",
+      "rmse_graph_retrieval": "0.026702923970430763",
+      "gain_vs_genept_retrieval": "0.003553195964430742"
+    },
+    {
+      "gene": "RNF40",
+      "training_neighbors_1hop": "4",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.053531114846035406",
+      "rmse_graph_retrieval": "0.03493607164042665",
+      "gain_vs_genept_retrieval": "-0.007866350004038226"
+    },
+    {
+      "gene": "RNGTT",
+      "training_neighbors_1hop": "5",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.057120917583810785",
+      "rmse_graph_retrieval": "0.041438837546846845",
+      "gain_vs_genept_retrieval": "-0.010056936553803797"
+    },
+    {
+      "gene": "RNMT",
+      "training_neighbors_1hop": "4",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.058597817447964134",
+      "rmse_graph_retrieval": "0.0360736959316416",
+      "gain_vs_genept_retrieval": "0.002416016296948917"
+    },
+    {
+      "gene": "RPF1",
+      "training_neighbors_1hop": "7",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.0309219569655299",
+      "rmse_graph_retrieval": "0.022300638772280647",
+      "gain_vs_genept_retrieval": "0.0193050752002583"
+    },
+    {
+      "gene": "RPL10",
+      "training_neighbors_1hop": "0",
+      "coverage_bin_1hop": "0",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.0587348980634051",
+      "gain_vs_genept_retrieval": "-0.030803770602201172"
+    },
+    {
+      "gene": "RPL10A",
+      "training_neighbors_1hop": "14",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.04382690891418415",
+      "rmse_graph_retrieval": "0.037034479208283996",
+      "gain_vs_genept_retrieval": "-0.001888405143399531"
+    },
+    {
+      "gene": "RPL11",
+      "training_neighbors_1hop": "11",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.04068503205651865",
+      "rmse_graph_retrieval": "0.026688442607582102",
+      "gain_vs_genept_retrieval": "-0.009981179009496296"
+    },
+    {
+      "gene": "RPL13",
+      "training_neighbors_1hop": "15",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.045120860837547",
+      "rmse_graph_retrieval": "0.04023686622522725",
+      "gain_vs_genept_retrieval": "0.03747183259007923"
+    },
+    {
+      "gene": "RPL18",
+      "training_neighbors_1hop": "11",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.04543293356005413",
+      "rmse_graph_retrieval": "0.03849372414337885",
+      "gain_vs_genept_retrieval": "-0.015001112622430837"
+    },
+    {
+      "gene": "RPL35A",
+      "training_neighbors_1hop": "0",
+      "coverage_bin_1hop": "0",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.0622940743026081",
+      "gain_vs_genept_retrieval": "-0.03304661395714148"
+    },
+    {
+      "gene": "RPL8",
+      "training_neighbors_1hop": "20",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.044043559389926545",
+      "rmse_graph_retrieval": "0.03833690381067742",
+      "gain_vs_genept_retrieval": "-0.019019185351981955"
+    },
+    {
+      "gene": "RPL9",
+      "training_neighbors_1hop": "17",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.04370248319343065",
+      "rmse_graph_retrieval": "0.03664295307257488",
+      "gain_vs_genept_retrieval": "-0.014424395101958917"
+    },
+    {
+      "gene": "RPP14",
+      "training_neighbors_1hop": "6",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.027903855364167347",
+      "rmse_graph_retrieval": "0.032650529228059555",
+      "gain_vs_genept_retrieval": "-0.0007439272511873402"
+    },
+    {
+      "gene": "RPS14",
+      "training_neighbors_1hop": "19",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.04474033823816947",
+      "rmse_graph_retrieval": "0.0380545261479039",
+      "gain_vs_genept_retrieval": "-0.0060591139842109815"
+    },
+    {
+      "gene": "RPS19",
+      "training_neighbors_1hop": "13",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.04371146331098227",
+      "rmse_graph_retrieval": "0.038728558167154155",
+      "gain_vs_genept_retrieval": "-0.00709938311660694"
+    },
+    {
+      "gene": "RPS21",
+      "training_neighbors_1hop": "15",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.041381169371918304",
+      "rmse_graph_retrieval": "0.03998235027080227",
+      "gain_vs_genept_retrieval": "0.0026139168196575024"
+    },
+    {
+      "gene": "RPS23",
+      "training_neighbors_1hop": "14",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.045005911666041815",
+      "rmse_graph_retrieval": "0.050775522844093535",
+      "gain_vs_genept_retrieval": "-0.0142673343237327"
+    },
+    {
+      "gene": "RPS26",
+      "training_neighbors_1hop": "11",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.036987572295272296",
+      "rmse_graph_retrieval": "0.049733260113872815",
+      "gain_vs_genept_retrieval": "-0.008333563961899562"
+    },
+    {
+      "gene": "RPS5",
+      "training_neighbors_1hop": "16",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.04198040098539293",
+      "rmse_graph_retrieval": "0.04635240613609651",
+      "gain_vs_genept_retrieval": "-0.01304478227295109"
+    },
+    {
+      "gene": "RPS6",
+      "training_neighbors_1hop": "16",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.04273070230233671",
+      "rmse_graph_retrieval": "0.05276885491765597",
+      "gain_vs_genept_retrieval": "-0.016446731021429017"
+    },
+    {
+      "gene": "RRN3",
+      "training_neighbors_1hop": "2",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.03994079331284162",
+      "rmse_graph_retrieval": "0.04295476735039731",
+      "gain_vs_genept_retrieval": "0.009915869904392909"
+    },
+    {
+      "gene": "RRP7A",
+      "training_neighbors_1hop": "3",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.031749076070105214",
+      "rmse_graph_retrieval": "0.041773078373065646",
+      "gain_vs_genept_retrieval": "-0.002314959762092207"
+    },
+    {
+      "gene": "SAP18",
+      "training_neighbors_1hop": "2",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.034309482208223475",
+      "rmse_graph_retrieval": "0.050006240504794824",
+      "gain_vs_genept_retrieval": "0.0016292115989367667"
+    },
+    {
+      "gene": "SART3",
+      "training_neighbors_1hop": "5",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.04962733202286935",
+      "rmse_graph_retrieval": "0.030937794298460043",
+      "gain_vs_genept_retrieval": "0.008878974910179072"
+    },
+    {
+      "gene": "SCAF1",
+      "training_neighbors_1hop": "1",
+      "coverage_bin_1hop": "1",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.0886279666171646",
+      "gain_vs_genept_retrieval": "-0.05870084024439054"
+    },
+    {
+      "gene": "SCFD1",
+      "training_neighbors_1hop": "0",
+      "coverage_bin_1hop": "0",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.027472114122789038",
+      "gain_vs_genept_retrieval": "0.0042209311617709445"
+    },
+    {
+      "gene": "SDC1",
+      "training_neighbors_1hop": "0",
+      "coverage_bin_1hop": "0",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.026742304249453425",
+      "gain_vs_genept_retrieval": "0.0013298282503502769"
+    },
+    {
+      "gene": "SEC13",
+      "training_neighbors_1hop": "8",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.030146149226181765",
+      "rmse_graph_retrieval": "0.040165052607767225",
+      "gain_vs_genept_retrieval": "0.007271723999628596"
+    },
+    {
+      "gene": "SF3A2",
+      "training_neighbors_1hop": "16",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.040237617850208955",
+      "rmse_graph_retrieval": "0.03629066929334345",
+      "gain_vs_genept_retrieval": "0.002501973536127501"
+    },
+    {
+      "gene": "SF3B2",
+      "training_neighbors_1hop": "14",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.043541399235325635",
+      "rmse_graph_retrieval": "0.06382626301794156",
+      "gain_vs_genept_retrieval": "0.006682954924797174"
+    },
+    {
+      "gene": "SF3B3",
+      "training_neighbors_1hop": "12",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.04197713762745844",
+      "rmse_graph_retrieval": "0.04088653297142648",
+      "gain_vs_genept_retrieval": "0.013485146242834097"
+    },
+    {
+      "gene": "SFPQ",
+      "training_neighbors_1hop": "1",
+      "coverage_bin_1hop": "1",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.10289396558065465",
+      "gain_vs_genept_retrieval": "-0.006818649198242904"
+    },
+    {
+      "gene": "SFSWAP",
+      "training_neighbors_1hop": "2",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.04564587591092517",
+      "rmse_graph_retrieval": "0.03334017195330464",
+      "gain_vs_genept_retrieval": "0.0028022943830051383"
+    },
+    {
+      "gene": "SIN3A",
+      "training_neighbors_1hop": "2",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.05293663307374015",
+      "rmse_graph_retrieval": "0.03892529323462911",
+      "gain_vs_genept_retrieval": "-0.009096532734854713"
+    },
+    {
+      "gene": "SLU7",
+      "training_neighbors_1hop": "5",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.032376391292342745",
+      "rmse_graph_retrieval": "0.07420463691164979",
+      "gain_vs_genept_retrieval": "-0.005753523325586332"
+    },
+    {
+      "gene": "SMC4",
+      "training_neighbors_1hop": "2",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.026858006150285538",
+      "rmse_graph_retrieval": "0.02379750279517156",
+      "gain_vs_genept_retrieval": "0.004247823974674134"
+    },
+    {
+      "gene": "SMG5",
+      "training_neighbors_1hop": "2",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.01803935639331961",
+      "rmse_graph_retrieval": "0.05510924429311518",
+      "gain_vs_genept_retrieval": "0.012062818535165741"
+    },
+    {
+      "gene": "SNAPC3",
+      "training_neighbors_1hop": "5",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.030132080932100788",
+      "rmse_graph_retrieval": "0.024267258634116152",
+      "gain_vs_genept_retrieval": "0.007019071139832207"
+    },
+    {
+      "gene": "SNRNP200",
+      "training_neighbors_1hop": "18",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.04037694142042312",
+      "rmse_graph_retrieval": "0.04871378439005381",
+      "gain_vs_genept_retrieval": "-0.0001442676613581384"
+    },
+    {
+      "gene": "SNRNP27",
+      "training_neighbors_1hop": "4",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.04677504025407809",
+      "rmse_graph_retrieval": "0.05828680348882846",
+      "gain_vs_genept_retrieval": "-0.0060019097181605655"
+    },
+    {
+      "gene": "SNRNP48",
+      "training_neighbors_1hop": "5",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.022491563928115212",
+      "rmse_graph_retrieval": "0.024518112124669474",
+      "gain_vs_genept_retrieval": "0.011166357755388153"
+    },
+    {
+      "gene": "SNRPD1",
+      "training_neighbors_1hop": "16",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.0481669078491779",
+      "rmse_graph_retrieval": "0.06360021907797915",
+      "gain_vs_genept_retrieval": "0.0029685609611982133"
+    },
+    {
+      "gene": "SNRPE",
+      "training_neighbors_1hop": "23",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.04679328689034433",
+      "rmse_graph_retrieval": "0.06738075695289307",
+      "gain_vs_genept_retrieval": "-0.007390188304932023"
+    },
+    {
+      "gene": "SNRPG",
+      "training_neighbors_1hop": "26",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.047240131853036965",
+      "rmse_graph_retrieval": "0.0324226960118939",
+      "gain_vs_genept_retrieval": "0.0037479355068526926"
+    },
+    {
+      "gene": "SON",
+      "training_neighbors_1hop": "2",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.04657499508176539",
+      "rmse_graph_retrieval": "0.07478148507337885",
+      "gain_vs_genept_retrieval": "-0.007922421513796032"
+    },
+    {
+      "gene": "SPC25",
+      "training_neighbors_1hop": "4",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.026186597628315048",
+      "rmse_graph_retrieval": "0.04172830013593952",
+      "gain_vs_genept_retrieval": "0.004373988525158717"
+    },
+    {
+      "gene": "SPCS3",
+      "training_neighbors_1hop": "1",
+      "coverage_bin_1hop": "1",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.05065270027151876",
+      "gain_vs_genept_retrieval": "-0.008878271430509753"
+    },
+    {
+      "gene": "SRBD1",
+      "training_neighbors_1hop": "2",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.05775008364509975",
+      "rmse_graph_retrieval": "0.05827056122315879",
+      "gain_vs_genept_retrieval": "-0.02584983665577325"
+    },
+    {
+      "gene": "SRFBP1",
+      "training_neighbors_1hop": "4",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.039225721765683855",
+      "rmse_graph_retrieval": "0.030620069113201316",
+      "gain_vs_genept_retrieval": "0.021776786147557285"
+    },
+    {
+      "gene": "SRP68",
+      "training_neighbors_1hop": "5",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.04700072233339171",
+      "rmse_graph_retrieval": "0.04095022409964802",
+      "gain_vs_genept_retrieval": "0.011259514938327095"
+    },
+    {
+      "gene": "SRRM1",
+      "training_neighbors_1hop": "7",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.055456520279156034",
+      "rmse_graph_retrieval": "0.0398146812121553",
+      "gain_vs_genept_retrieval": "0.004284757431432827"
+    },
+    {
+      "gene": "SSRP1",
+      "training_neighbors_1hop": "7",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.06632827051592415",
+      "rmse_graph_retrieval": "0.03514869111275101",
+      "gain_vs_genept_retrieval": "0.006652619225692422"
+    },
+    {
+      "gene": "SUGT1",
+      "training_neighbors_1hop": "1",
+      "coverage_bin_1hop": "1",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.04728554175141897",
+      "gain_vs_genept_retrieval": "-0.0029225517978221094"
+    },
+    {
+      "gene": "SURF6",
+      "training_neighbors_1hop": "5",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.023800997885816196",
+      "rmse_graph_retrieval": "0.025166801344377036",
+      "gain_vs_genept_retrieval": "0.007555867099540661"
+    },
+    {
+      "gene": "TAF10",
+      "training_neighbors_1hop": "7",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.049108188669477026",
+      "rmse_graph_retrieval": "0.0583765829978445",
+      "gain_vs_genept_retrieval": "0.007509141099173"
+    },
+    {
+      "gene": "TAF6",
+      "training_neighbors_1hop": "7",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.04551885678994455",
+      "rmse_graph_retrieval": "0.03146535230067576",
+      "gain_vs_genept_retrieval": "0.007376765049633291"
+    },
+    {
+      "gene": "TBL3",
+      "training_neighbors_1hop": "11",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.035266514772220446",
+      "rmse_graph_retrieval": "0.02958373155590607",
+      "gain_vs_genept_retrieval": "0.009410014771129658"
+    },
+    {
+      "gene": "TCP1",
+      "training_neighbors_1hop": "8",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.028168720021370244",
+      "rmse_graph_retrieval": "0.033595639193719426",
+      "gain_vs_genept_retrieval": "0.006540141330097428"
+    },
+    {
+      "gene": "TEX10",
+      "training_neighbors_1hop": "6",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.0333719250571608",
+      "rmse_graph_retrieval": "0.023041484867388315",
+      "gain_vs_genept_retrieval": "0.012373843068402578"
+    },
+    {
+      "gene": "THOC7",
+      "training_neighbors_1hop": "5",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.03970114323853074",
+      "rmse_graph_retrieval": "0.02542802808021122",
+      "gain_vs_genept_retrieval": "0.008252064010261153"
+    },
+    {
+      "gene": "TRMT10C",
+      "training_neighbors_1hop": "2",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.03570415680062087",
+      "rmse_graph_retrieval": "0.03718320966295135",
+      "gain_vs_genept_retrieval": "-0.0006711672143633954"
+    },
+    {
+      "gene": "TRMT5",
+      "training_neighbors_1hop": "0",
+      "coverage_bin_1hop": "0",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.038539946416762214",
+      "gain_vs_genept_retrieval": "-0.007094228854849387"
+    },
+    {
+      "gene": "TSEN2",
+      "training_neighbors_1hop": "1",
+      "coverage_bin_1hop": "1",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.04919543320273931",
+      "gain_vs_genept_retrieval": "-0.00802384920345952"
+    },
+    {
+      "gene": "TSR1",
+      "training_neighbors_1hop": "8",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.031182870463487406",
+      "rmse_graph_retrieval": "0.02546231175606857",
+      "gain_vs_genept_retrieval": "-0.0005655070578225799"
+    },
+    {
+      "gene": "TSR2",
+      "training_neighbors_1hop": "5",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.03480339746869937",
+      "rmse_graph_retrieval": "0.045795182299053445",
+      "gain_vs_genept_retrieval": "-0.0011331491364247187"
+    },
+    {
+      "gene": "TTC27",
+      "training_neighbors_1hop": "3",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.04172920292597849",
+      "rmse_graph_retrieval": "0.05901209638617241",
+      "gain_vs_genept_retrieval": "-0.013065998174324966"
+    },
+    {
+      "gene": "TXN",
+      "training_neighbors_1hop": "0",
+      "coverage_bin_1hop": "0",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.03576431123059035",
+      "gain_vs_genept_retrieval": "0.005725045467222252"
+    },
+    {
+      "gene": "U2AF1",
+      "training_neighbors_1hop": "3",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.04914137840385168",
+      "rmse_graph_retrieval": "0.06124724505123796",
+      "gain_vs_genept_retrieval": "-0.01401233299886416"
+    },
+    {
+      "gene": "UQCRB",
+      "training_neighbors_1hop": "4",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.02270155570062729",
+      "rmse_graph_retrieval": "0.024776515319284088",
+      "gain_vs_genept_retrieval": "0.001486838506649768"
+    },
+    {
+      "gene": "USP36",
+      "training_neighbors_1hop": "1",
+      "coverage_bin_1hop": "1",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.026296931922317298",
+      "gain_vs_genept_retrieval": "0.011078776367265456"
+    },
+    {
+      "gene": "UTP3",
+      "training_neighbors_1hop": "12",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.030950714556956596",
+      "rmse_graph_retrieval": "0.04790669490199145",
+      "gain_vs_genept_retrieval": "0.002970162710790314"
+    },
+    {
+      "gene": "VPS29",
+      "training_neighbors_1hop": "1",
+      "coverage_bin_1hop": "1",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.03359166767178069",
+      "gain_vs_genept_retrieval": "0.005239608852186085"
+    },
+    {
+      "gene": "VPS54",
+      "training_neighbors_1hop": "1",
+      "coverage_bin_1hop": "1",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.02357072228295321",
+      "gain_vs_genept_retrieval": "-0.0022186628203444067"
+    },
+    {
+      "gene": "VPS72",
+      "training_neighbors_1hop": "6",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.05170514652049087",
+      "rmse_graph_retrieval": "0.044071402941063084",
+      "gain_vs_genept_retrieval": "0.00442699347545069"
+    },
+    {
+      "gene": "WBP11",
+      "training_neighbors_1hop": "6",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.04561241936578531",
+      "rmse_graph_retrieval": "0.028004234128390315",
+      "gain_vs_genept_retrieval": "0.009708672159171906"
+    },
+    {
+      "gene": "WDHD1",
+      "training_neighbors_1hop": "7",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.03221455967844294",
+      "rmse_graph_retrieval": "0.028207652485857666",
+      "gain_vs_genept_retrieval": "-0.004514207144457778"
+    },
+    {
+      "gene": "WDR12",
+      "training_neighbors_1hop": "15",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.026315356050124042",
+      "rmse_graph_retrieval": "0.0233992536227742",
+      "gain_vs_genept_retrieval": "0.006599960097184544"
+    },
+    {
+      "gene": "WDR3",
+      "training_neighbors_1hop": "7",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.03019361532104036",
+      "rmse_graph_retrieval": "0.020543431667669677",
+      "gain_vs_genept_retrieval": "0.009408782965759633"
+    },
+    {
+      "gene": "WDR43",
+      "training_neighbors_1hop": "10",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.03498559767784943",
+      "rmse_graph_retrieval": "0.05414176559129953",
+      "gain_vs_genept_retrieval": "0.002004029037384482"
+    },
+    {
+      "gene": "WDR5",
+      "training_neighbors_1hop": "7",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.04379162858233852",
+      "rmse_graph_retrieval": "0.06883893638321935",
+      "gain_vs_genept_retrieval": "-0.0012232087624909488"
+    },
+    {
+      "gene": "WDR70",
+      "training_neighbors_1hop": "6",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.03976659545002075",
+      "rmse_graph_retrieval": "0.04313082165631546",
+      "gain_vs_genept_retrieval": "0.005975090635212517"
+    },
+    {
+      "gene": "WDR82",
+      "training_neighbors_1hop": "6",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.04443529356116428",
+      "rmse_graph_retrieval": "0.061572143921351026",
+      "gain_vs_genept_retrieval": "0.006171677518660761"
+    },
+    {
+      "gene": "WDTC1",
+      "training_neighbors_1hop": "5",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.022525001630995495",
+      "rmse_graph_retrieval": "0.046476535492685614",
+      "gain_vs_genept_retrieval": "-0.0013354791099356653"
+    },
+    {
+      "gene": "XPO1",
+      "training_neighbors_1hop": "7",
+      "coverage_bin_1hop": "5+",
+      "response_dispersion_1hop": "0.04426749461972281",
+      "rmse_graph_retrieval": "0.06683724973145401",
+      "gain_vs_genept_retrieval": "0.004646351483050329"
+    },
+    {
+      "gene": "XRCC6",
+      "training_neighbors_1hop": "2",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.045219398491606846",
+      "rmse_graph_retrieval": "0.053417204049609694",
+      "gain_vs_genept_retrieval": "0.010651938223851458"
+    },
+    {
+      "gene": "YEATS2",
+      "training_neighbors_1hop": "2",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.03016890669424913",
+      "rmse_graph_retrieval": "0.029606054967844846",
+      "gain_vs_genept_retrieval": "0.0014010169086282574"
+    },
+    {
+      "gene": "ZBTB17",
+      "training_neighbors_1hop": "1",
+      "coverage_bin_1hop": "1",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.06360796280944467",
+      "gain_vs_genept_retrieval": "-0.03348055221335801"
+    },
+    {
+      "gene": "ZCRB1",
+      "training_neighbors_1hop": "4",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.02268574192479417",
+      "rmse_graph_retrieval": "0.025962686412325874",
+      "gain_vs_genept_retrieval": "0.018257879521171104"
+    },
+    {
+      "gene": "ZNF335",
+      "training_neighbors_1hop": "0",
+      "coverage_bin_1hop": "0",
+      "response_dispersion_1hop": "",
+      "rmse_graph_retrieval": "0.028758472124214986",
+      "gain_vs_genept_retrieval": "-0.0013529135596896738"
+    },
+    {
+      "gene": "ZNHIT6",
+      "training_neighbors_1hop": "3",
+      "coverage_bin_1hop": "2-4",
+      "response_dispersion_1hop": "0.05963629155648772",
+      "rmse_graph_retrieval": "0.03591861006047069",
+      "gain_vs_genept_retrieval": "0.007307325100652774"
+    }
+  ]
+}

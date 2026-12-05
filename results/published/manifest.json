@@ -1,0 +1,245 @@
+{
+  "schema_version": "graphperturb_published_results_v1",
+  "status": "copied_existing_evidence_not_recomputed",
+  "path_normalization": "Historical source-checkout and compute-workspace prefixes are replaced with source://scpdr/.",
+  "notes": [
+    "source URIs identify historical provenance and are not resolvable data download URLs",
+    "copy means original text except normalized private path prefixes",
+    "jq projections remove only declared fields; retained numerical values are not recomputed",
+    "graph_evidence_results.json is repeated in two dataset folders for self-contained readers"
+  ],
+  "files": [
+    {
+      "path": "tahoe/data_figures_summary.json",
+      "source": "source://scpdr/docs/blog/assets/data_figures_summary.json",
+      "source_sha256": "68f665fa0bbeec965dd8ec1f9026b93c2fc012b6ac0c31334033150bc8884d0f",
+      "sha256": "c8a3967f76750ca543372fda872aafaee1531fe6a18a0c645a96de629270849e",
+      "projection": "copy"
+    },
+    {
+      "path": "tahoe/mean_response_harmonized_metrics.json",
+      "source": "source://scpdr/docs/blog/assets/mean_response_harmonized_metrics.json",
+      "source_sha256": "ea92d210047615efc158bd79ac22dd8e8243b597d15e734f41480ecc1cef51ba",
+      "sha256": "ea92d210047615efc158bd79ac22dd8e8243b597d15e734f41480ecc1cef51ba",
+      "projection": "copy"
+    },
+    {
+      "path": "tahoe/tahoe_response_figure_data.json",
+      "source": "source://scpdr/docs/blog/assets/tahoe_response_figure_data.json",
+      "source_sha256": "43b0602c0c85c4853a0f95fbabd9277732c37ce903ef7cb73fb0dc957a4eab3a",
+      "sha256": "43b0602c0c85c4853a0f95fbabd9277732c37ce903ef7cb73fb0dc957a4eab3a",
+      "projection": "copy"
+    },
+    {
+      "path": "tahoe/mean_response_extension_figure_data.json",
+      "source": "source://scpdr/docs/blog/assets/mean_response_extension_figure_data.json",
+      "source_sha256": "3849384b46ac2968e2cc6ed35b2fbcbd793b1b2e15fef1015a5f2538e8d43ce0",
+      "sha256": "3849384b46ac2968e2cc6ed35b2fbcbd793b1b2e15fef1015a5f2538e8d43ce0",
+      "projection": "copy"
+    },
+    {
+      "path": "tahoe/mean_response_numerical_results.json",
+      "source": "source://scpdr/docs/blog/assets/mean_response_numerical_results.json",
+      "source_sha256": "3e57370a689ff444bf4705bbc4ef10ca4724837bb5ba5a82e03d5a37cb32685b",
+      "sha256": "9c9dc8bc38c76a3ef37e306476c422731a349829da9bd29a22e49f498a390afb",
+      "projection": "del(.tasks[].repetition_records)"
+    },
+    {
+      "path": "tahoe/mean_response_extension_numerical_results.json",
+      "source": "source://scpdr/docs/blog/assets/mean_response_extension_numerical_results.json",
+      "source_sha256": "d39405a50b115df49b19ecdf19c497420bc32c28a8ad0d0bf10e0971209cdb33",
+      "sha256": "e3fe6e77824f38a43f1a3c7a6c5443eaabd89e4708f32708fea7519151c23eb6",
+      "projection": "del(.diagnostics)"
+    },
+    {
+      "path": "synthetic/synthetic_fixed_network_results.json",
+      "source": "source://scpdr/docs/blog/assets/mean_response_extension_numerical_results.json",
+      "source_sha256": "d39405a50b115df49b19ecdf19c497420bc32c28a8ad0d0bf10e0971209cdb33",
+      "sha256": "820e85f063065d491bae880ecc273dbcfa1d3939e3b32d89b5a4945bfe4844e1",
+      "projection": "{schema_version,diagnostics,identity_labels}"
+    },
+    {
+      "path": "k562/graph_evidence_results.json",
+      "source": "source://scpdr/docs/blog/assets/graph_evidence_results.json",
+      "source_sha256": "5f13f1fbc283d4ee657eb16e413f4d3769571d59cb5e770e8e07bdd7deb5f417",
+      "sha256": "5f13f1fbc283d4ee657eb16e413f4d3769571d59cb5e770e8e07bdd7deb5f417",
+      "projection": "copy"
+    },
+    {
+      "path": "synthetic/graph_evidence_results.json",
+      "source": "source://scpdr/docs/blog/assets/graph_evidence_results.json",
+      "source_sha256": "5f13f1fbc283d4ee657eb16e413f4d3769571d59cb5e770e8e07bdd7deb5f417",
+      "sha256": "5f13f1fbc283d4ee657eb16e413f4d3769571d59cb5e770e8e07bdd7deb5f417",
+      "projection": "copy"
+    },
+    {
+      "path": "k562/response_transfer_figure_data.json",
+      "source": "source://scpdr/docs/blog/assets/response_transfer_figure_data.json",
+      "source_sha256": "6d753dbecaf8035307c177a00db506849e51033d0d6db96075616b663693d70f",
+      "sha256": "6d753dbecaf8035307c177a00db506849e51033d0d6db96075616b663693d70f",
+      "projection": "copy"
+    },
+    {
+      "path": "norman/norman_response_results.json",
+      "source": "source://scpdr/docs/blog/assets/norman_response_results.json",
+      "source_sha256": "c47f5b83fea7e568dae3011552adbff753e8e877722463d9d136f21e77d86d71",
+      "sha256": "4839f04161aea5b513f39041bfea55324d919b691561f5589bfc56910204890d",
+      "projection": "copy"
+    },
+    {
+      "path": "prism/summary.json",
+      "source": "source://scpdr/docs/blog/assets/version_a/summary.json",
+      "source_sha256": "1f71f4c8cc141b4c49e6833e5a9b6660248a9c4fb62df54a6de2a49e90e66daf",
+      "sha256": "1f71f4c8cc141b4c49e6833e5a9b6660248a9c4fb62df54a6de2a49e90e66daf",
+      "projection": "copy"
+    },
+    {
+      "path": "prism/egfr_example_edges.csv",
+      "source": "repository://docs/assets/prism/egfr_example_edges.csv",
+      "source_sha256": "9358518db9cd163dbc89b468017aa15874bd78c82de826d0717719603f10e7f2",
+      "sha256": "9358518db9cd163dbc89b468017aa15874bd78c82de826d0717719603f10e7f2",
+      "projection": "copy"
+    },
+    {
+      "path": "prism/figure_contrasts.csv",
+      "source": "repository://docs/assets/prism/figure_contrasts.csv",
+      "source_sha256": "870a000ecd97af09b17518169682e49fc533391706e12ca13e4af24b4d521085",
+      "sha256": "870a000ecd97af09b17518169682e49fc533391706e12ca13e4af24b4d521085",
+      "projection": "copy"
+    },
+    {
+      "path": "prism/validation_metrics.csv",
+      "source": "repository://docs/assets/prism/validation_metrics.csv",
+      "source_sha256": "224ba12f63ea0b04333dcdcf919144a2ede5c21437d46cba59c8d8d2326f1ba8",
+      "sha256": "224ba12f63ea0b04333dcdcf919144a2ede5c21437d46cba59c8d8d2326f1ba8",
+      "projection": "copy"
+    },
+    {
+      "path": "prism/elastic_net_residual_results.json",
+      "source": "repository://docs/assets/prism/elastic_net_residual_results.json",
+      "source_sha256": "25634def7a4903effdcb022245636e3ed902132826d3d3c5f5ace32ad9f5949b",
+      "sha256": "25634def7a4903effdcb022245636e3ed902132826d3d3c5f5ace32ad9f5949b",
+      "projection": "copy"
+    },
+    {
+      "path": "tahoe/tahoe_additional_contrasts.csv",
+      "source": "repository://docs/assets/supplement/tahoe_additional_contrasts.csv",
+      "source_sha256": "2034ed02af92d74b0ab2cab6bd55723e5ddeb46c5efd13cb0cfe9051e23f2077",
+      "sha256": "2034ed02af92d74b0ab2cab6bd55723e5ddeb46c5efd13cb0cfe9051e23f2077",
+      "projection": "copy"
+    },
+    {
+      "path": "tahoe/tahoe_repeated_results.csv",
+      "source": "repository://docs/assets/supplement/tahoe_repeated_results.csv",
+      "source_sha256": "6adf4e1337b41d614579826f72667abcd424b7250caabc896b994ec6e684f447",
+      "sha256": "6adf4e1337b41d614579826f72667abcd424b7250caabc896b994ec6e684f447",
+      "projection": "copy"
+    },
+    {
+      "path": "k562/k562_neighbour_coverage.json",
+      "source": "repository://docs/assets/supplement/k562_neighbour_coverage.json",
+      "source_sha256": "fcd5f6883ba77b4bd974c85408fc40fb613eed343e3935c212f0dd32743e5326",
+      "sha256": "fcd5f6883ba77b4bd974c85408fc40fb613eed343e3935c212f0dd32743e5326",
+      "projection": "copy"
+    },
+    {
+      "path": "prism/prism_saved_prediction_summary.json",
+      "source": "repository://docs/assets/supplement/prism_saved_prediction_summary.json",
+      "source_sha256": "1f71f4c8cc141b4c49e6833e5a9b6660248a9c4fb62df54a6de2a49e90e66daf",
+      "sha256": "1f71f4c8cc141b4c49e6833e5a9b6660248a9c4fb62df54a6de2a49e90e66daf",
+      "projection": "copy"
+    },
+    {
+      "path": "tahoe/tahoe_discrimination_results.json",
+      "source": "repository://docs/assets/supplement/tahoe_discrimination_results.json",
+      "source_sha256": "5a95ccf6d07f09dc4b6034e56e30738d090b0c046dd52fb98d0e1103d30addc9",
+      "sha256": "5a95ccf6d07f09dc4b6034e56e30738d090b0c046dd52fb98d0e1103d30addc9",
+      "projection": "copy"
+    },
+    {
+      "path": "k562/adapert_evaluation_audit/pseudobulk_checks_seed1.json",
+      "source": "source://scpdr/results/campaign_4/k562/publication_replay/pseudobulk_checks_seed1.json",
+      "source_sha256": "bb99adaea059d979bb5e3b40951b434313a05524895af944cc25141f022a8345",
+      "sha256": "bb99adaea059d979bb5e3b40951b434313a05524895af944cc25141f022a8345",
+      "projection": "copy"
+    },
+    {
+      "path": "k562/adapert_evaluation_audit/pseudobulk_checks_seed2.json",
+      "source": "source://scpdr/results/campaign_4/k562/publication_replay/pseudobulk_checks_seed2.json",
+      "source_sha256": "2fc46826b6cc88c2d9fb15e88041325b9aa4b34209b5b651d471e7ac25015f66",
+      "sha256": "2fc46826b6cc88c2d9fb15e88041325b9aa4b34209b5b651d471e7ac25015f66",
+      "projection": "copy"
+    },
+    {
+      "path": "k562/adapert_evaluation_audit/pseudobulk_checks_seed3.json",
+      "source": "source://scpdr/results/campaign_4/k562/publication_replay/pseudobulk_checks_seed3.json",
+      "source_sha256": "1ee91ab344fde30204528dd2f399cf37874cf666a6afaee3318050d090e6435c",
+      "sha256": "1ee91ab344fde30204528dd2f399cf37874cf666a6afaee3318050d090e6435c",
+      "projection": "copy"
+    },
+    {
+      "path": "k562/adapert_evaluation_audit/convention_variants_seed1.json",
+      "source": "source://scpdr/results/campaign_4/k562/publication_replay/convention_variants_seed1.json",
+      "source_sha256": "348494bfe2c21675f1d10b784c97e4edc302dfe31dcf754f12c8f23096e59203",
+      "sha256": "348494bfe2c21675f1d10b784c97e4edc302dfe31dcf754f12c8f23096e59203",
+      "projection": "copy"
+    },
+    {
+      "path": "k562/adapert_evaluation_audit/convention_variants_seed2.json",
+      "source": "source://scpdr/results/campaign_4/k562/publication_replay/convention_variants_seed2.json",
+      "source_sha256": "604fb4120878ee7731135cf266ef210db0649a908b723738fd1ebc6f5f499c67",
+      "sha256": "604fb4120878ee7731135cf266ef210db0649a908b723738fd1ebc6f5f499c67",
+      "projection": "copy"
+    },
+    {
+      "path": "k562/adapert_evaluation_audit/convention_variants_seed3.json",
+      "source": "source://scpdr/results/campaign_4/k562/publication_replay/convention_variants_seed3.json",
+      "source_sha256": "15cb973be63eab7efde946945afdd6542af8ee74627f29479742e59d6c423818",
+      "sha256": "15cb973be63eab7efde946945afdd6542af8ee74627f29479742e59d6c423818",
+      "projection": "copy"
+    },
+    {
+      "path": "k562/adapert_evaluation_audit/scores_cell_eval_0.5.43.json",
+      "source": "source://scpdr/results/campaign_4/k562/publication_replay/evaluator_version_check/scores_cell_eval_0.5.43.json",
+      "source_sha256": "8e3cb76f96a05edcc96fed794f6a9a3dfe344b62fc4978693f917fb5796a4512",
+      "sha256": "8e3cb76f96a05edcc96fed794f6a9a3dfe344b62fc4978693f917fb5796a4512",
+      "projection": "copy"
+    },
+    {
+      "path": "k562/adapert_evaluation_audit/scores_cell_eval_0.6.8.json",
+      "source": "source://scpdr/results/campaign_4/k562/publication_replay/evaluator_version_check/scores_cell_eval_0.6.8.json",
+      "source_sha256": "6a3970185d4c8cf7027d25fa4127432cc46fa184cb14199d95a32d5388ab6e56",
+      "sha256": "6a3970185d4c8cf7027d25fa4127432cc46fa184cb14199d95a32d5388ab6e56",
+      "projection": "copy"
+    },
+    {
+      "path": "k562/adapert_evaluation_audit/scores_cell_eval_0.8.1.json",
+      "source": "source://scpdr/results/campaign_4/k562/publication_replay/evaluator_version_check/scores_cell_eval_0.8.1.json",
+      "source_sha256": "84e664ca8120d868f5ccb3f7dfddd8cad91731581d419313249e6d15c5dfcd9d",
+      "sha256": "84e664ca8120d868f5ccb3f7dfddd8cad91731581d419313249e6d15c5dfcd9d",
+      "projection": "copy"
+    },
+    {
+      "path": "synthetic/fixed_network_contract.json",
+      "source": "source://scpdr/results/campaign_2/extension_001/capability/contract.json",
+      "source_sha256": "a59cd06b03dff0b675eded01e509a0280b4afde1de6c7ad89ee5fbd72506d49e",
+      "sha256": "a59cd06b03dff0b675eded01e509a0280b4afde1de6c7ad89ee5fbd72506d49e",
+      "projection": "copy"
+    }
+  ],
+  "audit_context": {
+    "public_base_revision": "066d8092563026d8b4b3976f3c3ee5b8c5d0a576",
+    "source_repository_context_revision": "20f2cede9617be8c0b0751eaadbef4b25ee2d3e8",
+    "note": "Context revisions locate the checkouts; per-file hashes identify saved artifacts, including files outside version control.",
+    "articles": [
+      {
+        "source": "source://scpdr/dist/medium-transfer/article.html",
+        "sha256": "c1a0f8c7afd3486a13d7438ed773d7ff253d7f549b935f57e67e78120f9d8d66"
+      },
+      {
+        "source": "source://scpdr/dist/medium-transfer/supporting-results/article.html",
+        "sha256": "9f33be49681b3d1048a96d78b1e4170c5e43627b600d4aca8f56045bc3339503"
+      }
+    ]
+  }
+}

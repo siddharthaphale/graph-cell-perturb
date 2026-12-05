@@ -1,0 +1,997 @@
+{
+  "schema_version": "compound_response_figures_1",
+  "contrasts": [
+    {
+      "contrast": "coverage_graph_correct_compounds_16_to_full",
+      "improvement": -0.0011610884004773824,
+      "lower": -0.003916649517515846,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "all",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.0014705561597764256
+    },
+    {
+      "contrast": "coverage_graph_correct_compounds_32_to_full",
+      "improvement": -0.0015442350783958939,
+      "lower": -0.0035379844211621773,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "all",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.0004586789092654443
+    },
+    {
+      "contrast": "coverage_graph_correct_compounds_8_to_full",
+      "improvement": 0.003766910130644117,
+      "lower": 0.0004296422892970976,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "all",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.0069525373922902445
+    },
+    {
+      "contrast": "coverage_graph_correct_origins_12_to_full",
+      "improvement": 0.020683889049185264,
+      "lower": 0.01756474138818237,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "all",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.02297526914519906
+    },
+    {
+      "contrast": "coverage_graph_correct_origins_12_to_full",
+      "improvement": 0.04537823645761428,
+      "lower": 0.04134705733539291,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "omitted_by_smaller_origin_subset",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.04856775235410592
+    },
+    {
+      "contrast": "coverage_graph_correct_origins_12_to_full",
+      "improvement": 2.1464941247198204e-05,
+      "lower": -0.002531663858288877,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "trained_by_smaller_origin_subset",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.0019667809761881013
+    },
+    {
+      "contrast": "coverage_graph_correct_origins_6_to_full",
+      "improvement": 0.03994981449700712,
+      "lower": 0.03421143927818681,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "all",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.04415969272884149
+    },
+    {
+      "contrast": "coverage_graph_correct_origins_6_to_full",
+      "improvement": 0.054356248663160196,
+      "lower": 0.04830585141248831,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "omitted_by_smaller_origin_subset",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.05896480815269419
+    },
+    {
+      "contrast": "coverage_graph_correct_origins_6_to_full",
+      "improvement": 0.0020051528541745736,
+      "lower": -0.0034070066086105315,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "trained_by_smaller_origin_subset",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.006055132464565417
+    },
+    {
+      "contrast": "coverage_mlp_annotations_compounds_16_to_full",
+      "improvement": -0.002223676830112661,
+      "lower": -0.005488786963070199,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "all",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.00045842722086171045
+    },
+    {
+      "contrast": "coverage_mlp_annotations_compounds_32_to_full",
+      "improvement": -0.002002512355480775,
+      "lower": -0.004267975746232378,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "all",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.00014891024545717827
+    },
+    {
+      "contrast": "coverage_mlp_annotations_compounds_8_to_full",
+      "improvement": 0.003782070298732478,
+      "lower": -0.00040617992937260015,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "all",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.007354868002571597
+    },
+    {
+      "contrast": "coverage_mlp_annotations_origins_12_to_full",
+      "improvement": 0.07193734435442115,
+      "lower": 0.06854804934471,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "all",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.075200431085721
+    },
+    {
+      "contrast": "coverage_mlp_annotations_origins_12_to_full",
+      "improvement": 0.14380663207132535,
+      "lower": 0.13708567153426604,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "omitted_by_smaller_origin_subset",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.15060023781706097
+    },
+    {
+      "contrast": "coverage_mlp_annotations_origins_12_to_full",
+      "improvement": 0.011805770997377023,
+      "lower": 0.007989425317011635,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "trained_by_smaller_origin_subset",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.016232707041970242
+    },
+    {
+      "contrast": "coverage_mlp_annotations_origins_6_to_full",
+      "improvement": 0.11438389084072628,
+      "lower": 0.10851344942637471,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "all",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.1202955633134295
+    },
+    {
+      "contrast": "coverage_mlp_annotations_origins_6_to_full",
+      "improvement": 0.1538984445408396,
+      "lower": 0.14580751616796075,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "omitted_by_smaller_origin_subset",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.16197669745774598
+    },
+    {
+      "contrast": "coverage_mlp_annotations_origins_6_to_full",
+      "improvement": 0.010322569306773261,
+      "lower": 0.006060581287721503,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "trained_by_smaller_origin_subset",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.014643227093747463
+    },
+    {
+      "contrast": "coverage_ridge_annotations_compounds_16_to_full",
+      "improvement": -0.0006153175500994449,
+      "lower": -0.0030246935572059036,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "all",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.0015629634495694352
+    },
+    {
+      "contrast": "coverage_ridge_annotations_compounds_32_to_full",
+      "improvement": -0.000630648734013816,
+      "lower": -0.0023499977658747568,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "all",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.0008157436316130882
+    },
+    {
+      "contrast": "coverage_ridge_annotations_compounds_8_to_full",
+      "improvement": 0.003892617387075269,
+      "lower": 0.00044336626607787013,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "all",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.006866561855711559
+    },
+    {
+      "contrast": "coverage_ridge_annotations_origins_12_to_full",
+      "improvement": 0.014767279804198168,
+      "lower": 0.013846615816521435,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "all",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.01562702635745793
+    },
+    {
+      "contrast": "coverage_ridge_annotations_origins_12_to_full",
+      "improvement": 0.03229599868877922,
+      "lower": 0.030331215044072504,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "omitted_by_smaller_origin_subset",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.034067095622501035
+    },
+    {
+      "contrast": "coverage_ridge_annotations_origins_12_to_full",
+      "improvement": 0.00010187256058205777,
+      "lower": -0.00011097771383785931,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "trained_by_smaller_origin_subset",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.0003507176288512245
+    },
+    {
+      "contrast": "coverage_ridge_annotations_origins_6_to_full",
+      "improvement": 0.023824580203033175,
+      "lower": 0.022072975414683248,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "all",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.025435857487679753
+    },
+    {
+      "contrast": "coverage_ridge_annotations_origins_6_to_full",
+      "improvement": 0.03286691182151878,
+      "lower": 0.030524366634295325,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "omitted_by_smaller_origin_subset",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.03503032962823548
+    },
+    {
+      "contrast": "coverage_ridge_annotations_origins_6_to_full",
+      "improvement": 2.195691830311217e-05,
+      "lower": -0.0006040130566878372,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "trained_by_smaller_origin_subset",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.0006462481100144315
+    },
+    {
+      "contrast": "coverage_ridge_base_compounds_16_to_full",
+      "improvement": -0.00022218439721988649,
+      "lower": -0.002365538250697815,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "all",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.0018870751862196287
+    },
+    {
+      "contrast": "coverage_ridge_base_compounds_32_to_full",
+      "improvement": -0.0006986033305034525,
+      "lower": -0.0025800613644034382,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "all",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.0007979863799569862
+    },
+    {
+      "contrast": "coverage_ridge_base_compounds_8_to_full",
+      "improvement": 0.004632407034204836,
+      "lower": 0.00146087159868451,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "all",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.007530744200378711
+    },
+    {
+      "contrast": "coverage_ridge_base_origins_12_to_full",
+      "improvement": 0.014742654511593149,
+      "lower": 0.013829087621721026,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "all",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.01559649520565639
+    },
+    {
+      "contrast": "coverage_ridge_base_origins_12_to_full",
+      "improvement": 0.03225951035174025,
+      "lower": 0.03025319679479532,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "omitted_by_smaller_origin_subset",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.034044945988471756
+    },
+    {
+      "contrast": "coverage_ridge_base_origins_12_to_full",
+      "improvement": 8.487872206194387e-05,
+      "lower": -9.048028005144907e-05,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "trained_by_smaller_origin_subset",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.00025778501747770305
+    },
+    {
+      "contrast": "coverage_ridge_base_origins_6_to_full",
+      "improvement": 0.02378917112877098,
+      "lower": 0.02202331219810286,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "all",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.025407958121136606
+    },
+    {
+      "contrast": "coverage_ridge_base_origins_6_to_full",
+      "improvement": 0.032827533346903116,
+      "lower": 0.030450494313689506,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "omitted_by_smaller_origin_subset",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.035009312172562305
+    },
+    {
+      "contrast": "coverage_ridge_base_origins_6_to_full",
+      "improvement": -7.088239914207252e-07,
+      "lower": -0.000639925875792801,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "trained_by_smaller_origin_subset",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.0006169240213371874
+    },
+    {
+      "contrast": "coverage_ridge_target_null_compounds_16_to_full",
+      "improvement": -0.00012178408571190141,
+      "lower": -0.002216649140516185,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "all",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.0019918569878158163
+    },
+    {
+      "contrast": "coverage_ridge_target_null_compounds_32_to_full",
+      "improvement": -0.0006150708833796901,
+      "lower": -0.002419007771344801,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "all",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.0008926537504947516
+    },
+    {
+      "contrast": "coverage_ridge_target_null_compounds_8_to_full",
+      "improvement": 0.004358991797931912,
+      "lower": 0.001408743007835674,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "all",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.007073209064498328
+    },
+    {
+      "contrast": "coverage_ridge_target_null_origins_12_to_full",
+      "improvement": 0.014719959858850865,
+      "lower": 0.013800927660750228,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "all",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.015584846041704271
+    },
+    {
+      "contrast": "coverage_ridge_target_null_origins_12_to_full",
+      "improvement": 0.03229348675772662,
+      "lower": 0.03033433713701087,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "omitted_by_smaller_origin_subset",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.03410322684404617
+    },
+    {
+      "contrast": "coverage_ridge_target_null_origins_12_to_full",
+      "improvement": 1.4738936231795335e-05,
+      "lower": -0.00014248035443954415,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "trained_by_smaller_origin_subset",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.00016841128169245648
+    },
+    {
+      "contrast": "coverage_ridge_target_null_origins_6_to_full",
+      "improvement": 0.023746287349226573,
+      "lower": 0.0219674870125503,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "all",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.02540212496645932
+    },
+    {
+      "contrast": "coverage_ridge_target_null_origins_6_to_full",
+      "improvement": 0.03281444075415904,
+      "lower": 0.030424537985754452,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "omitted_by_smaller_origin_subset",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.03501893859712947
+    },
+    {
+      "contrast": "coverage_ridge_target_null_origins_6_to_full",
+      "improvement": -0.00012167246212638064,
+      "lower": -0.0006640437386464161,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "trained_by_smaller_origin_subset",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.0003720579806281104
+    },
+    {
+      "contrast": "graph_correct_versus_mean_rewires",
+      "improvement": -0.00024261990518225957,
+      "lower": -0.0005205604074984444,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "all",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 2.651557560601866e-05
+    },
+    {
+      "contrast": "graph_correct_versus_nodewise",
+      "improvement": -0.00018477165601305496,
+      "lower": -0.000480590345842423,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "all",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.0001003149427887922
+    },
+    {
+      "contrast": "graph_correct_versus_target_null",
+      "improvement": -0.0005823980032720218,
+      "lower": -0.0010805352869817499,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "all",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": -0.00010231355628432188
+    },
+    {
+      "contrast": "mlp_state_correspondence",
+      "improvement": 5.161237246190225e-05,
+      "lower": -0.00024327542631586715,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "all",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.00033495956258993846
+    },
+    {
+      "contrast": "mlp_state_with_targets",
+      "improvement": 0.02348777393707648,
+      "lower": 0.02201936071220855,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "all",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.02487368901131836
+    },
+    {
+      "contrast": "mlp_target_correspondence",
+      "improvement": -0.0008518243811368151,
+      "lower": -0.0022670098357208133,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": true,
+      "stratum": "all",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.0002465916793694447
+    },
+    {
+      "contrast": "primary_graph_correct_versus_selected_simple",
+      "improvement": -0.006287609825538589,
+      "lower": -0.008633088332902319,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "all",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": -0.004486142457521843
+    },
+    {
+      "contrast": "ridge_state_correspondence",
+      "improvement": 6.664753857799097e-06,
+      "lower": -8.327267117517684e-06,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "all",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 2.1446489135707877e-05
+    },
+    {
+      "contrast": "ridge_state_with_targets",
+      "improvement": 0.026617254820053216,
+      "lower": 0.02520533587317368,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "all",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.028070233572152947
+    },
+    {
+      "contrast": "ridge_target_correspondence",
+      "improvement": -0.00041026414228998077,
+      "lower": -0.0013999236783132562,
+      "metric": "rmse",
+      "parents": 17,
+      "primary_inference": false,
+      "stratum": "all",
+      "uncertainty_kind": "paired_parent_bootstrap_95pct",
+      "upper": 0.0003476480618325741
+    }
+  ],
+  "curves": [
+    {
+      "axis": "cells_per_condition",
+      "recipe": "graph/correct",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.17000442949619013,
+      "x": 64
+    },
+    {
+      "axis": "cells_per_condition",
+      "recipe": "graph/correct",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.1685103842101701,
+      "x": 128
+    },
+    {
+      "axis": "cells_per_condition",
+      "recipe": "graph/correct",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.16743224708680896,
+      "x": 256
+    },
+    {
+      "axis": "cells_per_condition",
+      "recipe": "graph/correct",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.16703501816525582,
+      "x": 512
+    },
+    {
+      "axis": "cells_per_condition",
+      "recipe": "mlp/annotations",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.16901616094710134,
+      "x": 64
+    },
+    {
+      "axis": "cells_per_condition",
+      "recipe": "mlp/annotations",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.16764339567731146,
+      "x": 128
+    },
+    {
+      "axis": "cells_per_condition",
+      "recipe": "mlp/annotations",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.16728394639169866,
+      "x": 256
+    },
+    {
+      "axis": "cells_per_condition",
+      "recipe": "mlp/annotations",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.1668716019589865,
+      "x": 512
+    },
+    {
+      "axis": "cells_per_condition",
+      "recipe": "ridge/annotations",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.16294016919146134,
+      "x": 64
+    },
+    {
+      "axis": "cells_per_condition",
+      "recipe": "ridge/annotations",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.16572705025049056,
+      "x": 128
+    },
+    {
+      "axis": "cells_per_condition",
+      "recipe": "ridge/annotations",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.16502738623514218,
+      "x": 256
+    },
+    {
+      "axis": "cells_per_condition",
+      "recipe": "ridge/annotations",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.16470276844431497,
+      "x": 512
+    },
+    {
+      "axis": "cells_per_condition",
+      "recipe": "ridge/base",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.16332038123429718,
+      "x": 64
+    },
+    {
+      "axis": "cells_per_condition",
+      "recipe": "ridge/base",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.16231033152836347,
+      "x": 128
+    },
+    {
+      "axis": "cells_per_condition",
+      "recipe": "ridge/base",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.1618247697608831,
+      "x": 256
+    },
+    {
+      "axis": "cells_per_condition",
+      "recipe": "ridge/base",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.16158335529802922,
+      "x": 512
+    },
+    {
+      "axis": "cells_per_condition",
+      "recipe": "ridge/target_null",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.16270354269628937,
+      "x": 64
+    },
+    {
+      "axis": "cells_per_condition",
+      "recipe": "ridge/target_null",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.16467831036502253,
+      "x": 128
+    },
+    {
+      "axis": "cells_per_condition",
+      "recipe": "ridge/target_null",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.16403758963113343,
+      "x": 256
+    },
+    {
+      "axis": "cells_per_condition",
+      "recipe": "ridge/target_null",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.16371333587264927,
+      "x": 512
+    },
+    {
+      "axis": "fitting_compounds",
+      "recipe": "graph/correct",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.17244829330437073,
+      "x": 8
+    },
+    {
+      "axis": "fitting_compounds",
+      "recipe": "graph/correct",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.16752029477324923,
+      "x": 16
+    },
+    {
+      "axis": "fitting_compounds",
+      "recipe": "graph/correct",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.16713714809533073,
+      "x": 32
+    },
+    {
+      "axis": "fitting_compounds",
+      "recipe": "graph/correct",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.1686813831737266,
+      "x": 51
+    },
+    {
+      "axis": "fitting_compounds",
+      "recipe": "mlp/annotations",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.17147068380740518,
+      "x": 8
+    },
+    {
+      "axis": "fitting_compounds",
+      "recipe": "mlp/annotations",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.16546493667856005,
+      "x": 16
+    },
+    {
+      "axis": "fitting_compounds",
+      "recipe": "mlp/annotations",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.16568610115319193,
+      "x": 32
+    },
+    {
+      "axis": "fitting_compounds",
+      "recipe": "mlp/annotations",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.1676886135086727,
+      "x": 51
+    },
+    {
+      "axis": "fitting_compounds",
+      "recipe": "ridge/annotations",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.1662863907352633,
+      "x": 8
+    },
+    {
+      "axis": "fitting_compounds",
+      "recipe": "ridge/annotations",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.16177845579808856,
+      "x": 16
+    },
+    {
+      "axis": "fitting_compounds",
+      "recipe": "ridge/annotations",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.1617631246141742,
+      "x": 32
+    },
+    {
+      "axis": "fitting_compounds",
+      "recipe": "ridge/annotations",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.16239377334818803,
+      "x": 51
+    },
+    {
+      "axis": "fitting_compounds",
+      "recipe": "ridge/base",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.16719279186790262,
+      "x": 8
+    },
+    {
+      "axis": "fitting_compounds",
+      "recipe": "ridge/base",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.1623382004364779,
+      "x": 16
+    },
+    {
+      "axis": "fitting_compounds",
+      "recipe": "ridge/base",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.16186178150319433,
+      "x": 32
+    },
+    {
+      "axis": "fitting_compounds",
+      "recipe": "ridge/base",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.16256038483369778,
+      "x": 51
+    },
+    {
+      "axis": "fitting_compounds",
+      "recipe": "ridge/target_null",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.16634250100382994,
+      "x": 8
+    },
+    {
+      "axis": "fitting_compounds",
+      "recipe": "ridge/target_null",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.16186172512018612,
+      "x": 16
+    },
+    {
+      "axis": "fitting_compounds",
+      "recipe": "ridge/target_null",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.16136843832251835,
+      "x": 32
+    },
+    {
+      "axis": "fitting_compounds",
+      "recipe": "ridge/target_null",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.16198350920589805,
+      "x": 51
+    },
+    {
+      "axis": "fitting_origins",
+      "recipe": "graph/correct",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.20863119767073374,
+      "x": 6
+    },
+    {
+      "axis": "fitting_origins",
+      "recipe": "graph/correct",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.18936527222291188,
+      "x": 12
+    },
+    {
+      "axis": "fitting_origins",
+      "recipe": "graph/correct",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.1686813831737266,
+      "x": 22
+    },
+    {
+      "axis": "fitting_origins",
+      "recipe": "mlp/annotations",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.28207250434939896,
+      "x": 6
+    },
+    {
+      "axis": "fitting_origins",
+      "recipe": "mlp/annotations",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.23962595786309385,
+      "x": 12
+    },
+    {
+      "axis": "fitting_origins",
+      "recipe": "mlp/annotations",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.1676886135086727,
+      "x": 22
+    },
+    {
+      "axis": "fitting_origins",
+      "recipe": "ridge/annotations",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.18621835355122118,
+      "x": 6
+    },
+    {
+      "axis": "fitting_origins",
+      "recipe": "ridge/annotations",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.17716105315238617,
+      "x": 12
+    },
+    {
+      "axis": "fitting_origins",
+      "recipe": "ridge/annotations",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.16239377334818803,
+      "x": 22
+    },
+    {
+      "axis": "fitting_origins",
+      "recipe": "ridge/base",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.18634955596246877,
+      "x": 6
+    },
+    {
+      "axis": "fitting_origins",
+      "recipe": "ridge/base",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.17730303934529093,
+      "x": 12
+    },
+    {
+      "axis": "fitting_origins",
+      "recipe": "ridge/base",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.16256038483369778,
+      "x": 22
+    },
+    {
+      "axis": "fitting_origins",
+      "recipe": "ridge/target_null",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.18572979655512462,
+      "x": 6
+    },
+    {
+      "axis": "fitting_origins",
+      "recipe": "ridge/target_null",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.1767034690647489,
+      "x": 12
+    },
+    {
+      "axis": "fitting_origins",
+      "recipe": "ridge/target_null",
+      "uncertainty_kind": "descriptive_no_interval",
+      "value": 0.16198350920589805,
+      "x": 22
+    }
+  ]
+}

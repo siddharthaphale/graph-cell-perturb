@@ -1,0 +1,74 @@
+{
+  "frozen_at_utc": "2026-11-30T23:27:51.830608+00:00",
+  "master_seed": 2026113002,
+  "namespace": 2718,
+  "seeds": {
+    "topology": 2061555541,
+    "response_loadings": 2449130038,
+    "fitting": 2284276028,
+    "validation": 2854771410,
+    "test": 3299708412,
+    "memorization": 1892084993,
+    "rewire_1": 3049511978,
+    "rewire_2": 1804581138,
+    "rewire_3": 2625866979,
+    "optimization_1": 4199473390,
+    "optimization_2": 889696416,
+    "optimization_3": 809289135
+  },
+  "nodes": 16,
+  "in_out_degree": 3,
+  "output_genes": 6,
+  "sizes": {
+    "fitting": 256,
+    "validation": 256,
+    "test": 1024
+  },
+  "state_distribution": "independent standard normal coordinates; new states for every row and split",
+  "perturbation_distribution": "uniform target identity; independent amplitude Uniform(0.5,1.5); target identities overlap splits, complete state/perturbation inputs do not",
+  "positive_mechanism": "q = amplitude*tanh(mean of true incoming-neighbor state + 0.25*target-local state); y = 0.8*q*fixed gene loading + 0.2*fixed linear state response",
+  "negative_mechanism": "q = amplitude*tanh(target-local state), same readout and linear response; edges add no generative information",
+  "generator_architecture": "Explicit nonlinear regulatory equation; no neural teacher or fitted model parameters. Independent topology/readout seeds; noiseless outcomes isolate capability.",
+  "graph_settings": {
+    "hidden": 16,
+    "layers": 2,
+    "context_dim": 16,
+    "response_hidden_dim": 24
+  },
+  "mlp_hidden": 64,
+  "learning_rates": [
+    0.001,
+    0.0001
+  ],
+  "weight_decay": 0.0001,
+  "steps": 1500,
+  "validation_every": 50,
+  "batch_size": 64,
+  "gradient_clip": 5.0,
+  "ridge_penalties": [
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "graph_arms": [
+    "correct",
+    "nodewise",
+    "rewire_1",
+    "rewire_2",
+    "rewire_3"
+  ],
+  "selection": "Select checkpoints by validation mean row RMSE. Select one graph-family learning rate by mean validation RMSE across all arms, seeds and both mechanisms; select dense learning rate across seeds and mechanisms. No test access before all choices frozen.",
+  "positive_criterion": "Correct graph mean test RMSE <=0.8 times nodewise and <=0.8 times mean rewired; below fitting-only global-mean baseline. Report each seed. No requirement to beat interaction ridge.",
+  "negative_criterion": "Report all edge contrasts and test accuracy relative to mean baseline; <=10% of baseline RMSE qualifies accurate computation. No equivalence claim from small differences.",
+  "memorization": {
+    "states": 2,
+    "targets": 2,
+    "steps": 2000,
+    "learning_rate": 0.001,
+    "threshold_relative_rmse": 0.01,
+    "selection": "fitting loss only; no held-input claim"
+  },
+  "interpretation": "Controlled computation and information-path qualification only; neither real biological edge utility nor unseen drug/origin generalization."
+}

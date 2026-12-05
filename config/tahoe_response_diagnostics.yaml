@@ -1,0 +1,5 @@
+seed: 42
+repeats: 1
+top_genes: 50
+confidence_level: 0.95
+bootstrap_draws: 10000

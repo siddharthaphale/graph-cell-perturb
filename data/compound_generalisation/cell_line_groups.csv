@@ -1,0 +1,23 @@
+cell_line,related_group,lineage,tissue,histology,cancer,responses_previously_inspected,historical_role,split,training_origin_breadth_rank,extension_role
+CVCL_0028,CVCL_0028,uterus,Uterus,NCIt; C26687; Acanthosis nigricans; NCIt; C40145; Type I endometrial adenocarcinoma,true,true,train,fitting,7,known_origin_new_chemical_task
+CVCL_0152,CVCL_0152,pancreas,Pancreas,NCIt; C9120; Pancreatic ductal adenocarcinoma,true,true,train,fitting,15,known_origin_new_chemical_task
+CVCL_0293,CVCL_0293,uterus,Uterus,NCIt; C39749; Type II endometrial adenocarcinoma,true,true,train,fitting,18,known_origin_new_chemical_task
+CVCL_0334,CVCL_0334,pancreas,Pancreas,NCIt; C8294; Pancreatic adenocarcinoma,true,true,train,fitting,3,known_origin_new_chemical_task
+CVCL_0359,CVCL_0359,urinary_tract,Bladder/Urinary Tract,NCIt; C4912; Bladder carcinoma,true,true,train,fitting,10,known_origin_new_chemical_task
+CVCL_0366,CVCL_0366,liver,Liver,NCIt; C7956; Adult hepatocellular carcinoma; ORDO; Orphanet_210159; Adult hepatocellular carcinoma,true,true,train,validation,8,known_origin_new_chemical_task
+CVCL_0371,CVCL_0371,gastric,Esophagus/Stomach,NCIt; C2993; Down syndrome; NCIt; C5250; Gastric signet ring cell adenocarcinoma; ORDO; Orphanet_870; Down syndrome,true,true,train,validation,20,known_origin_new_chemical_task
+CVCL_0428,CVCL_0428,pancreas,Pancreas,NCIt; C5722; Pancreatic undifferentiated carcinoma,true,true,train,fitting,1,known_origin_new_chemical_task
+CVCL_0459,CVCL_0459,lung,Lung,NCIt; C4450; Lung large cell carcinoma,true,true,train,fitting,14,known_origin_new_chemical_task
+CVCL_0480,CVCL_0480,pancreas,Pancreas,NCIt; C9120; Pancreatic ductal adenocarcinoma,true,true,train,outer,2,known_origin_new_chemical_task
+CVCL_1056,CVCL_1056,kidney,Kidney,NCIt; C9385; Renal cell carcinoma; ORDO; Orphanet_217071; Renal cell carcinoma,true,true,train,validation,4,known_origin_new_chemical_task
+CVCL_1094,CVCL_1094,cervix,Cervix,NCIt; C180841; Human papillomavirus-independent cervical squamous cell carcinoma; ORDO; Orphanet_213767; Squamous cell carcinoma of the cervix uteri,true,true,train,fitting,16,known_origin_new_chemical_task
+CVCL_1098,CVCL_0006,liver,Liver,NCIt; C3728; Hepatoblastoma; ORDO; Orphanet_449; Hepatoblastoma,true,true,train,fitting,22,known_origin_new_chemical_task
+CVCL_1119,CVCL_0486,pancreas,Pancreas,NCIt; C2975; Cystic fibrosis; NCIt; C9120; Pancreatic ductal adenocarcinoma; ORDO; Orphanet_586; Cystic fibrosis,true,true,train,fitting,6,known_origin_new_chemical_task
+CVCL_1285,CVCL_1285,lung,Lung,NCIt; C3512; Lung adenocarcinoma,true,true,train,fitting,11,known_origin_new_chemical_task
+CVCL_1478,CVCL_1478,lung,Lung,NCIt; C3512; Lung adenocarcinoma,true,true,train,validation,17,known_origin_new_chemical_task
+CVCL_1495,CVCL_1495,lung,Lung,NCIt; C3512; Lung adenocarcinoma,true,true,train,outer,19,known_origin_new_chemical_task
+CVCL_1517,CVCL_1517,lung,Lung,NCIt; C3512; Lung adenocarcinoma,true,true,train,outer,5,known_origin_new_chemical_task
+CVCL_1547,CVCL_1547,lung,Lung,NCIt; C3512; Lung adenocarcinoma,true,true,train,fitting,21,known_origin_new_chemical_task
+CVCL_1550,CVCL_1550,lung,Lung,NCIt; C3512; Lung adenocarcinoma,true,true,train,fitting,12,known_origin_new_chemical_task
+CVCL_1693,CVCL_1693,lung,Lung,NCIt; C4917; Lung small cell carcinoma; ORDO; Orphanet_70573; Small cell lung cancer,true,true,train,fitting,13,known_origin_new_chemical_task
+CVCL_1731,CVCL_1731,lung,Lung,NCIt; C3493; Lung squamous cell carcinoma,true,true,train,outer,9,known_origin_new_chemical_task

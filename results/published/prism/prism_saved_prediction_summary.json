@@ -1,0 +1,579 @@
+{
+  "drug_mean": {
+    "equal_drug_mse": 0.6794529843751768,
+    "equal_drug_mse_gain": 0.0,
+    "drug_gain_distribution": {
+      "units": 855,
+      "improved": 0,
+      "unchanged": 855,
+      "worse": 0,
+      "median": 0.0,
+      "top_count": 86,
+      "top_share_of_gross_improvement": null,
+      "net_without_top_units": 0.0,
+      "mean_gain_without_top_units": 0.0
+    },
+    "cell_contribution_distribution": {
+      "units": 106,
+      "improved": 0,
+      "unchanged": 106,
+      "worse": 0,
+      "median": 0.0,
+      "top_count": 11,
+      "top_share_of_gross_improvement": null,
+      "net_without_top_units": 0.0
+    },
+    "within_drug_pair_concordance": 0.5,
+    "concordance_per_seed": [
+      0.5
+    ],
+    "drug_entries_with_nonconstant_predictions_per_fit": [
+      0
+    ],
+    "mean_precision_at_20": 0.47877358490566035,
+    "tissue_contributions": {
+      "lung": 0.0,
+      "soft_tissue": 0.0
+    },
+    "tissue_gain_counts": {
+      "lung": 0,
+      "soft_tissue": 0
+    }
+  },
+  "elastic_net_2000": {
+    "equal_drug_mse": 0.6619432404198833,
+    "equal_drug_mse_gain": 0.017509743955293377,
+    "drug_gain_distribution": {
+      "units": 855,
+      "improved": 397,
+      "unchanged": 329,
+      "worse": 129,
+      "median": 0.0,
+      "top_count": 86,
+      "top_share_of_gross_improvement": 0.7371995517471903,
+      "net_without_top_units": 2.7808262625145836,
+      "mean_gain_without_top_units": 0.0036161589889656485
+    },
+    "cell_contribution_distribution": {
+      "units": 106,
+      "improved": 78,
+      "unchanged": 0,
+      "worse": 28,
+      "median": 0.00012184044271066165,
+      "top_count": 11,
+      "top_share_of_gross_improvement": 0.3379067805784876,
+      "net_without_top_units": 0.010735530037492875
+    },
+    "within_drug_pair_concordance": 0.5275848688107483,
+    "concordance_per_seed": [
+      0.5275848688107483
+    ],
+    "drug_entries_with_nonconstant_predictions_per_fit": [
+      526
+    ],
+    "mean_precision_at_20": 0.47594339622641507,
+    "tissue_contributions": {
+      "lung": 0.016948285013178094,
+      "soft_tissue": 0.0005614589421152775
+    },
+    "tissue_gain_counts": {
+      "lung": 75,
+      "soft_tissue": 3
+    }
+  },
+  "fingerprint_mlp": {
+    "equal_drug_mse": 0.6837749500583691,
+    "equal_drug_mse_gain": -0.004321965683192319,
+    "drug_gain_distribution": {
+      "units": 855,
+      "improved": 244,
+      "unchanged": 0,
+      "worse": 611,
+      "median": -0.005708476532483794,
+      "top_count": 86,
+      "top_share_of_gross_improvement": 0.7469151800052402,
+      "net_without_top_units": -6.312281319384066,
+      "mean_gain_without_top_units": -0.008208428243672388
+    },
+    "cell_contribution_distribution": {
+      "units": 106,
+      "improved": 45,
+      "unchanged": 0,
+      "worse": 61,
+      "median": -5.8872160445639605e-05,
+      "top_count": 11,
+      "top_share_of_gross_improvement": 0.5968447046226607,
+      "net_without_top_units": -0.013560463837693973
+    },
+    "within_drug_pair_concordance": 0.5060333489026139,
+    "concordance_per_seed": [
+      0.5097992694588085,
+      0.5008395663342351,
+      0.507461210914798
+    ],
+    "drug_entries_with_nonconstant_predictions_per_fit": [
+      855,
+      855,
+      855
+    ],
+    "mean_precision_at_20": 0.47830188679245284,
+    "tissue_contributions": {
+      "lung": -0.0048276656728206005,
+      "soft_tissue": 0.0005056999896282825
+    },
+    "tissue_gain_counts": {
+      "lung": 42,
+      "soft_tissue": 3
+    }
+  },
+  "fingerprint_mlp_shrunk": {
+    "equal_drug_mse": 0.6756121120183628,
+    "equal_drug_mse_gain": 0.0038408723568139507,
+    "drug_gain_distribution": {
+      "units": 855,
+      "improved": 419,
+      "unchanged": 0,
+      "worse": 436,
+      "median": -7.35137556936062e-05,
+      "top_count": 86,
+      "top_share_of_gross_improvement": 0.6605201222037709,
+      "net_without_top_units": -0.260959989984328,
+      "mean_gain_without_top_units": -0.0003393497919172016
+    },
+    "cell_contribution_distribution": {
+      "units": 106,
+      "improved": 57,
+      "unchanged": 0,
+      "worse": 49,
+      "median": 1.0902056422887104e-05,
+      "top_count": 11,
+      "top_share_of_gross_improvement": 0.547073419550649,
+      "net_without_top_units": -0.003826452640184663
+    },
+    "within_drug_pair_concordance": 0.5148125248265853,
+    "concordance_per_seed": [
+      0.5157133170168984,
+      0.5077630125369326,
+      0.520961244925925
+    ],
+    "drug_entries_with_nonconstant_predictions_per_fit": [
+      855,
+      855,
+      855
+    ],
+    "mean_precision_at_20": 0.4765723270440252,
+    "tissue_contributions": {
+      "lung": 0.003831672504703371,
+      "soft_tissue": 9.199852110581874e-06
+    },
+    "tissue_gain_counts": {
+      "lung": 54,
+      "soft_tissue": 3
+    }
+  },
+  "no_propagation": {
+    "equal_drug_mse": 0.6838263234246504,
+    "equal_drug_mse_gain": -0.004373339049473764,
+    "drug_gain_distribution": {
+      "units": 855,
+      "improved": 247,
+      "unchanged": 0,
+      "worse": 608,
+      "median": -0.006113660526280697,
+      "top_count": 86,
+      "top_share_of_gross_improvement": 0.7336114938076341,
+      "net_without_top_units": -6.472748676596128,
+      "mean_gain_without_top_units": -0.008417098409097695
+    },
+    "cell_contribution_distribution": {
+      "units": 106,
+      "improved": 43,
+      "unchanged": 0,
+      "worse": 63,
+      "median": -4.9979189834706294e-05,
+      "top_count": 11,
+      "top_share_of_gross_improvement": 0.603550696595712,
+      "net_without_top_units": -0.013788863599915269
+    },
+    "within_drug_pair_concordance": 0.5060233208319408,
+    "concordance_per_seed": [
+      0.5081097266920499,
+      0.5008523701745836,
+      0.5091078656291889
+    ],
+    "drug_entries_with_nonconstant_predictions_per_fit": [
+      855,
+      855,
+      855
+    ],
+    "mean_precision_at_20": 0.4765723270440252,
+    "tissue_contributions": {
+      "lung": -0.005249595490480837,
+      "soft_tissue": 0.0008762564410070729
+    },
+    "tissue_gain_counts": {
+      "lung": 40,
+      "soft_tissue": 3
+    }
+  },
+  "no_propagation_shrunk": {
+    "equal_drug_mse": 0.6723686889860163,
+    "equal_drug_mse_gain": 0.007084295389160536,
+    "drug_gain_distribution": {
+      "units": 855,
+      "improved": 546,
+      "unchanged": 0,
+      "worse": 309,
+      "median": 0.0008796296159036029,
+      "top_count": 86,
+      "top_share_of_gross_improvement": 0.5974989980033466,
+      "net_without_top_units": 1.811277086116193,
+      "mean_gain_without_top_units": 0.0023553668219976503
+    },
+    "cell_contribution_distribution": {
+      "units": 106,
+      "improved": 65,
+      "unchanged": 0,
+      "worse": 41,
+      "median": 3.976753334758111e-05,
+      "top_count": 11,
+      "top_share_of_gross_improvement": 0.4921439741037293,
+      "net_without_top_units": -0.0009110435155886277
+    },
+    "within_drug_pair_concordance": 0.5182317121573001,
+    "concordance_per_seed": [
+      0.5185776794593678,
+      0.5111631175898727,
+      0.5249543394226597
+    ],
+    "drug_entries_with_nonconstant_predictions_per_fit": [
+      855,
+      855,
+      855
+    ],
+    "mean_precision_at_20": 0.4761006289308176,
+    "tissue_contributions": {
+      "lung": 0.0066026045387594535,
+      "soft_tissue": 0.00048169085040108213
+    },
+    "tissue_gain_counts": {
+      "lung": 62,
+      "soft_tissue": 3
+    }
+  },
+  "static": {
+    "equal_drug_mse": 0.6836428529754297,
+    "equal_drug_mse_gain": -0.004189868600253038,
+    "drug_gain_distribution": {
+      "units": 855,
+      "improved": 242,
+      "unchanged": 0,
+      "worse": 613,
+      "median": -0.005704448850530771,
+      "top_count": 86,
+      "top_share_of_gross_improvement": 0.7289055935086753,
+      "net_without_top_units": -6.325097927612021,
+      "mean_gain_without_top_units": -0.008225094834345931
+    },
+    "cell_contribution_distribution": {
+      "units": 106,
+      "improved": 41,
+      "unchanged": 0,
+      "worse": 65,
+      "median": -4.700296755651632e-05,
+      "top_count": 11,
+      "top_share_of_gross_improvement": 0.6164028391474033,
+      "net_without_top_units": -0.01376539398549463
+    },
+    "within_drug_pair_concordance": 0.5062560189056056,
+    "concordance_per_seed": [
+      0.5089660490231498,
+      0.5017329870430806,
+      0.5080690206505867
+    ],
+    "drug_entries_with_nonconstant_predictions_per_fit": [
+      855,
+      855,
+      855
+    ],
+    "mean_precision_at_20": 0.4756289308176101,
+    "tissue_contributions": {
+      "lung": -0.005244603890835703,
+      "soft_tissue": 0.0010547352905826684
+    },
+    "tissue_gain_counts": {
+      "lung": 38,
+      "soft_tissue": 3
+    }
+  },
+  "static_shrunk": {
+    "equal_drug_mse": 0.674915021848555,
+    "equal_drug_mse_gain": 0.004537962526621521,
+    "drug_gain_distribution": {
+      "units": 855,
+      "improved": 427,
+      "unchanged": 0,
+      "worse": 428,
+      "median": -1.9227215595446576e-05,
+      "top_count": 86,
+      "top_share_of_gross_improvement": 0.6452607125732573,
+      "net_without_top_units": 0.20454971805465227,
+      "mean_gain_without_top_units": 0.00026599443180058815
+    },
+    "cell_contribution_distribution": {
+      "units": 106,
+      "improved": 58,
+      "unchanged": 0,
+      "worse": 48,
+      "median": 1.661661208333604e-05,
+      "top_count": 11,
+      "top_share_of_gross_improvement": 0.5485506023107314,
+      "net_without_top_units": -0.003402893099637246
+    },
+    "within_drug_pair_concordance": 0.5149804879691543,
+    "concordance_per_seed": [
+      0.5142228324800063,
+      0.5122771490988262,
+      0.5184414823286305
+    ],
+    "drug_entries_with_nonconstant_predictions_per_fit": [
+      855,
+      855,
+      855
+    ],
+    "mean_precision_at_20": 0.4770440251572327,
+    "tissue_contributions": {
+      "lung": 0.0041514215300122006,
+      "soft_tissue": 0.00038654099660932246
+    },
+    "tissue_gain_counts": {
+      "lung": 55,
+      "soft_tissue": 3
+    }
+  },
+  "local": {
+    "equal_drug_mse": 0.6836368315430236,
+    "equal_drug_mse_gain": -0.004183847167846871,
+    "drug_gain_distribution": {
+      "units": 855,
+      "improved": 242,
+      "unchanged": 0,
+      "worse": 613,
+      "median": -0.00566926509660158,
+      "top_count": 86,
+      "top_share_of_gross_improvement": 0.7300008703809092,
+      "net_without_top_units": -6.317989699998316,
+      "mean_gain_without_top_units": -0.008215851365407433
+    },
+    "cell_contribution_distribution": {
+      "units": 106,
+      "improved": 42,
+      "unchanged": 0,
+      "worse": 64,
+      "median": -5.03924349673418e-05,
+      "top_count": 11,
+      "top_share_of_gross_improvement": 0.6164083249358853,
+      "net_without_top_units": -0.01375589858789035
+    },
+    "within_drug_pair_concordance": 0.506357293966753,
+    "concordance_per_seed": [
+      0.5089617530250835,
+      0.5018882530628617,
+      0.5082218758123137
+    ],
+    "drug_entries_with_nonconstant_predictions_per_fit": [
+      855,
+      855,
+      855
+    ],
+    "mean_precision_at_20": 0.47578616352201264,
+    "tissue_contributions": {
+      "lung": -0.005227931306167325,
+      "soft_tissue": 0.0010440841383204543
+    },
+    "tissue_gain_counts": {
+      "lung": 39,
+      "soft_tissue": 3
+    }
+  },
+  "local_shrunk": {
+    "equal_drug_mse": 0.6750012209112066,
+    "equal_drug_mse_gain": 0.004451763463969977,
+    "drug_gain_distribution": {
+      "units": 855,
+      "improved": 419,
+      "unchanged": 0,
+      "worse": 436,
+      "median": -6.956336571368966e-05,
+      "top_count": 86,
+      "top_share_of_gross_improvement": 0.6460187303343278,
+      "net_without_top_units": 0.1543408642065165,
+      "mean_gain_without_top_units": 0.0002007033344688121
+    },
+    "cell_contribution_distribution": {
+      "units": 106,
+      "improved": 58,
+      "unchanged": 0,
+      "worse": 48,
+      "median": 2.13973308969326e-05,
+      "top_count": 11,
+      "top_share_of_gross_improvement": 0.5491330510031375,
+      "net_without_top_units": -0.0034735226134256095
+    },
+    "within_drug_pair_concordance": 0.5150761849462587,
+    "concordance_per_seed": [
+      0.5143325188508678,
+      0.5111463773883403,
+      0.5197496585995681
+    ],
+    "drug_entries_with_nonconstant_predictions_per_fit": [
+      855,
+      855,
+      855
+    ],
+    "mean_precision_at_20": 0.4770440251572327,
+    "tissue_contributions": {
+      "lung": 0.0041589799827059255,
+      "soft_tissue": 0.0002927834812640514
+    },
+    "tissue_gain_counts": {
+      "lung": 55,
+      "soft_tissue": 3
+    }
+  },
+  "local_global": {
+    "equal_drug_mse": 0.6836257429627944,
+    "equal_drug_mse_gain": -0.004172758587617653,
+    "drug_gain_distribution": {
+      "units": 855,
+      "improved": 243,
+      "unchanged": 0,
+      "worse": 612,
+      "median": -0.00550651789183161,
+      "top_count": 86,
+      "top_share_of_gross_improvement": 0.7315078069577247,
+      "net_without_top_units": -6.304957923501493,
+      "mean_gain_without_top_units": -0.008198904972043553
+    },
+    "cell_contribution_distribution": {
+      "units": 106,
+      "improved": 41,
+      "unchanged": 0,
+      "worse": 65,
+      "median": -5.0833368966850175e-05,
+      "top_count": 11,
+      "top_share_of_gross_improvement": 0.6166265034470404,
+      "net_without_top_units": -0.013709892134988546
+    },
+    "within_drug_pair_concordance": 0.5063022732561432,
+    "concordance_per_seed": [
+      0.5090366310891137,
+      0.5017920125319656,
+      0.50807817614735
+    ],
+    "drug_entries_with_nonconstant_predictions_per_fit": [
+      855,
+      855,
+      855
+    ],
+    "mean_precision_at_20": 0.47531446540880506,
+    "tissue_contributions": {
+      "lung": -0.00523372047082211,
+      "soft_tissue": 0.0010609618832044562
+    },
+    "tissue_gain_counts": {
+      "lung": 38,
+      "soft_tissue": 3
+    }
+  },
+  "local_global_shrunk": {
+    "equal_drug_mse": 0.6749137483049829,
+    "equal_drug_mse_gain": 0.0045392360701939916,
+    "drug_gain_distribution": {
+      "units": 855,
+      "improved": 418,
+      "unchanged": 0,
+      "worse": 437,
+      "median": -9.871859823044061e-05,
+      "top_count": 86,
+      "top_share_of_gross_improvement": 0.647573564814368,
+      "net_without_top_units": 0.16625745129121938,
+      "mean_gain_without_top_units": 0.00021619954654254796
+    },
+    "cell_contribution_distribution": {
+      "units": 106,
+      "improved": 57,
+      "unchanged": 0,
+      "worse": 49,
+      "median": 2.22060727050265e-05,
+      "top_count": 11,
+      "top_share_of_gross_improvement": 0.5454741052731581,
+      "net_without_top_units": -0.0033900766470282883
+    },
+    "within_drug_pair_concordance": 0.5148522601739863,
+    "concordance_per_seed": [
+      0.5143551519383558,
+      0.5120371065734558,
+      0.5181645220101472
+    ],
+    "drug_entries_with_nonconstant_predictions_per_fit": [
+      855,
+      855,
+      855
+    ],
+    "mean_precision_at_20": 0.4768867924528302,
+    "tissue_contributions": {
+      "lung": 0.00421442523501815,
+      "soft_tissue": 0.0003248108351758417
+    },
+    "tissue_gain_counts": {
+      "lung": 54,
+      "soft_tissue": 3
+    }
+  },
+  "static_rewired": {
+    "equal_drug_mse": 0.6837007086852521,
+    "equal_drug_mse_gain": -0.004247724310075333,
+    "drug_gain_distribution": {
+      "units": 855,
+      "improved": 241,
+      "unchanged": 0,
+      "worse": 614,
+      "median": -0.0055248548004529115,
+      "top_count": 86,
+      "top_share_of_gross_improvement": 0.7436429839900336,
+      "net_without_top_units": -6.373322570825911,
+      "mean_gain_without_top_units": -0.008287805683778817
+    },
+    "cell_contribution_distribution": {
+      "units": 106,
+      "improved": 43,
+      "unchanged": 0,
+      "worse": 63,
+      "median": -4.499104850009576e-05,
+      "top_count": 11,
+      "top_share_of_gross_improvement": 0.6135982292594859,
+      "net_without_top_units": -0.013793912369453052
+    },
+    "within_drug_pair_concordance": 0.5058325943274294,
+    "concordance_per_seed": [
+      0.5089198819798053,
+      0.5017963938924631,
+      0.5067815071100202
+    ],
+    "drug_entries_with_nonconstant_predictions_per_fit": [
+      855,
+      855,
+      855
+    ],
+    "mean_precision_at_20": 0.47594339622641507,
+    "tissue_contributions": {
+      "lung": -0.005162581740725493,
+      "soft_tissue": 0.0009148574306501613
+    },
+    "tissue_gain_counts": {
+      "lung": 40,
+      "soft_tissue": 3
+    }
+  }
+}

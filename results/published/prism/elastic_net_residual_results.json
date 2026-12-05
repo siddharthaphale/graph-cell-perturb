@@ -1,0 +1,133 @@
+{
+  "seeds": [
+    224,
+    225,
+    226
+  ],
+  "validation_observations": 88659,
+  "validation_lines": 106,
+  "eligible_drugs": 855,
+  "scores": {
+    "elastic_net_anchor": {
+      "equal_drug_mse": 0.6619432404198833,
+      "within_drug_concordance": 0.5275848688107483,
+      "precision_at_20": 0.47594339622641507
+    },
+    "fingerprint_mlp": {
+      "equal_drug_mse": 0.661397130676912,
+      "within_drug_concordance": 0.5303365509829002,
+      "precision_at_20": 0.47610062893081756
+    },
+    "nodewise": {
+      "equal_drug_mse": 0.6612774458913995,
+      "within_drug_concordance": 0.5302464773246557,
+      "precision_at_20": 0.4757861635220126
+    },
+    "rgcn": {
+      "equal_drug_mse": 0.6613142257904112,
+      "within_drug_concordance": 0.5302810243958415,
+      "precision_at_20": 0.47594339622641507
+    }
+  },
+  "individual_fits": {
+    "elastic_net_anchor": [
+      {
+        "equal_drug_mse": 0.6619432404198833,
+        "within_drug_concordance": 0.5275848688107483,
+        "precision_at_20": 0.47594339622641507
+      }
+    ],
+    "fingerprint_mlp": [
+      {
+        "equal_drug_mse": 0.6620000269873836,
+        "within_drug_concordance": 0.5292589549901816,
+        "precision_at_20": 0.47594339622641507
+      },
+      {
+        "equal_drug_mse": 0.6609863601480753,
+        "within_drug_concordance": 0.5298864554662706,
+        "precision_at_20": 0.4764150943396226
+      },
+      {
+        "equal_drug_mse": 0.6612050048952768,
+        "within_drug_concordance": 0.5318642424922486,
+        "precision_at_20": 0.47594339622641507
+      }
+    ],
+    "nodewise": [
+      {
+        "equal_drug_mse": 0.6619924630546753,
+        "within_drug_concordance": 0.5291937432240478,
+        "precision_at_20": 0.47547169811320755
+      },
+      {
+        "equal_drug_mse": 0.660723304717527,
+        "within_drug_concordance": 0.5303592975771233,
+        "precision_at_20": 0.47594339622641507
+      },
+      {
+        "equal_drug_mse": 0.6611165699019961,
+        "within_drug_concordance": 0.531186391172796,
+        "precision_at_20": 0.47594339622641507
+      }
+    ],
+    "rgcn": [
+      {
+        "equal_drug_mse": 0.6620128372888565,
+        "within_drug_concordance": 0.529190494332587,
+        "precision_at_20": 0.47594339622641507
+      },
+      {
+        "equal_drug_mse": 0.6608429153241006,
+        "within_drug_concordance": 0.530233987694207,
+        "precision_at_20": 0.47594339622641507
+      },
+      {
+        "equal_drug_mse": 0.6610869247582768,
+        "within_drug_concordance": 0.5314185911607305,
+        "precision_at_20": 0.47594339622641507
+      }
+    ]
+  },
+  "paired_mse": {
+    "fingerprint_mlp_minus_elastic_net_anchor": {
+      "difference": -0.0005461097429713755,
+      "interval_95": [
+        -0.0023661558787843916,
+        0.0012576124410957066
+      ]
+    },
+    "nodewise_minus_elastic_net_anchor": {
+      "difference": -0.00066579452848384,
+      "interval_95": [
+        -0.002613654214664222,
+        0.0012841673692418815
+      ]
+    },
+    "rgcn_minus_elastic_net_anchor": {
+      "difference": -0.0006290146294720691,
+      "interval_95": [
+        -0.0025693268244106537,
+        0.001315877737075134
+      ]
+    },
+    "rgcn_minus_nodewise": {
+      "difference": 3.6779899011771014e-05,
+      "interval_95": [
+        -5.982654399404596e-05,
+        0.0001515146091234311
+      ]
+    },
+    "rgcn_minus_fingerprint_mlp": {
+      "difference": -8.290488650069355e-05,
+      "interval_95": [
+        -0.0002504679693675875,
+        9.406017511985767e-05
+      ]
+    }
+  },
+  "runtime": {
+    "torch": "2.2.2",
+    "numpy": "1.26.4"
+  }
+}

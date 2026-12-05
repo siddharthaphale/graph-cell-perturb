@@ -1,0 +1,7 @@
+seed: 42
+panel_size: 512
+min_single_cells: 64
+holdout_fraction: 0.2
+min_heldout_targets: 12
+control_fit_fraction: 0.8
+read_chunk_size: 1024

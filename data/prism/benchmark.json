@@ -1,0 +1,12 @@
+{
+  "expected_counts": {"cells": 563, "fit": 418, "validation": 106, "holdout": 39, "drugs": 1000, "eligible_drugs": 855},
+  "fit_observations": 349251,
+  "validation_observations": 88659,
+  "inner_tissues": [
+    ["breast", "central_nervous_system", "fibroblast", "gastric", "rhabdoid", "skin", "thyroid", "urinary_tract"],
+    ["bile_duct", "esophagus", "kidney", "liver", "ovary", "rhabdomyosarcoma", "upper_aerodigestive"],
+    ["bone", "colorectal", "mesothelioma", "pancreas", "peripheral_nervous_system", "prostate", "uterus"]
+  ],
+  "saved_oof_sha256": "684009c5e635193a85fdc6fc116a1c2a02740aacd5085341c495dd2c187f4b3b",
+  "saved_anchor_sha256": "56d5fc316d4a4a1d6191d82f83aeee881b76491406e75c8e9ddc8a7f6bb9f0f9"
+}
